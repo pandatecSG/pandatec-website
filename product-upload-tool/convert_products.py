@@ -136,7 +136,7 @@ def main() -> int:
         values = [
             "", sku, name, category, "", "Draft", description[:500], description, "", "", "", "", "", "", "",
             sku, "", "PCS", "", primary, additional[0], additional[1], additional[2], "", "", "", slugify(name),
-            f"{name} product image", "Generate accurate product name, key features, specifications, SEO title, keywords and meta description from the supplier description. Do not invent facts.", "", "Yes",
+            f"{name} product image", "Generate accurate product name (max 50 characters), key features, specifications, SEO title (max 60 characters, never over 70, including ' | PANDA COLLECTIONS'), keywords and meta description (max 160 characters) from the supplier description. Do not invent facts.", "", "Yes",
         ]
         ws.append(values)
     header_fill = PatternFill("solid", fgColor="142B4D")

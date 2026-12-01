@@ -17,3 +17,5 @@ jobs:
         run: python .github/scripts/cross_listing.py check
       - name: Every L1 category must have card data, an FAQ entry and an llms.txt entry
         run: python .github/scripts/site_sync.py check
+      - name: New or edited page titles must be 70 characters or less (aim 60)
+        run: python .github/scripts/title_check.py check
