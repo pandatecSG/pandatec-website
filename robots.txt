@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_uploads/
 
 Sitemap: https://pandatec.sg/sitemap.xml

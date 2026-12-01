@@ -270,6 +270,8 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Floor Scrubbers & Industrial Vacuums](https://pandatec.sg/products/industrial-products/cleaning-maintenance/floor-scrubbers-vacuums/): 3 products
   - [Electrical Accessories](https://pandatec.sg/products/industrial-products/electrical-accessories/)
   - [Fasteners](https://pandatec.sg/products/industrial-products/fasteners/)
+  - [Lifting & Material Handling](https://pandatec.sg/products/industrial-products/lifting-material-handling/): 44 products
+  - [Pneumatic & Hydraulic](https://pandatec.sg/products/industrial-products/pneumatic-hydraulic/): 9 products
   - [Mro Consumables](https://pandatec.sg/products/industrial-products/mro-consumables/)
   - [Safety Storage Cabinets](https://pandatec.sg/products/industrial-products/safety-storage-cabinets/): 22 products
   - [Tools Hardware](https://pandatec.sg/products/industrial-products/tools-hardware/)
@@ -365,6 +367,13 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Turnover Boxes & Bins](https://pandatec.sg/products/warehouse-logistics/turnover-boxes-bins/)
   - [Wire Containers](https://pandatec.sg/products/warehouse-logistics/wire-containers/): 7 products
 - [Oil, Gas & Petrochemical Supplies in Singapore](https://pandatec.sg/products/oil-gas-petrochemical/): piping, valves, pumps, instrumentation, electrical, coatings and turnaround MRO for refineries and chemical plants; catalogue in preparation, quoted on request
+  - [Piping & Pipeline Materials](https://pandatec.sg/products/oil-gas-petrochemical/piping-pipeline-materials/): 32 products
+  - [Industrial Valves & Flow Control](https://pandatec.sg/products/oil-gas-petrochemical/industrial-valves-flow-control/): 39 products
+  - [Pumps, Compressors & Mechanical Equipment](https://pandatec.sg/products/oil-gas-petrochemical/pumps-compressors-mechanical/): 17 products
+  - [Static Equipment & Pressure Systems](https://pandatec.sg/products/oil-gas-petrochemical/static-equipment-pressure-systems/): 7 products
+  - [Electrical & Hazardous Area Equipment](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/): 42 products
+  - [Sealing, Gaskets & Fasteners](https://pandatec.sg/products/oil-gas-petrochemical/sealing-gaskets-fasteners/): 12 products
+  - [Storage, Loading & Terminal Systems](https://pandatec.sg/products/oil-gas-petrochemical/storage-loading-terminal-systems/): 5 products
 - [Marine & Port Supplies in Singapore](https://pandatec.sg/products/marine-port/): mooring and berthing equipment, fenders, cargo lashing, lifting gear, marine hoses and terminal maintenance supplies; catalogue in preparation, quoted on request
 - [Ship Chandlery & Vessel Maintenance Supplies in Singapore](https://pandatec.sg/products/ship-chandlery/): deck stores, engine-room consumables, pumps and spares, safety equipment, marine chemicals, coatings and cabin stores for vessels; catalogue in preparation, quoted on request
 - [Pharmaceutical & GMP Supplies in Singapore](https://pandatec.sg/products/pharmaceutical-gmp/): gMP garments, gloves, disinfectants, wipes, filtration, single-use components, lab and packaging supplies for pharma and biotech; catalogue in preparation, quoted on request
