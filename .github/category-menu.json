@@ -519,7 +519,24 @@
       {
         "slug": "system-furniture",
         "label": "System Furniture",
-        "children": []
+        "children": [
+          {
+            "slug": "office-workstations",
+            "label": "Office Workstations & Desks"
+          },
+          {
+            "slug": "executive-desks",
+            "label": "Executive & Manager Desks"
+          },
+          {
+            "slug": "meeting-conference-tables",
+            "label": "Meeting & Conference Tables"
+          },
+          {
+            "slug": "office-storage-cabinets",
+            "label": "Office Storage & Filing Cabinets"
+          }
+        ]
       },
       {
         "slug": "desk-frames-height-adjustable",
@@ -664,7 +681,24 @@
       {
         "slug": "school-furniture",
         "label": "School Furniture",
-        "children": []
+        "children": [
+          {
+            "slug": "classroom-desks-chairs",
+            "label": "Classroom Desks & Chairs"
+          },
+          {
+            "slug": "lecture-hall-seating",
+            "label": "Lecture Hall & Auditorium Seating"
+          },
+          {
+            "slug": "canteen-tables-chairs",
+            "label": "Canteen Tables & Chairs"
+          },
+          {
+            "slug": "library-storage",
+            "label": "Library & School Storage"
+          }
+        ]
       },
       {
         "slug": "outdoor-furniture",
@@ -719,7 +753,32 @@
       {
         "slug": "hotel-accommodation",
         "label": "Hotel Accommodation",
-        "children": []
+        "children": [
+          {
+            "slug": "hotel-room-furniture",
+            "label": "Hotel Room Furniture"
+          },
+          {
+            "slug": "hotel-mattresses",
+            "label": "Hotel Mattresses"
+          },
+          {
+            "slug": "hotel-bedding-towels",
+            "label": "Hotel Bedding, Towels & Bathrobes"
+          },
+          {
+            "slug": "hotel-bathroom-amenities",
+            "label": "Hotel Bathroom Amenities"
+          },
+          {
+            "slug": "hotel-slippers",
+            "label": "Hotel Slippers & Sandals"
+          },
+          {
+            "slug": "rugs-carpets",
+            "label": "Rugs & Carpets"
+          }
+        ]
       },
       {
         "slug": "steel-cabinets-lockers",
