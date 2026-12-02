@@ -11869,7 +11869,10 @@
     "image": "PT-RCP-S219.jpg",
     "status": "Active",
     "short_description": "The S219 Lounge Chair combines modern style with exceptional comfort, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed with durable materials and a contemporary finish, it provides a comfortable seating experience while enhancing any interior.",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-S255",
@@ -11883,7 +11886,10 @@
     "image": "PT-RCP-S255.jpg",
     "status": "Active",
     "short_description": "The S255 Compressible Sofa features a modern and elegant design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed for comfort and durability, it offers stylish seating while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S203",
@@ -11897,7 +11903,10 @@
     "image": "PT-RCP-SOFA-S203.jpg",
     "status": "Active",
     "short_description": "The S203 Compressible Sofa features a modern and versatile design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed for comfort and durability, it provides stylish seating while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S205",
@@ -11911,7 +11920,10 @@
     "image": "PT-RCP-SOFA-S205.jpg",
     "status": "Active",
     "short_description": "The S205 Compressible Sofa features a modern and spacious design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Built for comfort and durability, it offers stylish seating while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S210",
@@ -11925,7 +11937,10 @@
     "image": "PT-RCP-SOFA-S210.jpg",
     "status": "Active",
     "short_description": "The S210 Compressible Sofa features a versatile modular design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed for flexibility, comfort, and durability, it can be arranged to suit different layouts while enhancing modern interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S211",
@@ -11939,7 +11954,10 @@
     "image": "PT-RCP-SOFA-S211.jpg",
     "status": "Active",
     "short_description": "The S211 Compressible Sofa features a modern and elegant design, offering exceptional comfort for offices, reception areas, lounges, hotels, and commercial spaces. Built with durable materials and quality craftsmanship, it provides stylish seating while enhancing any contemporary interior.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S212",
@@ -11953,7 +11971,10 @@
     "image": "PT-RCP-SOFA-S212.jpg",
     "status": "Active",
     "short_description": "The S212 Compressible Sofa features a modern and compact design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Built for comfort and durability, it offers a stylish seating solution that complements contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S216",
@@ -11967,7 +11988,10 @@
     "image": "PT-RCP-SOFA-S216.jpg",
     "status": "Active",
     "short_description": "The S216 Compressible Sofa features a modern and space-saving design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed for comfort and durability, it offers a practical seating solution while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S218-3",
@@ -11981,7 +12005,10 @@
     "image": "PT-RCP-SOFA-S218-3.jpg",
     "status": "Active",
     "short_description": "The S218-3 Compressible Sofa features a modern and spacious design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Built for comfort and durability, it provides stylish seating while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S253",
@@ -11995,7 +12022,10 @@
     "image": "PT-RCP-SOFA-S253.jpg",
     "status": "Active",
     "short_description": "The S253 Compressible Sofa features a modern and stylish design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Designed for comfort and durability, it provides elegant seating while complementing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S254",
@@ -12009,7 +12039,10 @@
     "image": "PT-RCP-SOFA-S254.jpg",
     "status": "Active",
     "short_description": "The S254 Compressible Sofa features a modern and comfortable design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Built with durable materials and quality craftsmanship, it provides stylish seating while enhancing contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SOFA-S256",
@@ -12023,7 +12056,10 @@
     "image": "PT-RCP-SOFA-S256.jpg",
     "status": "Active",
     "short_description": "The S256 Compressible Sofa features a sleek and modern design, making it ideal for offices, reception areas, lounges, hotels, and commercial spaces. Built with durable materials for lasting comfort, it provides a stylish seating solution that enhances contemporary interiors.",
-    "level3": "Compressed Sofa"
+    "level3": "Compressed Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-236",
@@ -12037,7 +12073,10 @@
     "image": "PT-RCP-H-236.jpg",
     "status": "Active",
     "short_description": "The High Back Sofa H-236 is designed to provide privacy, comfort, and flexibility for offices, co-working spaces, reception areas, libraries, educational institutions, and commercial interiors. Featuring premium fabric upholstery, a high-back acoustic design, durable metal legs, and an optional integrated writing table, it creates a comfortable semi-private space for focused work, informal meetings, and collaborative discussions.",
-    "level3": "High Back Sofa"
+    "level3": "High Back Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5216",
@@ -12051,7 +12090,10 @@
     "image": "PT-RCP-H-5216.jpg",
     "status": "Active",
     "short_description": "The High Back Sofa H-5216 is designed to provide privacy, comfort, and contemporary style for offices, reception areas, lounges, co-working spaces, hotels, and commercial interiors. Featuring premium fabric or PU upholstery, a high-back design, and sturdy metal legs, it creates a comfortable seating environment while helping to reduce surrounding noise and distractions.",
-    "level3": "High Back Sofa"
+    "level3": "High Back Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-593",
@@ -12065,7 +12107,10 @@
     "image": "PT-RCP-H-593.jpg",
     "status": "Active",
     "short_description": "The High Back Sofa H-593 is designed to provide privacy, comfort, and modern style for offices, co-working spaces, reception areas, lounges, libraries, hotels, and collaborative environments. Featuring premium fabric upholstery, high-density cushioning, and durable metal legs, its high-back design helps create a semi-private seating area that supports focused work, informal meetings, and comfortable relaxation.",
-    "level3": "High Back Sofa"
+    "level3": "High Back Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-220",
@@ -12079,7 +12124,10 @@
     "image": "PT-RCP-H-220.jpg",
     "status": "Active",
     "short_description": "H-220 Sculptural “Pebble” Lounge Chair",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-246",
@@ -12093,7 +12141,10 @@
     "image": "PT-RCP-H-246.jpg",
     "status": "Active",
     "short_description": "Lounge Chair H-246",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5251-1",
@@ -12107,7 +12158,10 @@
     "image": "PT-RCP-H-5251-1.jpg",
     "status": "Active",
     "short_description": "Mid-Century Modern Shell Chair (Model: H-5251-1)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5252",
@@ -12121,7 +12175,10 @@
     "image": "PT-RCP-H-5252.jpg",
     "status": "Active",
     "short_description": "H-5252 Modern Barrel Lounge Chair",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5257",
@@ -12135,7 +12192,10 @@
     "image": "PT-RCP-H-5257.jpg",
     "status": "Active",
     "short_description": "H-5257 Chic Accent Chair with Two-Tone Legs",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5276",
@@ -12149,7 +12209,10 @@
     "image": "PT-RCP-H-5276.jpg",
     "status": "Active",
     "short_description": "Retro-Modern Lounge Chair (Model: H-5276)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5276-1",
@@ -12163,7 +12226,10 @@
     "image": "PT-RCP-H-5276-1.jpg",
     "status": "Active",
     "short_description": "Modern Swivel Accent Chair (Model: H-5276-1)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5278",
@@ -12177,7 +12243,10 @@
     "image": "PT-RCP-H-5278.jpg",
     "status": "Active",
     "short_description": "The H-5278 Modern Lounge Chair Collection",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5279",
@@ -12191,7 +12260,10 @@
     "image": "PT-RCP-H-5279.jpg",
     "status": "Active",
     "short_description": "Modern Upholstered Lounge Chair (Model: H-5279)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5280",
@@ -12205,7 +12277,10 @@
     "image": "PT-RCP-H-5280.jpg",
     "status": "Active",
     "short_description": "Contemporary Sculptural Armchair (Model: H-5280)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5280-1",
@@ -12219,7 +12294,10 @@
     "image": "PT-RCP-H-5280-1.jpg",
     "status": "Active",
     "short_description": "Modern Swivel Lounge Chair (Model: H-5280-1)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5281",
@@ -12233,7 +12311,10 @@
     "image": "PT-RCP-H-5281.jpg",
     "status": "Active",
     "short_description": "Scandinavian Inspired High-Back Armchair (Model: H-5281)",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-YY-045",
@@ -12247,7 +12328,10 @@
     "image": "PT-RCP-YY-045.jpg",
     "status": "Active",
     "short_description": "The Lounge Chair YY-045 combines sleek curves with geometric structure to break away from the monotony of traditional seating design. Suitable for both open collaborative spaces and private corners, it serves as a stylish accent piece that enhances any modern interior. With high-resilience molded foam and breathable fabric or PU upholstery, it delivers the perfect balance of support, comfort, and contemporary aesthetics.",
-    "level3": "Lounge Chair"
+    "level3": "Lounge Chair",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-248",
@@ -12261,7 +12345,10 @@
     "image": "PT-RCP-H-248.jpg",
     "status": "Active",
     "short_description": "The Modular Sofa H-248 breaks away from traditional seating layouts with its Tetris-inspired free-configuration design. Built for flexibility and modern spatial planning, its modular units can be freely combined into single chairs, sectional sofas, or curved conversation zones, making it ideal for dynamic and evolving environments such as open-plan offices, breakout areas, co-working spaces, and temporary meeting setups.",
-    "level3": "Modular Sofa"
+    "level3": "Modular Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-249",
@@ -12275,7 +12362,10 @@
     "image": "PT-RCP-H-249.jpg",
     "status": "Active",
     "short_description": "The Modular Sofa H-249 is designed to deliver exceptional comfort, modern aesthetics, and a sense of effortless relaxation. Featuring premium fabric upholstery, high-density molded foam, and ergonomic support, it creates a soft, cloud-like seating experience. Its fluid, unconventional curves break away from rigid design conventions, embodying a sense of freedom and contemporary elegance suitable for modern interior environments.",
-    "level3": "Modular Sofa"
+    "level3": "Modular Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5152",
@@ -12289,7 +12379,10 @@
     "image": "PT-RCP-H-5152.jpg",
     "status": "Active",
     "short_description": "The Modular Sofa H-5152 is a versatile seating solution designed to create flexible and collaborative spaces for offices, educational institutions, reception areas, lounges, libraries, and public environments. Featuring modular corner and triangular seating units with premium fabric or PU upholstery and an anti-slip base, it allows users to configure seating layouts that suit a wide range of interior spaces.",
-    "level3": "Modular Sofa"
+    "level3": "Modular Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-201",
@@ -12303,7 +12396,10 @@
     "image": "PT-RCP-H-201.jpg",
     "status": "Active",
     "short_description": "The Sofa H-201 is designed to provide comfort, durability, and modern simplicity for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-202",
@@ -12317,7 +12413,10 @@
     "image": "PT-RCP-H-202.jpg",
     "status": "Active",
     "short_description": "The Sofa H-202 is designed to provide comfort, durability, and modern functionality for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-203",
@@ -12331,7 +12430,10 @@
     "image": "PT-RCP-H-203.jpg",
     "status": "Active",
     "short_description": "The Sofa H-203 is designed to provide comfort, durability, and modern functionality for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-204",
@@ -12345,7 +12447,10 @@
     "image": "PT-RCP-H-204.jpg",
     "status": "Active",
     "short_description": "The Sofa H-204 is designed to provide comfort, durability, and modern simplicity for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-206",
@@ -12359,7 +12464,10 @@
     "image": "PT-RCP-H-206.jpg",
     "status": "Active",
     "short_description": "The Sofa H-206 is designed to provide comfort, durability, and modern elegance for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-210",
@@ -12373,7 +12481,10 @@
     "image": "PT-RCP-H-210.jpg",
     "status": "Active",
     "short_description": "The Sofa H-210 is designed to provide comfort, durability, and modern style for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-215",
@@ -12387,7 +12498,10 @@
     "image": "PT-RCP-H-215.jpg",
     "status": "Active",
     "short_description": "The Sofa H-215 is designed to provide comfort, durability, and modern styling for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-218",
@@ -12401,7 +12515,10 @@
     "image": "PT-RCP-H-218.jpg",
     "status": "Active",
     "short_description": "The Sofa H-218 is designed to provide comfort, durability, and modern simplicity for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-224",
@@ -12415,7 +12532,10 @@
     "image": "PT-RCP-H-224.jpg",
     "status": "Active",
     "short_description": "The Sofa H-224 is designed to provide comfort, durability, and modern functionality for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it offers stable support, long-lasting performance, and a clean contemporary appearance suitable for various interior settings.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-230",
@@ -12429,7 +12549,10 @@
     "image": "PT-RCP-H-230.jpg",
     "status": "Active",
     "short_description": "The Sofa H-230 is designed to provide comfort, durability, and modern simplicity for office lounges, reception areas, waiting rooms, and professional environments. Featuring fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean, contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-232",
@@ -12443,7 +12566,10 @@
     "image": "PT-RCP-H-232.jpg",
     "status": "Active",
     "short_description": "The Sofa H-232 is designed to provide comfort, durability, and modern simplicity for office lounges, reception areas, waiting rooms, and professional environments. Featuring fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean, contemporary look suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-241",
@@ -12457,7 +12583,10 @@
     "image": "PT-RCP-H-241.jpg",
     "status": "Active",
     "short_description": "The Sofa H-241 is designed to provide comfort, durability, and modern style for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean, contemporary appearance suitable for various interior settings.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5168",
@@ -12471,7 +12600,10 @@
     "image": "PT-RCP-H-5168.jpg",
     "status": "Active",
     "short_description": "The Sofa H-5168 is designed to provide comfort, durability, and modern style for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial and corporate interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5219",
@@ -12485,7 +12617,10 @@
     "image": "PT-RCP-H-5219.jpg",
     "status": "Active",
     "short_description": "The Sofa H-5219 is designed to provide comfort, durability, and modern versatility for office lounges, reception areas, waiting rooms, and professional environments. Featuring fabric upholstery with a sturdy metal leg structure, it delivers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SH-004",
@@ -12499,7 +12634,10 @@
     "image": "PT-RCP-SH-004.jpg",
     "status": "Active",
     "short_description": "The Sofa SH-004 is designed to provide comfort, durability, and modern style for office lounges, reception areas, waiting rooms, and professional environments. Featuring PU or fabric upholstery with a sturdy metal leg structure, it offers stable support, long-lasting performance, and a clean contemporary appearance suitable for various commercial interiors.",
-    "level3": "Sofa"
+    "level3": "Sofa",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-SCH-A-382",
@@ -161303,7 +161441,10 @@
       "reception seating",
       "LAYER"
     ],
-    "meta_description": "LAYER Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "LAYER Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-AIKA",
@@ -161333,7 +161474,10 @@
       "reception seating",
       "Aika"
     ],
-    "meta_description": "Aika Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Aika Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5132",
@@ -161363,7 +161507,10 @@
       "reception seating",
       "H-5132"
     ],
-    "meta_description": "Modular Sofa H-5132: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5132: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5130",
@@ -161393,7 +161540,10 @@
       "reception seating",
       "H-5130"
     ],
-    "meta_description": "Modular Sofa H-5130: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5130: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5121",
@@ -161423,7 +161573,10 @@
       "reception seating",
       "H-5121"
     ],
-    "meta_description": "Modular Sofa H-5121: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5121: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-251",
@@ -161453,7 +161606,10 @@
       "reception seating",
       "H-251"
     ],
-    "meta_description": "Modular Sofa H-251: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-251: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5228",
@@ -161483,7 +161639,10 @@
       "reception seating",
       "H-5228"
     ],
-    "meta_description": "Modular Sofa H-5228: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5228: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-WONKA",
@@ -161513,7 +161672,10 @@
       "reception seating",
       "Wonka"
     ],
-    "meta_description": "Wonka Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Wonka Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5120",
@@ -161543,7 +161705,10 @@
       "reception seating",
       "H-5120"
     ],
-    "meta_description": "Modular Sofa H-5120: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5120: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5148-2",
@@ -161573,7 +161738,10 @@
       "reception seating",
       "H-5148-2"
     ],
-    "meta_description": "Modular Sofa H-5148-2: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5148-2: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5219-M",
@@ -161603,7 +161771,10 @@
       "reception seating",
       "H-5219"
     ],
-    "meta_description": "Modular Sofa H-5219: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5219: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SQ-014",
@@ -161633,7 +161804,10 @@
       "reception seating",
       "SQ-014"
     ],
-    "meta_description": "Modular Sofa SQ-014: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa SQ-014: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5136",
@@ -161663,7 +161837,10 @@
       "reception seating",
       "H-5136"
     ],
-    "meta_description": "Modular Sofa H-5136: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5136: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5153",
@@ -161693,7 +161870,10 @@
       "reception seating",
       "H-5153"
     ],
-    "meta_description": "Modular Sofa H-5153: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5153: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5142",
@@ -161723,7 +161903,10 @@
       "reception seating",
       "H-5142"
     ],
-    "meta_description": "Modular Sofa H-5142: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5142: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5149",
@@ -161753,7 +161936,10 @@
       "reception seating",
       "H-5149"
     ],
-    "meta_description": "Modular Sofa H-5149: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5149: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5188",
@@ -161783,7 +161969,10 @@
       "reception seating",
       "H-5188"
     ],
-    "meta_description": "Modular Sofa H-5188: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5188: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SQ-001",
@@ -161813,7 +162002,10 @@
       "reception seating",
       "SQ-001"
     ],
-    "meta_description": "Modular Sofa SQ-001: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa SQ-001: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5169",
@@ -161843,7 +162035,10 @@
       "reception seating",
       "H-5169"
     ],
-    "meta_description": "Modular Sofa H-5169: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5169: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5147",
@@ -161873,7 +162068,10 @@
       "reception seating",
       "H-5147"
     ],
-    "meta_description": "Modular Sofa H-5147: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5147: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5143",
@@ -161903,7 +162101,10 @@
       "reception seating",
       "H-5143"
     ],
-    "meta_description": "Modular Sofa H-5143: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5143: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5135",
@@ -161933,7 +162134,10 @@
       "reception seating",
       "H-5135"
     ],
-    "meta_description": "Modular Sofa H-5135: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5135: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5133",
@@ -161963,7 +162167,10 @@
       "reception seating",
       "H-5133"
     ],
-    "meta_description": "Modular Sofa H-5133: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5133: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SH-003",
@@ -161993,7 +162200,10 @@
       "reception seating",
       "SH-003"
     ],
-    "meta_description": "Modular Sofa SH-003: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa SH-003: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5160",
@@ -162023,7 +162233,10 @@
       "reception seating",
       "H-5160"
     ],
-    "meta_description": "Modular Sofa H-5160: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5160: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5150",
@@ -162053,7 +162266,10 @@
       "reception seating",
       "H-5150"
     ],
-    "meta_description": "Modular Sofa H-5150: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5150: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-PENINSULA-SOFA",
@@ -162083,7 +162299,10 @@
       "reception seating",
       "Peninsula"
     ],
-    "meta_description": "Peninsula Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Peninsula Modular Sofa: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5141",
@@ -162113,7 +162332,10 @@
       "reception seating",
       "H-5141"
     ],
-    "meta_description": "Modular Sofa H-5141: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5141: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5155",
@@ -162143,7 +162365,10 @@
       "reception seating",
       "H-5155"
     ],
-    "meta_description": "Modular Sofa H-5155: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5155: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5151",
@@ -162173,7 +162398,10 @@
       "reception seating",
       "H-5151"
     ],
-    "meta_description": "Modular Sofa H-5151: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5151: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5134",
@@ -162203,7 +162431,10 @@
       "reception seating",
       "H-5134"
     ],
-    "meta_description": "Modular Sofa H-5134: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5134: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-254",
@@ -162233,7 +162464,10 @@
       "leather office sofa",
       "H-254"
     ],
-    "meta_description": "Office Sofa H-254: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-254: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-252",
@@ -162263,7 +162497,10 @@
       "leather office sofa",
       "H-252"
     ],
-    "meta_description": "Office Sofa H-252: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-252: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-253",
@@ -162293,7 +162530,10 @@
       "leather office sofa",
       "H-253"
     ],
-    "meta_description": "Office Sofa H-253: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-253: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-208",
@@ -162323,7 +162563,10 @@
       "leather office sofa",
       "H-208"
     ],
-    "meta_description": "Office Sofa H-208: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-208: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-209",
@@ -162353,7 +162596,10 @@
       "leather office sofa",
       "H-209"
     ],
-    "meta_description": "Office Sofa H-209: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-209: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-238",
@@ -162383,7 +162629,10 @@
       "leather office sofa",
       "H-238"
     ],
-    "meta_description": "Office Sofa H-238: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-238: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-239",
@@ -162413,7 +162662,10 @@
       "leather office sofa",
       "H-239"
     ],
-    "meta_description": "Office Sofa H-239: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-239: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-211",
@@ -162443,7 +162695,10 @@
       "leather office sofa",
       "H-211"
     ],
-    "meta_description": "Office Sofa H-211: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-211: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-212",
@@ -162473,7 +162728,10 @@
       "leather office sofa",
       "H-212"
     ],
-    "meta_description": "Office Sofa H-212: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-212: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-240",
@@ -162503,7 +162761,10 @@
       "leather office sofa",
       "H-240"
     ],
-    "meta_description": "Office Sofa H-240: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-240: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-231",
@@ -162533,7 +162794,10 @@
       "leather office sofa",
       "H-231"
     ],
-    "meta_description": "Office Sofa H-231: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-231: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-225",
@@ -162563,7 +162827,10 @@
       "leather office sofa",
       "H-225"
     ],
-    "meta_description": "Office Sofa H-225: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-225: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5017",
@@ -162593,7 +162860,10 @@
       "leather office sofa",
       "H-5017"
     ],
-    "meta_description": "Office Sofa H-5017: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5017: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5029",
@@ -162623,7 +162893,10 @@
       "leather office sofa",
       "H-5029"
     ],
-    "meta_description": "Office Sofa H-5029: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5029: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-7120",
@@ -162653,7 +162926,10 @@
       "leather office sofa",
       "H-7120"
     ],
-    "meta_description": "Office Sofa H-7120: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-7120: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8248",
@@ -162683,7 +162959,10 @@
       "leather office sofa",
       "H-8248"
     ],
-    "meta_description": "Office Sofa H-8248: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8248: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8055",
@@ -162713,7 +162992,10 @@
       "leather office sofa",
       "H-8055"
     ],
-    "meta_description": "Office Sofa H-8055: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8055: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-205",
@@ -162743,7 +163025,10 @@
       "leather office sofa",
       "H-205"
     ],
-    "meta_description": "Office Sofa H-205: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-205: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-207",
@@ -162773,7 +163058,10 @@
       "leather office sofa",
       "H-207"
     ],
-    "meta_description": "Office Sofa H-207: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-207: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8254",
@@ -162803,7 +163091,10 @@
       "leather office sofa",
       "H-8254"
     ],
-    "meta_description": "Office Sofa H-8254: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8254: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5007",
@@ -162833,7 +163124,10 @@
       "leather office sofa",
       "H-5007"
     ],
-    "meta_description": "Office Sofa H-5007: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5007: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8224",
@@ -162863,7 +163157,10 @@
       "leather office sofa",
       "H-8224"
     ],
-    "meta_description": "Office Sofa H-8224: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8224: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8214",
@@ -162893,7 +163190,10 @@
       "leather office sofa",
       "H-8214"
     ],
-    "meta_description": "Office Sofa H-8214: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8214: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8202",
@@ -162923,7 +163223,10 @@
       "leather office sofa",
       "H-8202"
     ],
-    "meta_description": "Office Sofa H-8202: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8202: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8021",
@@ -162953,7 +163256,10 @@
       "leather office sofa",
       "H-8021"
     ],
-    "meta_description": "Office Sofa H-8021: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-8021: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-243",
@@ -162983,7 +163289,10 @@
       "leather office sofa",
       "H-243"
     ],
-    "meta_description": "Office Sofa H-243: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-243: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-MAX-SHORT-BACK",
@@ -163013,7 +163322,10 @@
       "leather office sofa",
       "MAX Short-Back"
     ],
-    "meta_description": "MAX Short-Back Office Sofa: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "MAX Short-Back Office Sofa: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-MAX-HIGH-BACK",
@@ -163043,7 +163355,10 @@
       "privacy sofa",
       "MAX"
     ],
-    "meta_description": "MAX High-Back Booth Sofa: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "MAX High-Back Booth Sofa: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-221",
@@ -163073,7 +163388,10 @@
       "leather office sofa",
       "H-221"
     ],
-    "meta_description": "Office Sofa H-221: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-221: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5028",
@@ -163103,7 +163421,10 @@
       "leather office sofa",
       "H-5028"
     ],
-    "meta_description": "Office Sofa H-5028: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5028: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5157",
@@ -163133,7 +163454,10 @@
       "leather office sofa",
       "H-5157"
     ],
-    "meta_description": "Office Sofa H-5157: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5157: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5168-BLACK-LEG",
@@ -163163,7 +163487,10 @@
       "leather office sofa",
       "H-5168 Black Leg"
     ],
-    "meta_description": "Office Sofa H-5168 Black Leg: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5168 Black Leg: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5168-MOVABLE-SEAT",
@@ -163193,7 +163520,10 @@
       "leather office sofa",
       "H-5168 Movable Seat"
     ],
-    "meta_description": "Office Sofa H-5168 Movable Seat: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5168 Movable Seat: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5168-FIXED-SEAT-METAL-LEGS",
@@ -163223,7 +163553,10 @@
       "leather office sofa",
       "H-5168 Fixed Seat, Metal Legs"
     ],
-    "meta_description": "Office Sofa H-5168 Fixed Seat, Metal Legs: upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5168 Fixed Seat, Metal Legs: upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5233",
@@ -163253,7 +163586,10 @@
       "leather office sofa",
       "H-5233"
     ],
-    "meta_description": "Office Sofa H-5233: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5233: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5030",
@@ -163283,7 +163619,10 @@
       "leather office sofa",
       "H-5030"
     ],
-    "meta_description": "Office Sofa H-5030: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5030: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5003",
@@ -163313,7 +163652,10 @@
       "leather office sofa",
       "H-5003"
     ],
-    "meta_description": "Office Sofa H-5003: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5003: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5235",
@@ -163343,7 +163685,10 @@
       "leather office sofa",
       "H-5235"
     ],
-    "meta_description": "Office Sofa H-5235: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5235: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5025",
@@ -163373,7 +163718,10 @@
       "leather office sofa",
       "H-5025"
     ],
-    "meta_description": "Office Sofa H-5025: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-5025: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-BS-070",
@@ -163403,7 +163751,10 @@
       "leather office sofa",
       "BS-070"
     ],
-    "meta_description": "Office Sofa BS-070: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa BS-070: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-215-1",
@@ -163433,7 +163784,10 @@
       "office lounge sofa",
       "H-215-1"
     ],
-    "meta_description": "Sectional Sofa H-215-1: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Sectional Sofa H-215-1: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-215-2",
@@ -163463,7 +163817,10 @@
       "office lounge sofa",
       "H-215-2"
     ],
-    "meta_description": "Sectional Sofa H-215-2: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Sectional Sofa H-215-2: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-221-L",
@@ -163493,7 +163850,10 @@
       "office lounge sofa",
       "H-221"
     ],
-    "meta_description": "Sectional Sofa H-221: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Sectional Sofa H-221: L-shaped sectional lounge sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-233",
@@ -163523,7 +163883,10 @@
       "lounge sofa",
       "H-233"
     ],
-    "meta_description": "Curved Sofa H-233: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Curved Sofa H-233: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-222",
@@ -163553,7 +163916,10 @@
       "lounge sofa",
       "H-222"
     ],
-    "meta_description": "Curved Sofa H-222: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Curved Sofa H-222: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-219",
@@ -163583,7 +163949,10 @@
       "leather office sofa",
       "H-219"
     ],
-    "meta_description": "Office Sofa H-219: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Office Sofa H-219: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5108",
@@ -163613,7 +163982,10 @@
       "leather office sofa",
       "H-5108"
     ],
-    "meta_description": "Reception Sofa H-5108: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5108: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5026",
@@ -163643,7 +164015,10 @@
       "leather office sofa",
       "H-5026"
     ],
-    "meta_description": "Reception Sofa H-5026: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5026: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5158",
@@ -163673,7 +164048,10 @@
       "leather office sofa",
       "H-5158"
     ],
-    "meta_description": "Reception Sofa H-5158: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5158: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5170",
@@ -163703,7 +164081,10 @@
       "reception seating",
       "H-5170"
     ],
-    "meta_description": "Modular Sofa H-5170: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5170: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5023",
@@ -163733,7 +164114,10 @@
       "privacy sofa",
       "H-5023"
     ],
-    "meta_description": "High-Back Booth Sofa H-5023: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5023: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5018",
@@ -163763,7 +164147,10 @@
       "leather office sofa",
       "H-5018"
     ],
-    "meta_description": "Reception Sofa H-5018: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5018: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5027",
@@ -163793,7 +164180,10 @@
       "leather office sofa",
       "H-5027"
     ],
-    "meta_description": "Reception Sofa H-5027: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5027: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5018-B",
@@ -163823,7 +164213,10 @@
       "leather office sofa",
       "H-5018"
     ],
-    "meta_description": "Reception Sofa H-5018 (Version B): upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5018 (Version B): upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5022",
@@ -163853,7 +164246,10 @@
       "leather office sofa",
       "H-5022"
     ],
-    "meta_description": "Reception Sofa H-5022: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5022: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-237",
@@ -163883,7 +164279,10 @@
       "privacy sofa",
       "H-237"
     ],
-    "meta_description": "High-Back Booth Sofa H-237: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-237: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-236-DOUBLE-COMBINATION",
@@ -163913,7 +164312,10 @@
       "privacy sofa",
       "H-236 Double Combination"
     ],
-    "meta_description": "High-Back Booth Sofa H-236 Double Combination: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-236 Double Combination: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5159",
@@ -163943,7 +164345,10 @@
       "leather office sofa",
       "H-5159"
     ],
-    "meta_description": "Reception Sofa H-5159: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5159: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5156",
@@ -163973,7 +164378,10 @@
       "leather office sofa",
       "H-5156"
     ],
-    "meta_description": "Reception Sofa H-5156: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5156: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5014",
@@ -164003,7 +164411,10 @@
       "leather office sofa",
       "H-5014"
     ],
-    "meta_description": "Reception Sofa H-5014: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5014: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-236-WITH-WRITING-BOARD",
@@ -164033,7 +164444,10 @@
       "privacy sofa",
       "H-236 with Writing Board"
     ],
-    "meta_description": "High-Back Booth Sofa H-236 with Writing Board: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-236 with Writing Board: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-A-593-DOUBLE-COMBINATION",
@@ -164063,7 +164477,10 @@
       "privacy sofa",
       "A-593 Double Combination"
     ],
-    "meta_description": "High-Back Booth Sofa A-593 Double Combination: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa A-593 Double Combination: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-333",
@@ -164093,7 +164510,10 @@
       "leather office sofa",
       "H-333"
     ],
-    "meta_description": "Reception Sofa H-333: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-333: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5234",
@@ -164123,7 +164543,10 @@
       "lounge sofa",
       "H-5234"
     ],
-    "meta_description": "Curved Sofa H-5234: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Curved Sofa H-5234: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5236",
@@ -164153,7 +164576,10 @@
       "lounge sofa",
       "H-5236"
     ],
-    "meta_description": "Curved Sofa H-5236: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Curved Sofa H-5236: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5131",
@@ -164183,7 +164609,10 @@
       "privacy sofa",
       "H-5131"
     ],
-    "meta_description": "High-Back Booth Sofa H-5131: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5131: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5126",
@@ -164213,7 +164642,10 @@
       "quiet pod",
       "H-5126"
     ],
-    "meta_description": "Privacy Booth Pod H-5126: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Privacy Booth Pod H-5126: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5123",
@@ -164243,7 +164675,10 @@
       "privacy sofa",
       "H-5123"
     ],
-    "meta_description": "High-Back Booth Sofa H-5123: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5123: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5026-B",
@@ -164273,7 +164708,10 @@
       "leather office sofa",
       "H-5026"
     ],
-    "meta_description": "Reception Sofa H-5026 (Version B): upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5026 (Version B): upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-223-COMBINATION",
@@ -164303,7 +164741,10 @@
       "lounge sofa",
       "H-223 Combination"
     ],
-    "meta_description": "Curved Sofa H-223 Combination: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Curved Sofa H-223 Combination: curved upholstered lobby sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-223",
@@ -164333,7 +164774,10 @@
       "leather office sofa",
       "H-223"
     ],
-    "meta_description": "Reception Sofa H-223: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-223: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5218",
@@ -164363,7 +164807,10 @@
       "privacy sofa",
       "H-5218"
     ],
-    "meta_description": "High-Back Booth Sofa H-5218: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5218: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5122",
@@ -164393,7 +164840,10 @@
       "privacy sofa",
       "H-5122"
     ],
-    "meta_description": "High-Back Booth Sofa H-5122: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5122: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5122-1",
@@ -164423,7 +164873,10 @@
       "privacy sofa",
       "H-5122-1"
     ],
-    "meta_description": "High-Back Booth Sofa H-5122-1: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5122-1: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5129-1",
@@ -164453,7 +164906,10 @@
       "privacy sofa",
       "H-5129-1"
     ],
-    "meta_description": "High-Back Booth Sofa H-5129-1: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5129-1: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5129",
@@ -164483,7 +164939,10 @@
       "privacy sofa",
       "H-5129"
     ],
-    "meta_description": "High-Back Booth Sofa H-5129: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5129: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5109",
@@ -164513,7 +164972,10 @@
       "privacy sofa",
       "H-5109"
     ],
-    "meta_description": "High-Back Booth Sofa H-5109: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5109: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8288",
@@ -164543,7 +165005,10 @@
       "leather office sofa",
       "H-8288"
     ],
-    "meta_description": "Reception Sofa H-8288: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-8288: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5031",
@@ -164573,7 +165038,10 @@
       "leather office sofa",
       "H-5031"
     ],
-    "meta_description": "Reception Sofa H-5031: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5031: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5016",
@@ -164603,7 +165071,10 @@
       "leather office sofa",
       "H-5016"
     ],
-    "meta_description": "Reception Sofa H-5016: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5016: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5118",
@@ -164633,7 +165104,10 @@
       "privacy sofa",
       "H-5118"
     ],
-    "meta_description": "High-Back Booth Sofa H-5118: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5118: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-SI-065",
@@ -164663,7 +165137,10 @@
       "quiet pod",
       "SI-065"
     ],
-    "meta_description": "Privacy Booth Pod SI-065: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Privacy Booth Pod SI-065: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5119",
@@ -164693,7 +165170,10 @@
       "armchair",
       "H-5119"
     ],
-    "meta_description": "Wing Lounge Chair H-5119: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Wing Lounge Chair H-5119: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5020",
@@ -164723,7 +165203,10 @@
       "leather office sofa",
       "H-5020"
     ],
-    "meta_description": "Reception Sofa H-5020: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5020: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5127",
@@ -164753,7 +165236,10 @@
       "reception seating",
       "H-5127"
     ],
-    "meta_description": "Modular Sofa H-5127: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Modular Sofa H-5127: modular lounge sofa for lobbies and breakout areas. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5140",
@@ -164783,7 +165269,10 @@
       "leather office sofa",
       "H-5140"
     ],
-    "meta_description": "Reception Sofa H-5140: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5140: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5112",
@@ -164813,7 +165302,10 @@
       "quiet pod",
       "H-5112"
     ],
-    "meta_description": "Privacy Booth Pod H-5112: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Privacy Booth Pod H-5112: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5156-B",
@@ -164843,7 +165335,10 @@
       "quiet pod",
       "H-5156"
     ],
-    "meta_description": "Privacy Booth Pod H-5156: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Privacy Booth Pod H-5156: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-MOON-SOFA",
@@ -164873,7 +165368,10 @@
       "quiet pod",
       "Moon"
     ],
-    "meta_description": "Moon Privacy Booth Pod: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Moon Privacy Booth Pod: enclosed privacy booth for offices. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5009",
@@ -164903,7 +165401,10 @@
       "leather office sofa",
       "H-5009"
     ],
-    "meta_description": "Reception Sofa H-5009: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5009: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-8281",
@@ -164933,7 +165434,10 @@
       "leather office sofa",
       "H-8281"
     ],
-    "meta_description": "Reception Sofa H-8281: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-8281: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5185-SHORT-BACK",
@@ -164963,7 +165467,10 @@
       "leather office sofa",
       "H-5185 Short Back"
     ],
-    "meta_description": "Reception Sofa H-5185 Short Back: upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5185 Short Back: upholstered office and reception sofa. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5011",
@@ -164993,7 +165500,10 @@
       "leather office sofa",
       "H-5011"
     ],
-    "meta_description": "Reception Sofa H-5011: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5011: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5019",
@@ -165023,7 +165533,10 @@
       "leather office sofa",
       "H-5019"
     ],
-    "meta_description": "Reception Sofa H-5019: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5019: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5166",
@@ -165053,7 +165566,10 @@
       "leather office sofa",
       "H-5166"
     ],
-    "meta_description": "Reception Sofa H-5166: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5166: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5185-HIGH-BACK",
@@ -165083,7 +165599,10 @@
       "privacy sofa",
       "H-5185 High Back"
     ],
-    "meta_description": "High-Back Booth Sofa H-5185 High Back: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "High-Back Booth Sofa H-5185 High Back: high-back booth seating for open-plan offices. Custom sizes, project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5137",
@@ -165113,7 +165632,10 @@
       "leather office sofa",
       "H-5137"
     ],
-    "meta_description": "Reception Sofa H-5137: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5137: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5139",
@@ -165143,7 +165665,10 @@
       "leather office sofa",
       "H-5139"
     ],
-    "meta_description": "Reception Sofa H-5139: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5139: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5005",
@@ -165173,7 +165698,10 @@
       "leather office sofa",
       "H-5005"
     ],
-    "meta_description": "Reception Sofa H-5005: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5005: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5004",
@@ -165203,7 +165731,10 @@
       "leather office sofa",
       "H-5004"
     ],
-    "meta_description": "Reception Sofa H-5004: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa H-5004: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-VS-063",
@@ -165233,7 +165764,10 @@
       "leather office sofa",
       "VS-063"
     ],
-    "meta_description": "Reception Sofa VS-063: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Reception Sofa VS-063: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-5289-HIGH-BACK",
@@ -165263,7 +165797,10 @@
       "armchair",
       "H-5289 High Back"
     ],
-    "meta_description": "Lounge Chair H-5289 High Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5289 High Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5289-SHORT-BACK",
@@ -165293,7 +165830,10 @@
       "armchair",
       "H-5289 Short Back"
     ],
-    "meta_description": "Lounge Chair H-5289 Short Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5289 Short Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-245",
@@ -165323,7 +165863,10 @@
       "armchair",
       "H-245"
     ],
-    "meta_description": "Lounge Chair H-245: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-245: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5268",
@@ -165353,7 +165896,10 @@
       "armchair",
       "H-5268"
     ],
-    "meta_description": "Lounge Chair H-5268: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5268: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-ST-021",
@@ -165383,7 +165929,10 @@
       "armchair",
       "ST-021"
     ],
-    "meta_description": "Lounge Chair ST-021: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair ST-021: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5246",
@@ -165413,7 +165962,10 @@
       "armchair",
       "H-5246"
     ],
-    "meta_description": "Lounge Chair H-5246: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5246: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5144",
@@ -165443,7 +165995,10 @@
       "armchair",
       "H-5144"
     ],
-    "meta_description": "Lounge Chair H-5144: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5144: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5209",
@@ -165473,7 +166028,10 @@
       "armchair",
       "H-5209"
     ],
-    "meta_description": "Lounge Chair H-5209: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5209: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5209-1",
@@ -165503,7 +166061,10 @@
       "armchair",
       "H-5209-1"
     ],
-    "meta_description": "Lounge Chair H-5209-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5209-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5250",
@@ -165533,7 +166094,10 @@
       "armchair",
       "H-5250"
     ],
-    "meta_description": "Lounge Chair H-5250: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5250: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5113",
@@ -165563,7 +166127,10 @@
       "armchair",
       "H-5113"
     ],
-    "meta_description": "Lounge Chair H-5113: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5113: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5105",
@@ -165593,7 +166160,10 @@
       "armchair",
       "H-5105"
     ],
-    "meta_description": "Lounge Chair H-5105: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5105: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-8291",
@@ -165623,7 +166193,10 @@
       "armchair",
       "H-8291"
     ],
-    "meta_description": "Lounge Chair H-8291: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-8291: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5241",
@@ -165653,7 +166226,10 @@
       "armchair",
       "H-5241"
     ],
-    "meta_description": "Lounge Chair H-5241: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5241: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5114",
@@ -165683,7 +166259,10 @@
       "armchair",
       "H-5114"
     ],
-    "meta_description": "Lounge Chair H-5114: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5114: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-BIG-BANANA-CHAIR",
@@ -165713,7 +166292,10 @@
       "armchair",
       "Big Banana"
     ],
-    "meta_description": "Big Banana Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Big Banana Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-SMALL-BANANA-CHAIR",
@@ -165743,7 +166325,10 @@
       "armchair",
       "Small Banana"
     ],
-    "meta_description": "Small Banana Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Small Banana Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5237",
@@ -165773,7 +166358,10 @@
       "armchair",
       "H-5237"
     ],
-    "meta_description": "Lounge Chair H-5237: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5237: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5264",
@@ -165803,7 +166391,10 @@
       "armchair",
       "H-5264"
     ],
-    "meta_description": "Lounge Chair H-5264: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5264: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5181",
@@ -165833,7 +166424,10 @@
       "armchair",
       "H-5181"
     ],
-    "meta_description": "Lounge Chair H-5181: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5181: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5201",
@@ -165863,7 +166457,10 @@
       "armchair",
       "H-5201"
     ],
-    "meta_description": "Lounge Chair H-5201: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5201: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5239",
@@ -165893,7 +166490,10 @@
       "armchair",
       "H-5239"
     ],
-    "meta_description": "Lounge Chair H-5239: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5239: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5210",
@@ -165923,7 +166523,10 @@
       "armchair",
       "H-5210"
     ],
-    "meta_description": "Lounge Chair H-5210: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5210: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5211",
@@ -165953,7 +166556,10 @@
       "armchair",
       "H-5211"
     ],
-    "meta_description": "Lounge Chair H-5211: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5211: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5202",
@@ -165983,7 +166589,10 @@
       "armchair",
       "H-5202"
     ],
-    "meta_description": "Lounge Chair H-5202: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5202: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5282",
@@ -166013,7 +166622,10 @@
       "armchair",
       "H-5282"
     ],
-    "meta_description": "Lounge Chair H-5282: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5282: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5277",
@@ -166043,7 +166655,10 @@
       "armchair",
       "H-5277"
     ],
-    "meta_description": "Lounge Chair H-5277: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5277: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5229-1",
@@ -166073,7 +166688,10 @@
       "armchair",
       "H-5229-1"
     ],
-    "meta_description": "Lounge Chair H-5229-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5229-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5213-1",
@@ -166103,7 +166721,10 @@
       "armchair",
       "H-5213-1"
     ],
-    "meta_description": "Lounge Chair H-5213-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5213-1: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5111",
@@ -166133,7 +166754,10 @@
       "armchair",
       "H-5111"
     ],
-    "meta_description": "Lounge Chair H-5111: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5111: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5258",
@@ -166163,7 +166787,10 @@
       "armchair",
       "H-5258"
     ],
-    "meta_description": "Lounge Chair H-5258: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5258: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5262",
@@ -166193,7 +166820,10 @@
       "armchair",
       "H-5262"
     ],
-    "meta_description": "Lounge Chair H-5262: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5262: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5263",
@@ -166223,7 +166853,10 @@
       "armchair",
       "H-5263"
     ],
-    "meta_description": "Lounge Chair H-5263: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5263: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5248",
@@ -166253,7 +166886,10 @@
       "armchair",
       "H-5248"
     ],
-    "meta_description": "Lounge Chair H-5248: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5248: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5191",
@@ -166283,7 +166919,10 @@
       "armchair",
       "H-5191"
     ],
-    "meta_description": "Lounge Chair H-5191: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5191: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5238",
@@ -166313,7 +166952,10 @@
       "armchair",
       "H-5238"
     ],
-    "meta_description": "Lounge Chair H-5238: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5238: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-YK-046",
@@ -166343,7 +166985,10 @@
       "armchair",
       "YK-046"
     ],
-    "meta_description": "Lounge Chair YK-046: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair YK-046: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5200",
@@ -166373,7 +167018,10 @@
       "armchair",
       "H-5200"
     ],
-    "meta_description": "Lounge Chair H-5200: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5200: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5176",
@@ -166403,7 +167051,10 @@
       "armchair",
       "H-5176"
     ],
-    "meta_description": "Lounge Chair H-5176: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5176: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5199",
@@ -166433,7 +167084,10 @@
       "armchair",
       "H-5199"
     ],
-    "meta_description": "Lounge Chair H-5199: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5199: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5146",
@@ -166463,7 +167117,10 @@
       "armchair",
       "H-5146"
     ],
-    "meta_description": "Lounge Chair H-5146: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5146: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5213",
@@ -166493,7 +167150,10 @@
       "armchair",
       "H-5213"
     ],
-    "meta_description": "Lounge Chair H-5213: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5213: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5226",
@@ -166523,7 +167183,10 @@
       "armchair",
       "H-5226"
     ],
-    "meta_description": "Lounge Chair H-5226: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5226: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-242",
@@ -166553,7 +167216,10 @@
       "armchair",
       "H-242"
     ],
-    "meta_description": "Lounge Chair H-242: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-242: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5180",
@@ -166583,7 +167249,10 @@
       "armchair",
       "H-5180"
     ],
-    "meta_description": "Lounge Chair H-5180: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5180: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5248-B",
@@ -166613,7 +167282,10 @@
       "upholstered swivel chair",
       "H-5248"
     ],
-    "meta_description": "Swivel Leisure Chair H-5248: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5248: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5229",
@@ -166643,7 +167315,10 @@
       "armchair",
       "H-5229"
     ],
-    "meta_description": "Lounge Chair H-5229: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5229: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-M-001",
@@ -166673,7 +167348,10 @@
       "armchair",
       "M-001"
     ],
-    "meta_description": "Lounge Chair M-001: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair M-001: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-BS-098",
@@ -166703,7 +167381,10 @@
       "armchair",
       "BS-098"
     ],
-    "meta_description": "Lounge Chair BS-098: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair BS-098: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5287",
@@ -167063,7 +167744,10 @@
       "upholstered swivel chair",
       "H-5145-2"
     ],
-    "meta_description": "Swivel Leisure Chair H-5145-2: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5145-2: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5232",
@@ -167093,7 +167777,10 @@
       "upholstered swivel chair",
       "H-5232"
     ],
-    "meta_description": "Swivel Leisure Chair H-5232: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5232: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5192",
@@ -167123,7 +167810,10 @@
       "upholstered swivel chair",
       "H-5192"
     ],
-    "meta_description": "Swivel Leisure Chair H-5192: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5192: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5254",
@@ -167243,7 +167933,10 @@
       "upholstered swivel chair",
       "H-8113"
     ],
-    "meta_description": "Swivel Leisure Chair H-8113: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-8113: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5230-1",
@@ -167273,7 +167966,10 @@
       "upholstered swivel chair",
       "H-5230-1"
     ],
-    "meta_description": "Swivel Leisure Chair H-5230-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5230-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5231-1",
@@ -167303,7 +167999,10 @@
       "upholstered swivel chair",
       "H-5231-1"
     ],
-    "meta_description": "Swivel Leisure Chair H-5231-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5231-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5240",
@@ -167483,7 +168182,10 @@
       "armchair",
       "H-5286"
     ],
-    "meta_description": "Lounge Chair H-5286: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5286: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5206",
@@ -167573,7 +168275,10 @@
       "upholstered swivel chair",
       "H-5261"
     ],
-    "meta_description": "Swivel Leisure Chair H-5261: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5261: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5251-1-BS",
@@ -167663,7 +168368,10 @@
       "armchair",
       "H-5102"
     ],
-    "meta_description": "Lounge Chair H-5102: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5102: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5178",
@@ -167693,7 +168401,10 @@
       "upholstered swivel chair",
       "H-5178"
     ],
-    "meta_description": "Swivel Leisure Chair H-5178: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5178: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5190-B",
@@ -167753,7 +168464,10 @@
       "upholstered swivel chair",
       "H-5190-1"
     ],
-    "meta_description": "Swivel Leisure Chair H-5190-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5190-1: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5100",
@@ -167783,7 +168497,10 @@
       "armchair",
       "H-5100"
     ],
-    "meta_description": "Lounge Chair H-5100: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5100: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5110",
@@ -167813,7 +168530,10 @@
       "armchair",
       "H-5110"
     ],
-    "meta_description": "Round Lounge Chair H-5110: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Round Lounge Chair H-5110: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-HEXAGONAL-STOOL",
@@ -167873,7 +168593,10 @@
       "upholstered swivel chair",
       "H-5212"
     ],
-    "meta_description": "Swivel Leisure Chair H-5212: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5212: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-1534A",
@@ -167903,7 +168626,10 @@
       "upholstered swivel chair",
       "H-1534A"
     ],
-    "meta_description": "Upholstered Swivel Office Chair H-1534A: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Upholstered Swivel Office Chair H-1534A: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-1534B",
@@ -167933,7 +168659,10 @@
       "upholstered swivel chair",
       "H-1534B"
     ],
-    "meta_description": "Upholstered Swivel Office Chair H-1534B: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Upholstered Swivel Office Chair H-1534B: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5245-MS-005",
@@ -168053,7 +168782,10 @@
       "upholstered swivel chair",
       "H-5164"
     ],
-    "meta_description": "Swivel Leisure Chair H-5164: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Swivel Leisure Chair H-5164: upholstered swivel chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-POK-S1",
@@ -168413,7 +169145,10 @@
       "armchair",
       "H-229"
     ],
-    "meta_description": "Lounge Chair H-229: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-229: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-MOTHERS-EMBRACE",
@@ -168443,7 +169178,10 @@
       "armchair",
       "Mother’s Embrace"
     ],
-    "meta_description": "Mother’s Embrace Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Mother’s Embrace Lounge Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5117",
@@ -168473,7 +169211,10 @@
       "armchair",
       "H-5117"
     ],
-    "meta_description": "Lounge Chair H-5117: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-5117: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-YA-002-HIGH-BACK",
@@ -168503,7 +169244,10 @@
       "armchair",
       "YA-002 High Back"
     ],
-    "meta_description": "Lounge Chair YA-002 High Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair YA-002 High Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-LAYER-CHAIR",
@@ -168533,7 +169277,10 @@
       "armchair",
       "LAYER"
     ],
-    "meta_description": "LAYER Castor Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "LAYER Castor Chair: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-LAYER-STOOL",
@@ -168683,7 +169430,10 @@
       "armchair",
       "SI-060"
     ],
-    "meta_description": "Lounge Chair SI-060: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair SI-060: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-5287-A-LEG",
@@ -168923,7 +169673,10 @@
       "armchair",
       "NC01"
     ],
-    "meta_description": "Lounge Chair NC01: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair NC01: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-BS-183",
@@ -168953,7 +169706,10 @@
       "armchair",
       "BS-183"
     ],
-    "meta_description": "Lounge Chair BS-183: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair BS-183: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-243-ONE-SEAT-A-LEG",
@@ -168983,7 +169739,10 @@
       "armchair",
       "H-243 A-Leg"
     ],
-    "meta_description": "Lounge Chair H-243 A-Leg: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-243 A-Leg: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-YA-002-LOW-BACK",
@@ -169013,7 +169772,10 @@
       "armchair",
       "YA-002 Low Back"
     ],
-    "meta_description": "Lounge Chair YA-002 Low Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair YA-002 Low Back: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-H-243-2S",
@@ -169043,7 +169805,10 @@
       "leather office sofa",
       "H-243 Two-Seater"
     ],
-    "meta_description": "Two-Seater Loveseat H-243: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Two-Seater Loveseat H-243: upholstered office and reception sofa. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/sofas"
+    ]
   },
   {
     "sku": "PT-RCP-H-243-ONE-SEAT-B-LEG",
@@ -169073,7 +169838,10 @@
       "armchair",
       "H-243 B-Leg"
     ],
-    "meta_description": "Lounge Chair H-243 B-Leg: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore."
+    "meta_description": "Lounge Chair H-243 B-Leg: upholstered lounge chair. Custom colours and sizes, wholesale and project supply from PANDA COLLECTIONS Singapore.",
+    "also_in": [
+      "furniture-workplace/luxury-collection/lounge-chairs"
+    ]
   },
   {
     "sku": "PT-RCP-T-79T",
