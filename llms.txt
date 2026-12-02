@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7514 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7836 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -172,10 +172,10 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Interior Doors](https://pandatec.sg/products/furniture-workplace/custom-carpentry/interior-doors/): 15 products
     - [Wall Panels & Arc Profiles](https://pandatec.sg/products/furniture-workplace/custom-carpentry/wall-panels-arc-profiles/): 3 products
     - [Display & Storage Cabinets](https://pandatec.sg/products/furniture-workplace/custom-carpentry/display-storage-cabinets/): 6 products
-  - [Dining Furniture](https://pandatec.sg/products/furniture-workplace/dining-furniture/): 1042 products
+  - [Dining Furniture](https://pandatec.sg/products/furniture-workplace/dining-furniture/): 1079 products
     - [Banquette & Booth Seat](https://pandatec.sg/products/furniture-workplace/dining-furniture/banquette-booth-seat/): 104 products
-    - [Bar Stool](https://pandatec.sg/products/furniture-workplace/dining-furniture/bar-stool/): 37 products
-    - [Dining Chair](https://pandatec.sg/products/furniture-workplace/dining-furniture/dining-chair/): 279 products
+    - [Bar Stool](https://pandatec.sg/products/furniture-workplace/dining-furniture/bar-stool/): 47 products
+    - [Dining Chair](https://pandatec.sg/products/furniture-workplace/dining-furniture/dining-chair/): 306 products
     - [Dining Table](https://pandatec.sg/products/furniture-workplace/dining-furniture/dining-table/): 433 products
     - [Plastic Chair](https://pandatec.sg/products/furniture-workplace/dining-furniture/plastic-chair/): 189 products
   - [Hotel Accommodation](https://pandatec.sg/products/furniture-workplace/hotel-accommodation/): 229 products
@@ -206,11 +206,11 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Table & Floor Lamps](https://pandatec.sg/products/furniture-workplace/lighting/table-floor-lamps/): 42 products
     - [LED Downlights & Spotlights](https://pandatec.sg/products/furniture-workplace/lighting/led-downlights-spotlights/): 8 products
     - [Garden & Landscape Lighting](https://pandatec.sg/products/furniture-workplace/lighting/garden-landscape-lighting/): 30 products
-  - [Sofas & Lounge Chairs](https://pandatec.sg/products/furniture-workplace/luxury-collection/): 529 products – leather and fabric sofas, lounge chairs, armchairs, coffee and side tables, Chinese tea tables and tea room furniture
+  - [Sofas & Lounge Chairs](https://pandatec.sg/products/furniture-workplace/luxury-collection/): 542 products – leather and fabric sofas, lounge chairs, armchairs, coffee and side tables, Chinese tea tables and tea room furniture
     - [Sofas](https://pandatec.sg/products/furniture-workplace/luxury-collection/sofas/): 43 products
     - [Lounge Chairs](https://pandatec.sg/products/furniture-workplace/luxury-collection/lounge-chairs/): 38 products
     - [Coffee & Side Tables](https://pandatec.sg/products/furniture-workplace/luxury-collection/coffee-side-tables/): 191 products
-    - [Accent Furniture](https://pandatec.sg/products/furniture-workplace/luxury-collection/accent-furniture/): 17 products
+    - [Accent Furniture](https://pandatec.sg/products/furniture-workplace/luxury-collection/accent-furniture/): 30 products
     - [Tea Tables & Tea Room Furniture](https://pandatec.sg/products/furniture-workplace/luxury-collection/tea-room-furniture/): 240 products
   - [Office Accessories](https://pandatec.sg/products/furniture-workplace/office-accessories/): 36 products
   - [Office Chairs](https://pandatec.sg/products/furniture-workplace/office-chairs/): 336 products
@@ -231,13 +231,13 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Hanging Chairs & Swings](https://pandatec.sg/products/furniture-workplace/outdoor-furniture/hanging-chairs-swings/): 46 products
     - [Gazebos & Pergolas](https://pandatec.sg/products/furniture-workplace/outdoor-furniture/gazebos-pergolas/): 22 products
     - [Planters & Landscape Features](https://pandatec.sg/products/furniture-workplace/outdoor-furniture/planters-landscape/): 32 products
-  - [Reception & Breakout](https://pandatec.sg/products/furniture-workplace/reception-lounge/): 401 products
-    - [Coffee Table](https://pandatec.sg/products/furniture-workplace/reception-lounge/coffee-table/): 212 products
+  - [Reception & Breakout](https://pandatec.sg/products/furniture-workplace/reception-lounge/): 673 products
+    - [Coffee Table](https://pandatec.sg/products/furniture-workplace/reception-lounge/coffee-table/): 274 products
     - [Compressed Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/compressed-sofa/): 11 products
-    - [High Back Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/high-back-sofa/): 3 products
-    - [Lounge Chair](https://pandatec.sg/products/furniture-workplace/reception-lounge/lounge-chair/): 51 products
-    - [Modular Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/modular-sofa/): 3 products
-    - [Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/sofa/): 57 products
+    - [High Back Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/high-back-sofa/): 24 products
+    - [Lounge Chair](https://pandatec.sg/products/furniture-workplace/reception-lounge/lounge-chair/): 129 products
+    - [Modular Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/modular-sofa/): 36 products
+    - [Sofa](https://pandatec.sg/products/furniture-workplace/reception-lounge/sofa/): 135 products
   - [School Furniture](https://pandatec.sg/products/furniture-workplace/school-furniture/): 308 products
     - [Classroom Desks & Chairs](https://pandatec.sg/products/furniture-workplace/school-furniture/classroom-desks-chairs/): 25 products
     - [Lecture Hall & Auditorium Seating](https://pandatec.sg/products/furniture-workplace/school-furniture/lecture-hall-seating/): 22 products
