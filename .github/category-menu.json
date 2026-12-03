@@ -122,7 +122,24 @@
       {
         "slug": "road-traffic-products",
         "label": "Road & Traffic Products",
-        "children": []
+        "children": [
+          {
+            "slug": "cold-paint-road-marking-machines",
+            "label": "Cold Paint Road Marking Machines"
+          },
+          {
+            "slug": "road-line-removal-equipment",
+            "label": "Road Line Removal Equipment"
+          },
+          {
+            "slug": "road-marking-auxiliary-equipment",
+            "label": "Road Marking Auxiliary Equipment"
+          },
+          {
+            "slug": "thermoplastic-road-marking-equipment",
+            "label": "Thermoplastic Road Marking Equipment"
+          }
+        ]
       },
       {
         "slug": "paints-coatings",
@@ -132,6 +149,18 @@
             "slug": "multicolour-stone-effect-coatings",
             "label": "Multicolour & Stone-Effect Coatings",
             "children": []
+          },
+          {
+            "slug": "airless-paint-sprayers",
+            "label": "Airless Paint Sprayers & Spraying Machines"
+          },
+          {
+            "slug": "electric-paint-spray-guns",
+            "label": "Electric Paint Spray Guns"
+          },
+          {
+            "slug": "paint-spraying-accessories",
+            "label": "Paint Spraying Accessories"
           }
         ]
       },

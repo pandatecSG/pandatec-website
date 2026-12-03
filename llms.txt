@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7856 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7973 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -34,8 +34,11 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Flooring](https://pandatec.sg/products/building-infrastructure/flooring/): 86 products
     - [Carpets & Rugs](https://pandatec.sg/products/building-infrastructure/flooring/carpets-rugs/): 83 products
   - [Metal Products](https://pandatec.sg/products/building-infrastructure/metal-products/)
-  - [Paints & Coatings](https://pandatec.sg/products/building-infrastructure/paints-coatings/): 5 products
+  - [Paints & Coatings](https://pandatec.sg/products/building-infrastructure/paints-coatings/): 73 products
     - [Multicolour & Stone-Effect Coatings](https://pandatec.sg/products/building-infrastructure/paints-coatings/multicolour-stone-effect-coatings/): 3 products
+    - [Airless Paint Sprayers & Spraying Machines](https://pandatec.sg/products/building-infrastructure/paints-coatings/airless-paint-sprayers/): 44 products
+    - [Electric Paint Spray Guns](https://pandatec.sg/products/building-infrastructure/paints-coatings/electric-paint-spray-guns/): 16 products
+    - [Paint Spraying Accessories](https://pandatec.sg/products/building-infrastructure/paints-coatings/paint-spraying-accessories/): 8 products
   - [Pipes](https://pandatec.sg/products/building-infrastructure/pipes/): 76 products
     - [Water, Gas & Heating Pipes](https://pandatec.sg/products/building-infrastructure/pipes/water-gas-pressure-pipes/): 6 products
     - [Drainage & Cable Protection Pipes](https://pandatec.sg/products/building-infrastructure/pipes/drainage-cable-protection-pipes/): 2 products
@@ -43,6 +46,10 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Thermoplastic Valves](https://pandatec.sg/products/building-infrastructure/pipes/thermoplastic-valves/): 8 products
     - [Marine Piping Systems](https://pandatec.sg/products/building-infrastructure/pipes/marine-piping-systems/): 49 products
   - [Road Traffic Products](https://pandatec.sg/products/building-infrastructure/road-traffic-products/)
+    - [Thermoplastic Road Marking Equipment](https://pandatec.sg/products/building-infrastructure/road-traffic-products/thermoplastic-road-marking-equipment/): 20 products
+    - [Cold Paint Road Marking Machines](https://pandatec.sg/products/building-infrastructure/road-traffic-products/cold-paint-road-marking-machines/): 12 products
+    - [Road Line Removal Equipment](https://pandatec.sg/products/building-infrastructure/road-traffic-products/road-line-removal-equipment/): 8 products
+    - [Road Marking Auxiliary Equipment](https://pandatec.sg/products/building-infrastructure/road-traffic-products/road-marking-auxiliary-equipment/): 8 products
   - [Signage](https://pandatec.sg/products/building-infrastructure/signage/): 20 products
     - [Illuminated Letter Signs](https://pandatec.sg/products/building-infrastructure/signage/illuminated-letter-signs/): 7 products
     - [Light Boxes](https://pandatec.sg/products/building-infrastructure/signage/light-boxes/): 8 products
