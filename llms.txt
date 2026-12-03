@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7836 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 7856 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -93,9 +93,9 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [ESD Floor & Bench Mats](https://pandatec.sg/products/cleanroom/cleanroom-furniture-storage/esd-floor-bench-mats/): 4 products
     - [Workbenches & Work Tables](https://pandatec.sg/products/cleanroom/cleanroom-furniture-storage/workbenches-work-tables/): 4 products
 - [Chemicals & Industrial Chemicals Supplier in Singapore](https://pandatec.sg/products/chemicals/): plastic resins, industrial solvents, petrochemical feedstocks, fertilizers, coating raw materials, polyurethane raw materials, superabsorbent polymers, cosmetic and personal care raw materials and specialty chemicals; SDS / TDS / COA on request
-  - [Plastic Raw Materials & Synthetic Resins](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/): 39 products – PE, PP, PVC, PET, ABS, PS & engineering plastics
+  - [Plastic Raw Materials & Synthetic Resins](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/): 59 products – PE, PP, PVC, PET, ABS, PS & engineering plastics
     - [Commodity Plastics](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/commodity-plastics/): 6 products – Polyethylene (CAS 9002-88-4), Polypropylene (CAS 9003-07-0), Polyvinyl Chloride (CAS 9002-86-2), Polyethylene Terephthalate (CAS 25038-59-9)
-    - [Engineering Plastics](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/engineering-plastics/): 15 products – Acrylonitrile Butadiene Styrene (CAS 9003-56-9), Polycarbonate (CAS 25037-45-0), Polyamide 6 / Nylon 6 (CAS 25038-54-4), Polyamide 66 / Nylon 66 (CAS 32131-17-2)
+    - [Engineering Plastics](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/engineering-plastics/): 35 products – Acrylonitrile Butadiene Styrene (CAS 9003-56-9), Polycarbonate (CAS 25037-45-0), Polyamide 6 / Nylon 6 (CAS 25038-54-4), Polyamide 66 / Nylon 66 (CAS 32131-17-2)
     - [Compounds & Specialty Grades](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/compounds-specialty-grades/): 18 products – Filled & reinforced compounds, Flame-retardant grades, Impact-modified grades, Colour masterbatch
   - [Industrial Solvents & Basic Chemicals](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/): 3 products – Methanol, ethanol, acetone, toluene, xylene, ethyl acetate
     - [Alcohols & Oxygenated Solvents](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/alcohols-oxygenated-solvents/) – Methanol (CAS 67-56-1), Ethanol (CAS 64-17-5), Isopropyl Alcohol (CAS 67-63-0), n-Butanol (CAS 71-36-3)
