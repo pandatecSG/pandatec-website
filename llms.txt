@@ -255,7 +255,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Lecture Hall & Auditorium Seating](https://pandatec.sg/products/furniture-workplace/school-furniture/lecture-hall-seating/): 22 products
     - [Canteen Tables & Chairs](https://pandatec.sg/products/furniture-workplace/school-furniture/canteen-tables-chairs/): 196 products
     - [Library & School Storage](https://pandatec.sg/products/furniture-workplace/school-furniture/library-storage/): 6 products
-  - [System Furniture](https://pandatec.sg/products/furniture-workplace/system-furniture/): 191 products
+  - [System Furniture](https://pandatec.sg/products/furniture-workplace/system-furniture/): 191 products – workstations, executive desks, meeting tables, office storage; layout design proposals from client site photos and CAD drawings
     - [Office Workstations & Desks](https://pandatec.sg/products/furniture-workplace/system-furniture/office-workstations/): 76 products
     - [Executive & Manager Desks](https://pandatec.sg/products/furniture-workplace/system-furniture/executive-desks/): 23 products
     - [Meeting & Conference Tables](https://pandatec.sg/products/furniture-workplace/system-furniture/meeting-conference-tables/): 21 products
