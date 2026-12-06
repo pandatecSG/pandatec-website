@@ -1564,6 +1564,10 @@
           {
             "slug": "petrochemical-intermediates",
             "label": "Petrochemical Intermediates"
+          },
+          {
+            "slug": "acrylic-methacrylic-monomers",
+            "label": "Acrylic & Methacrylic Monomers"
           }
         ]
       },
