@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8005 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8019 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -104,11 +104,11 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Commodity Plastics](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/commodity-plastics/): 6 products – Polyethylene (CAS 9002-88-4), Polypropylene (CAS 9003-07-0), Polyvinyl Chloride (CAS 9002-86-2), Polyethylene Terephthalate (CAS 25038-59-9)
     - [Engineering Plastics](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/engineering-plastics/): 35 products – Acrylonitrile Butadiene Styrene (CAS 9003-56-9), Polycarbonate (CAS 25037-45-0), Polyamide 6 / Nylon 6 (CAS 25038-54-4), Polyamide 66 / Nylon 66 (CAS 32131-17-2)
     - [Compounds & Specialty Grades](https://pandatec.sg/products/chemicals/plastic-raw-materials-synthetic-resins/compounds-specialty-grades/): 18 products – Filled & reinforced compounds, Flame-retardant grades, Impact-modified grades, Colour masterbatch
-  - [Industrial Solvents & Basic Chemicals](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/): 13 products – Methanol, ethanol, acetone, toluene, xylene, ethyl acetate
+  - [Industrial Solvents & Basic Chemicals](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/): 14 products – Methanol, ethanol, acetone, toluene, xylene, ethyl acetate
     - [Alcohols & Oxygenated Solvents](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/alcohols-oxygenated-solvents/) – Methanol (CAS 67-56-1), Ethanol (CAS 64-17-5), Isopropyl Alcohol (CAS 67-63-0), n-Butanol (CAS 71-36-3)
     - [Ketones & Esters](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/ketones-esters/) – Acetone (CAS 67-64-1), Methyl Ethyl Ketone (CAS 78-93-3), Ethyl Acetate (CAS 141-78-6), n-Butyl Acetate (CAS 123-86-4)
     - [Aromatic & Hydrocarbon Solvents](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/aromatic-hydrocarbon-solvents/) – Toluene (CAS 108-88-3), Xylene (CAS 1330-20-7), Aromatic solvent naphtha (CAS 64742-95-6), Aliphatic hydrocarbon solvents
-    - [Basic Inorganic Chemicals](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/basic-inorganic-chemicals/): 3 products – Sodium Hydroxide (CAS 1310-73-2), Sodium Carbonate (CAS 497-19-8), Sulphuric Acid (CAS 7664-93-9), Hydrochloric Acid (CAS 7647-01-0)
+    - [Basic Inorganic Chemicals](https://pandatec.sg/products/chemicals/industrial-solvents-basic-chemicals/basic-inorganic-chemicals/): 4 products – Sodium Hydroxide (CAS 1310-73-2), Sodium Carbonate (CAS 497-19-8), Sulphuric Acid (CAS 7664-93-9), Hydrochloric Acid (CAS 7647-01-0)
   - [Petrochemical Raw Materials](https://pandatec.sg/products/chemicals/petrochemical-raw-materials/): 26 products – Ammonia, ethane, propylene, xylenes & intermediates
     - [Olefin Feedstocks](https://pandatec.sg/products/chemicals/petrochemical-raw-materials/olefin-feedstocks/) – Ethylene (CAS 74-85-1), Propylene (CAS 115-07-1), 1,3-Butadiene (CAS 106-99-0)
     - [Aromatics (BTX)](https://pandatec.sg/products/chemicals/petrochemical-raw-materials/aromatics/) – Benzene (CAS 71-43-2), Toluene (CAS 108-88-3), Mixed Xylenes (CAS 1330-20-7), Para-Xylene (CAS 106-42-3)
@@ -136,6 +136,10 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Superabsorbent Polymers](https://pandatec.sg/products/chemicals/superabsorbent-polymers/): 31 products – SAP grades for diapers, sanitary and incontinence products
   - [Aroma Chemicals](https://pandatec.sg/products/chemicals/aroma-chemicals/): 1 product – Citral, citronellal, menthol and aroma intermediates
   - [Battery Materials](https://pandatec.sg/products/chemicals/battery-materials/): 1 product – Cathode and anode materials and Li-ion cells
+  - [Fluorochemicals & Refrigerants](https://pandatec.sg/products/chemicals/fluorochemicals-refrigerants/): 13 products – refrigerant gases, fluorinated fine chemicals, hydrogen fluoride
+    - [Refrigerant Gases](https://pandatec.sg/products/chemicals/fluorochemicals-refrigerants/refrigerant-gases/): 7 products
+    - [Fluorinated Fine Chemicals](https://pandatec.sg/products/chemicals/fluorochemicals-refrigerants/fluorinated-fine-chemicals/): 4 products
+    - [Hydrogen Fluoride & Inorganic Fluorides](https://pandatec.sg/products/chemicals/fluorochemicals-refrigerants/hydrogen-fluoride-inorganic-fluorides/): 2 products
   - [Cosmetic & Personal Care Raw Materials](https://pandatec.sg/products/chemicals/cosmetic-personal-care-ingredients/): 162 products – amino-acid surfactants, hyaluronic acid, emulsifiers, carbomer, preservatives, niacinamide, arbutin, peptides, botanical extracts, plant oils, squalane, silicones
     - [Surfactants & Cleansing Agents](https://pandatec.sg/products/chemicals/cosmetic-personal-care-ingredients/surfactants-cleansing-agents/): 16 products – Sodium Lauroyl Sarcosinate (CAS 137-16-6), Sodium Lauroyl Glutamate (CAS 29923-31-7), Lauroyl Glutamic Acid (CAS 3397-65-7), Sodium Cocoyl Glutamate (CAS 68187-32-6)
     - [Humectants & Moisturizers](https://pandatec.sg/products/chemicals/cosmetic-personal-care-ingredients/humectants-moisturizers/): 21 products – Sodium Hyaluronate (CAS 9067-32-7), Medium Molecular Weight Sodium Hyaluronate (CAS 9067-32-7), Low Molecular Weight Sodium Hyaluronate (CAS 9067-32-7), Oligo Sodium Hyaluronate (CAS 9067-32-7)

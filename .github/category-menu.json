@@ -1702,6 +1702,24 @@
             "label": "Emollients, Silicones & Waxes"
           }
         ]
+      },
+      {
+        "slug": "fluorochemicals-refrigerants",
+        "label": "Fluorochemicals & Refrigerants",
+        "children": [
+          {
+            "slug": "fluorinated-fine-chemicals",
+            "label": "Fluorinated Fine Chemicals"
+          },
+          {
+            "slug": "hydrogen-fluoride-inorganic-fluorides",
+            "label": "Hydrogen Fluoride & Inorganic Fluorides"
+          },
+          {
+            "slug": "refrigerant-gases",
+            "label": "Refrigerant Gases"
+          }
+        ]
       }
     ]
   },
