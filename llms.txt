@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8019 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8033 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -125,7 +125,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Curing Agents & Hardeners](https://pandatec.sg/products/chemicals/coatings-resins-adhesive-raw-materials/curing-agents-hardeners/): 21 products – Amine curing agents, Polyamide hardeners, Phenalkamine hardeners, Isocyanate hardeners
     - [Pigments, Fillers & Additives](https://pandatec.sg/products/chemicals/coatings-resins-adhesive-raw-materials/pigments-fillers-additives/) – Titanium Dioxide (CAS 13463-67-7), Iron Oxide Pigments (CAS 1309-37-1 (red)), Calcium Carbonate (CAS 471-34-1), Silica (CAS 7631-86-9)
     - [Adhesive & Sealant Raw Materials](https://pandatec.sg/products/chemicals/coatings-resins-adhesive-raw-materials/adhesive-sealant-raw-materials/): 5 products – Tackifier resins, Ethylene Vinyl Acetate (CAS 24937-78-8), Styrenic block copolymers, Plasticisers
-  - [Specialty Chemicals & Industrial Consumables](https://pandatec.sg/products/chemicals/specialty-industrial-maintenance-chemicals/): 24 products – Water treatment, cleaners, surfactants, electronic chemicals
+  - [Specialty Chemicals & Industrial Consumables](https://pandatec.sg/products/chemicals/specialty-industrial-maintenance-chemicals/): 38 products – Water treatment, cleaners, surfactants, electronic chemicals
     - [Water Treatment Chemicals](https://pandatec.sg/products/chemicals/specialty-industrial-maintenance-chemicals/water-treatment-chemicals/) – Polyaluminium Chloride (CAS 1327-41-9), Polyacrylamide (CAS 9003-05-8), Antiscalants, Corrosion inhibitors
     - [Industrial Cleaning Chemicals](https://pandatec.sg/products/chemicals/specialty-industrial-maintenance-chemicals/industrial-cleaning-chemicals/) – Alkaline cleaners & detergents, Degreasers, Acid descalers, CIP cleaners
     - [Surfactants & Additives](https://pandatec.sg/products/chemicals/specialty-industrial-maintenance-chemicals/surfactants-additives/): 1 product – Linear Alkylbenzene Sulphonic Acid (CAS 27176-87-0), Sodium Lauryl Ether Sulphate (CAS 68585-34-2), Fatty alcohol ethoxylates, Cationic & amphoteric surfactants
