@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8034 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8059 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -360,14 +360,21 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Respiratory Protection](https://pandatec.sg/products/ppe-safety/respiratory-protection/): 19 products
   - [Safety Shoes](https://pandatec.sg/products/ppe-safety/safety-shoes/): 59 products
 - [Warehouse Racking & Storage Solutions in Singapore](https://pandatec.sg/products/warehouse-logistics/)
-  - [Carts & Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/): 13 products – supermarket shopping trolleys, platform trolleys, wire service trolleys, roll cages, tool carts
-    - [Shopping Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/shopping-trolleys/): 4 products
+  - [Carts & Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/): 16 products – supermarket shopping trolleys, platform trolleys, wire service trolleys, roll cages, tool carts
+    - [Shopping Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/shopping-trolleys/): 7 products
     - [Platform Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/platform-trolleys/): 1 product
     - [Wire Shelf Trolleys](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/wire-shelf-trolleys/): 3 products
     - [Roll Cages](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/roll-cages/): 1 product
     - [Tool Carts](https://pandatec.sg/products/warehouse-logistics/carts-trolleys/tool-carts/): 4 products
+  - [Retail & Supermarket Fixtures](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/): 18 products – store shelving, checkout counters, produce displays, baskets, shelf accessories, refrigeration
+    - [Store Shelving & Display Cabinets](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/store-shelving-displays/): 5 products
+    - [Fresh Produce & Bulk Food Displays](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/fresh-produce-bulk-food/): 3 products
+    - [Checkout Counters](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/checkout-counters/): 2 products
+    - [Shopping Baskets](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/shopping-baskets/): 1 products
+    - [Shelf Accessories & POP Signage](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/shelf-accessories-signage/): 4 products
+    - [Supermarket Display Refrigeration](https://pandatec.sg/products/warehouse-logistics/retail-supermarket-fixtures/supermarket-refrigeration/): 3 products
   - [Compact Shelving](https://pandatec.sg/products/warehouse-logistics/compact-shelving/): 3 products
-  - [Pallets & Packaging](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/): 42 products – air column bags and rolls, air cushion film, bubble wrap, honeycomb paper, dunnage bags, air cushion machines, battery strapping tools
+  - [Pallets & Packaging](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/): 43 products – air column bags and rolls, air cushion film, bubble wrap, honeycomb paper, dunnage bags, air cushion machines, battery strapping tools
     - [Air Column Packaging](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/air-column-packaging/): 7 products
     - [Air Cushion Film & Bags](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/air-cushion-film-bags/): 10 products
     - [Bubble Wrap & Paper Packaging](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/bubble-wrap-paper/): 8 products
@@ -375,7 +382,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Strapping Tools & Strap](https://pandatec.sg/products/warehouse-logistics/pallets-packaging/strapping-tools/): 8 products
   - [Shelving](https://pandatec.sg/products/warehouse-logistics/shelving/): 7 products
   - [Stainless Steel Shelving](https://pandatec.sg/products/warehouse-logistics/stainless-steel-shelving/): 2 products
-  - [Storage Racks](https://pandatec.sg/products/warehouse-logistics/storage-racks/): 11 products
+  - [Storage Racks](https://pandatec.sg/products/warehouse-logistics/storage-racks/): 12 products
   - [Turnover Boxes & Bins](https://pandatec.sg/products/warehouse-logistics/turnover-boxes-bins/)
   - [Wire Containers](https://pandatec.sg/products/warehouse-logistics/wire-containers/): 7 products
 - [Oil, Gas & Petrochemical Supplies in Singapore](https://pandatec.sg/products/oil-gas-petrochemical/): piping, valves, pumps, instrumentation, electrical, coatings and turnaround MRO for refineries and chemical plants; catalogue in preparation, quoted on request

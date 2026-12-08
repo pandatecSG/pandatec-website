@@ -1468,6 +1468,36 @@
         ]
       },
       {
+        "slug": "retail-supermarket-fixtures",
+        "label": "Retail & Supermarket Fixtures",
+        "children": [
+          {
+            "slug": "store-shelving-displays",
+            "label": "Store Shelving & Display Cabinets"
+          },
+          {
+            "slug": "fresh-produce-bulk-food",
+            "label": "Fresh Produce & Bulk Food Displays"
+          },
+          {
+            "slug": "checkout-counters",
+            "label": "Checkout Counters"
+          },
+          {
+            "slug": "shopping-baskets",
+            "label": "Shopping Baskets"
+          },
+          {
+            "slug": "shelf-accessories-signage",
+            "label": "Shelf Accessories & POP Signage"
+          },
+          {
+            "slug": "supermarket-refrigeration",
+            "label": "Supermarket Display Refrigeration"
+          }
+        ]
+      },
+      {
         "slug": "pallets-packaging",
         "label": "Pallets & Packaging",
         "children": [
