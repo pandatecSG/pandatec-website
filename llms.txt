@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8059 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8081 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -169,6 +169,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Preserved Flowers Singapore](https://pandatec.sg/products/corporate-gifts/florist/preserved-flowers/): 2 products
 - [F&B Equipment & Supplies in Singapore](https://pandatec.sg/products/food-beverage/): commercial kitchen equipment and food service packaging for restaurants, cafés, hotels and F&B chains
   - [Commercial Kitchen Equipment](https://pandatec.sg/products/machinery-automation/commercial-kitchen-equipment/): ranges, fryers, griddles, ovens, bakery and snack machines
+  - [Commercial Refrigeration](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/): reach-in, undercounter, prep table, blast, display, wine, bar and slush refrigeration
   - [Food Service Packaging Supplier in Singapore](https://pandatec.sg/products/food-service-packaging/): paper and plastic cups, lids, kraft bowls, takeaway, pizza and bakery boxes, greaseproof paper; custom printing
     - [Cups, Lids & Cup Carriers](https://pandatec.sg/products/food-service-packaging/cups-lids-carriers/): 17 products
     - [Paper Bowls & Food Buckets](https://pandatec.sg/products/food-service-packaging/paper-bowls-buckets/): 5 products
@@ -309,6 +310,12 @@ Every product page lists the product code (PT-…), category path, material, dim
 - [Industrial Machinery & Automation Equipment in Singapore](https://pandatec.sg/products/machinery-automation/)
   - [Automation Robotics](https://pandatec.sg/products/machinery-automation/automation-robotics/)
   - [Commercial Kitchen Equipment](https://pandatec.sg/products/machinery-automation/commercial-kitchen-equipment/): 119 products
+  - [Commercial Refrigeration](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/): 22 products
+    - [Reach-in Fridges & Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/reach-in-fridges-freezers/): 5 products
+    - [Undercounter & Prep Table Fridges](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/undercounter-prep-fridges/): 7 products
+    - [Blast Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/blast-freezers/): 2 products
+    - [Display, Bar & Wine Coolers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/display-bar-wine-coolers/): 7 products
+    - [Slush & Ice Cream Machines](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/slush-ice-cream-machines/): 1 products
   - [Custom Machinery](https://pandatec.sg/products/machinery-automation/custom-machinery/)
   - [Cutting Sawing Machines](https://pandatec.sg/products/machinery-automation/cutting-sawing-machines/): 26 products
   - [Drilling Machines](https://pandatec.sg/products/machinery-automation/drilling-machines/): 18 products

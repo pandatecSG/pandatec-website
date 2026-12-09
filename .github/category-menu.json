@@ -1771,6 +1771,33 @@
         "children": []
       },
       {
+        "slug": "commercial-refrigeration",
+        "label": "Commercial Refrigeration",
+        "path": "machinery-automation/commercial-refrigeration",
+        "children": [
+          {
+            "slug": "reach-in-fridges-freezers",
+            "label": "Reach-in Fridges & Freezers"
+          },
+          {
+            "slug": "undercounter-prep-fridges",
+            "label": "Undercounter & Prep Table Fridges"
+          },
+          {
+            "slug": "blast-freezers",
+            "label": "Blast Freezers"
+          },
+          {
+            "slug": "display-bar-wine-coolers",
+            "label": "Display, Bar & Wine Coolers"
+          },
+          {
+            "slug": "slush-ice-cream-machines",
+            "label": "Slush & Ice Cream Machines"
+          }
+        ]
+      },
+      {
         "slug": "food-service-packaging",
         "label": "Food Service Packaging",
         "path": "food-service-packaging",
