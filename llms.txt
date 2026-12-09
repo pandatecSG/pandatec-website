@@ -168,8 +168,13 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Hand Bouquets Singapore](https://pandatec.sg/products/corporate-gifts/florist/hand-bouquets/): 156 products
     - [Preserved Flowers Singapore](https://pandatec.sg/products/corporate-gifts/florist/preserved-flowers/): 2 products
 - [F&B Equipment & Supplies in Singapore](https://pandatec.sg/products/food-beverage/): commercial kitchen equipment and food service packaging for restaurants, cafés, hotels and F&B chains
-  - [Commercial Kitchen Equipment](https://pandatec.sg/products/machinery-automation/commercial-kitchen-equipment/): ranges, fryers, griddles, ovens, bakery and snack machines
-  - [Commercial Refrigeration](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/): reach-in, undercounter, prep table, blast, display, wine, bar and slush refrigeration
+  - [Commercial Kitchen Equipment](https://pandatec.sg/products/machinery-automation/commercial-kitchen-equipment/): 119 products – ranges, fryers, griddles, ovens, bakery and snack machines
+  - [Commercial Refrigeration](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/): 22 products – reach-in, undercounter, prep table, blast, display, wine, bar and slush refrigeration
+    - [Reach-in Fridges & Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/reach-in-fridges-freezers/): 5 products
+    - [Undercounter & Prep Table Fridges](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/undercounter-prep-fridges/): 7 products
+    - [Blast Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/blast-freezers/): 2 products
+    - [Display, Bar & Wine Coolers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/display-bar-wine-coolers/): 7 products
+    - [Slush & Ice Cream Machines](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/slush-ice-cream-machines/): 1 products
   - [Food Service Packaging Supplier in Singapore](https://pandatec.sg/products/food-service-packaging/): paper and plastic cups, lids, kraft bowls, takeaway, pizza and bakery boxes, greaseproof paper; custom printing
     - [Cups, Lids & Cup Carriers](https://pandatec.sg/products/food-service-packaging/cups-lids-carriers/): 17 products
     - [Paper Bowls & Food Buckets](https://pandatec.sg/products/food-service-packaging/paper-bowls-buckets/): 5 products
@@ -309,13 +314,6 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Stamping Dies](https://pandatec.sg/products/industrial-products/moulds-dies/stamping-dies/)
 - [Industrial Machinery & Automation Equipment in Singapore](https://pandatec.sg/products/machinery-automation/)
   - [Automation Robotics](https://pandatec.sg/products/machinery-automation/automation-robotics/)
-  - [Commercial Kitchen Equipment](https://pandatec.sg/products/machinery-automation/commercial-kitchen-equipment/): 119 products
-  - [Commercial Refrigeration](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/): 22 products
-    - [Reach-in Fridges & Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/reach-in-fridges-freezers/): 5 products
-    - [Undercounter & Prep Table Fridges](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/undercounter-prep-fridges/): 7 products
-    - [Blast Freezers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/blast-freezers/): 2 products
-    - [Display, Bar & Wine Coolers](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/display-bar-wine-coolers/): 7 products
-    - [Slush & Ice Cream Machines](https://pandatec.sg/products/machinery-automation/commercial-refrigeration/slush-ice-cream-machines/): 1 products
   - [Custom Machinery](https://pandatec.sg/products/machinery-automation/custom-machinery/)
   - [Cutting Sawing Machines](https://pandatec.sg/products/machinery-automation/cutting-sawing-machines/): 26 products
   - [Drilling Machines](https://pandatec.sg/products/machinery-automation/drilling-machines/): 18 products

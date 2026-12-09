@@ -72,6 +72,21 @@ def main() -> int:
                 if p and p not in items:
                     items.append(p)
 
+    # An L2 listed under an "aggregate" L1 through "path" (e.g. Commercial Kitchen Equipment under Food & Beverage)
+    # is not shown in the "All products" grid of the L1 folder it physically sits in.
+    moved_names, moved_paths = {}, set()
+    for l1, c1 in cfg.items():
+        for c2 in c1["children"]:
+            if c1.get("aggregate") and "path" in c2 and "/" in c2["path"] and c2["path"].split("/")[0] != l1:
+                moved_paths.add(c2["path"]); moved_names.setdefault(c2["path"].split("/")[0], set()).add(c2["label"])
+    for owner, names in moved_names.items():
+        def keep(p):
+            if p["category_slug"] == owner and p.get("subcategory") not in names:
+                return True
+            return any(t.strip("/").split("/")[0] == owner and "/".join(t.strip("/").split("/")[:2]) not in moved_paths for t in p.get("also_in", []))
+        if owner in by_cat:
+            by_cat[owner] = [p for p in by_cat[owner] if keep(p)]
+
     for cat, items in sorted(by_cat.items()):
         if cat in SKIP:
             continue
