@@ -43,6 +43,20 @@
         "children": []
       },
       {
+        "slug": "hvac-air-distribution",
+        "label": "HVAC & Air Distribution",
+        "children": [
+          {
+            "slug": "air-handling-units-fan-coils",
+            "label": "Air Handling Units & Fan Coil Units"
+          },
+          {
+            "slug": "air-diffusers-grilles",
+            "label": "Air Diffusers, Grilles & Jet Nozzles"
+          }
+        ]
+      },
+      {
         "slug": "construction-hardware",
         "label": "Construction Hardware",
         "children": []

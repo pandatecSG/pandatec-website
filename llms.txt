@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8259 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8282 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -28,6 +28,9 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [LED Aluminium Profiles](https://pandatec.sg/products/building-infrastructure/aluminium-profiles-trims/led-aluminium-profiles/): 3 products
   - [Boards Panels](https://pandatec.sg/products/building-infrastructure/boards-panels/)
   - [Cables Electrical](https://pandatec.sg/products/building-infrastructure/cables-electrical/)
+  - [HVAC & Air Distribution](https://pandatec.sg/products/building-infrastructure/hvac-air-distribution/): 23 products
+    - [Air Handling Units & Fan Coil Units](https://pandatec.sg/products/building-infrastructure/hvac-air-distribution/air-handling-units-fan-coils/): 7 products
+    - [Air Diffusers, Grilles & Jet Nozzles](https://pandatec.sg/products/building-infrastructure/hvac-air-distribution/air-diffusers-grilles/): 16 products
   - [Construction Hardware](https://pandatec.sg/products/building-infrastructure/construction-hardware/)
   - [Fencing Barriers](https://pandatec.sg/products/building-infrastructure/fencing-barriers/)
   - [Barrier-Free & Accessibility](https://pandatec.sg/products/building-infrastructure/barrier-free-accessibility/): 22 products – grab bars, handrails, tactile paving
