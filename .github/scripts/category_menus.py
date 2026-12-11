@@ -5,7 +5,9 @@ index.html must show
   1. the L2 menu of its L1 (class "subcategory-menu"), and
   2. the L3 menu of its L2 (class "l3-menu") when that L2 has L3 folders.
 
-Menu order and labels live in .github/category-menu.json.
+Menu labels live in .github/category-menu.json. L2 and L3 entries are always kept in A-Z order
+(by label); the L1 order is unchanged. The "Explore the range" card grid (class "range-grid") on
+category pages is kept in the same A-Z order.
 An L2 entry may set "path": "<L1 folder>/<L2 folder>" to list a category under another
 L1 while keeping its existing URL (e.g. Electrical Appliances shown under Furniture).
 "path" may also be a whole old L1 folder (e.g. "food-service-packaging" listed as an L2 of
@@ -64,6 +66,46 @@ def sync(cfg):
     return added
 
 
+def az(label):
+    return re.sub(r'[^0-9a-z]+', ' ', html.unescape(label).casefold()).strip()
+
+
+def sort_cfg(cfg):
+    """Sort every L2 list and L3 list A-Z by label (L1 order unchanged)."""
+    for c1 in cfg.values():
+        c1['children'].sort(key=lambda c: az(c['label']))
+        for c2 in c1['children']:
+            if c2.get('children'):
+                c2['children'].sort(key=lambda c: az(c['label']))
+    return cfg
+
+
+ARTICLE = re.compile(r'<article class="range-card[^"]*">.*?</article>', re.S)
+GRID = re.compile(r'(<div class="range-grid">)(.*?)(</div></div></section>)', re.S)
+
+
+def card_key(a):
+    m = re.search(r'<h3[^>]*>(.*?)</h3>', a, re.S)
+    return az(re.sub(r'<[^>]+>', '', m.group(1))) if m else ''
+
+
+def sort_grid(s):
+    def fix(m):
+        body = m.group(2)
+        cards = ARTICLE.findall(body)
+        if len(cards) < 2 or ''.join(cards) != body:
+            return m.group(0)  # grid holds other markup too: leave it alone
+        return m.group(1) + ''.join(sorted(cards, key=card_key)) + m.group(3)
+    return GRID.sub(fix, s)
+
+
+def grid_pages():
+    for root, dirs, files in os.walk(PRODUCTS):
+        depth = os.path.relpath(root, PRODUCTS).count(os.sep) + 1
+        if root != PRODUCTS and depth <= 2 and 'index.html' in files:
+            yield os.path.join(root, 'index.html')
+
+
 def menu(cfg, l1, l2, l3=None):
     c1 = cfg[l1]
     e = lambda t: html.escape(t, quote=True)
@@ -106,14 +148,18 @@ def apply(s, block):
 def main(mode):
     cfg = load()
     problems = []
+    before = json.dumps(cfg)
     if mode == 'build':
         added = sync(cfg)
+        sort_cfg(cfg)
         json.dump(cfg, open(CONFIG, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)
         for a in added:
             print('added to config:', a)
     else:
         missing = sync(json.loads(json.dumps(cfg)))
         problems += [f'category folder not in .github/category-menu.json: {m}' for m in missing]
+        if json.dumps(sort_cfg(json.loads(before))) != before:
+            problems.append('category-menu.json: L2/L3 entries are not in A-Z order (run build)')
     changed = 0
     for path, block in pages(cfg):
         if not os.path.isfile(path):
@@ -125,8 +171,17 @@ def main(mode):
                 open(path, 'w', encoding='utf-8', newline='').write(t); changed += 1
             else:
                 problems.append(f'menu missing or outdated: {os.path.relpath(path, ROOT)}')
+    grids = 0
+    for path in grid_pages():
+        s = open(path, encoding='utf-8').read()
+        t = sort_grid(s)
+        if t != s:
+            if mode == 'build':
+                open(path, 'w', encoding='utf-8', newline='').write(t); grids += 1
+            else:
+                problems.append(f'range-grid cards not A-Z: {os.path.relpath(path, ROOT)}')
     if mode == 'build':
-        print('pages updated:', changed)
+        print('pages updated:', changed, '| range grids sorted:', grids)
     for p in problems:
         print('ERROR:', p)
     return 1 if problems else 0

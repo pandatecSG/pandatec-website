@@ -10,100 +10,12 @@
     },
     "children": [
       {
-        "slug": "pipes",
-        "label": "Pipes",
-        "children": [
-          {
-            "slug": "water-gas-pressure-pipes",
-            "label": "Water, Gas & Heating Pipes",
-            "children": []
-          },
-          {
-            "slug": "drainage-cable-protection-pipes",
-            "label": "Drainage & Cable Protection Pipes",
-            "children": []
-          },
-          {
-            "slug": "chemical-process-pipes-fittings",
-            "label": "Chemical Process Pipes & Fittings"
-          },
-          {
-            "slug": "thermoplastic-valves",
-            "label": "Thermoplastic Valves"
-          },
-          {
-            "slug": "marine-piping-systems",
-            "label": "Marine Piping Systems"
-          }
-        ]
-      },
-      {
-        "slug": "cables-electrical",
-        "label": "Cables & Electrical",
-        "children": []
-      },
-      {
-        "slug": "hvac-air-distribution",
-        "label": "HVAC & Air Distribution",
-        "children": [
-          {
-            "slug": "air-handling-units-fan-coils",
-            "label": "Air Handling Units & Fan Coil Units"
-          },
-          {
-            "slug": "air-diffusers-grilles",
-            "label": "Air Diffusers, Grilles & Jet Nozzles"
-          }
-        ]
-      },
-      {
-        "slug": "construction-hardware",
-        "label": "Construction Hardware",
-        "children": []
-      },
-      {
-        "slug": "architectural-hardware",
-        "label": "Architectural Hardware",
-        "children": [
-          {
-            "slug": "door-hinges",
-            "label": "Door Hinges",
-            "children": []
-          },
-          {
-            "slug": "door-stops-holders",
-            "label": "Door Stops & Holders",
-            "children": []
-          },
-          {
-            "slug": "bolts-latches-door-guards",
-            "label": "Bolts, Latches & Door Guards",
-            "children": []
-          },
-          {
-            "slug": "pulls-thumb-turns",
-            "label": "Pulls & Thumb Turns",
-            "children": []
-          },
-          {
-            "slug": "door-accessories",
-            "label": "Door Accessories",
-            "children": []
-          },
-          {
-            "slug": "door-seals",
-            "label": "Door Seals",
-            "children": []
-          }
-        ]
-      },
-      {
         "slug": "aluminium-profiles-trims",
         "label": "Aluminium Profiles & Trims",
         "children": [
           {
-            "slug": "panel-joint-profiles",
-            "label": "Panel Joint Profiles",
+            "slug": "decorative-inlay-profiles",
+            "label": "Decorative Inlay Profiles",
             "children": []
           },
           {
@@ -112,26 +24,179 @@
             "children": []
           },
           {
-            "slug": "skirting-floor-trims",
-            "label": "Skirting & Floor Trims",
-            "children": []
-          },
-          {
-            "slug": "decorative-inlay-profiles",
-            "label": "Decorative Inlay Profiles",
-            "children": []
-          },
-          {
             "slug": "led-aluminium-profiles",
             "label": "LED Aluminium Profiles",
+            "children": []
+          },
+          {
+            "slug": "panel-joint-profiles",
+            "label": "Panel Joint Profiles",
+            "children": []
+          },
+          {
+            "slug": "skirting-floor-trims",
+            "label": "Skirting & Floor Trims",
             "children": []
           }
         ]
       },
       {
+        "slug": "architectural-hardware",
+        "label": "Architectural Hardware",
+        "children": [
+          {
+            "slug": "bolts-latches-door-guards",
+            "label": "Bolts, Latches & Door Guards",
+            "children": []
+          },
+          {
+            "slug": "door-accessories",
+            "label": "Door Accessories",
+            "children": []
+          },
+          {
+            "slug": "door-hinges",
+            "label": "Door Hinges",
+            "children": []
+          },
+          {
+            "slug": "door-seals",
+            "label": "Door Seals",
+            "children": []
+          },
+          {
+            "slug": "door-stops-holders",
+            "label": "Door Stops & Holders",
+            "children": []
+          },
+          {
+            "slug": "pulls-thumb-turns",
+            "label": "Pulls & Thumb Turns",
+            "children": []
+          }
+        ]
+      },
+      {
+        "slug": "architectural-scale-models",
+        "label": "Architectural Scale Models",
+        "children": [
+          {
+            "slug": "planning-industrial-models",
+            "label": "Master Plan, Infrastructure & Equipment Models",
+            "children": []
+          },
+          {
+            "slug": "real-estate-sales-models",
+            "label": "Real Estate & Sales Gallery Models",
+            "children": []
+          }
+        ]
+      },
+      {
+        "slug": "barrier-free-accessibility",
+        "label": "Barrier-Free & Accessibility",
+        "children": []
+      },
+      {
+        "slug": "boards-panels",
+        "label": "Boards & Panels",
+        "children": []
+      },
+      {
+        "slug": "cables-electrical",
+        "label": "Cables & Electrical",
+        "children": []
+      },
+      {
+        "slug": "construction-hardware",
+        "label": "Construction Hardware",
+        "children": []
+      },
+      {
         "slug": "fencing-barriers",
         "label": "Fencing & Barriers",
         "children": []
+      },
+      {
+        "slug": "flooring",
+        "label": "Flooring",
+        "children": [
+          {
+            "slug": "carpets-rugs",
+            "label": "Carpets & Rugs",
+            "children": []
+          }
+        ]
+      },
+      {
+        "slug": "hvac-air-distribution",
+        "label": "HVAC & Air Distribution",
+        "children": [
+          {
+            "slug": "air-diffusers-grilles",
+            "label": "Air Diffusers, Grilles & Jet Nozzles"
+          },
+          {
+            "slug": "air-handling-units-fan-coils",
+            "label": "Air Handling Units & Fan Coil Units"
+          }
+        ]
+      },
+      {
+        "slug": "metal-products",
+        "label": "Metal Products",
+        "children": []
+      },
+      {
+        "slug": "paints-coatings",
+        "label": "Paints & Coatings",
+        "children": [
+          {
+            "slug": "airless-paint-sprayers",
+            "label": "Airless Paint Sprayers & Spraying Machines"
+          },
+          {
+            "slug": "electric-paint-spray-guns",
+            "label": "Electric Paint Spray Guns"
+          },
+          {
+            "slug": "multicolour-stone-effect-coatings",
+            "label": "Multicolour & Stone-Effect Coatings",
+            "children": []
+          },
+          {
+            "slug": "paint-spraying-accessories",
+            "label": "Paint Spraying Accessories"
+          }
+        ]
+      },
+      {
+        "slug": "pipes",
+        "label": "Pipes",
+        "children": [
+          {
+            "slug": "chemical-process-pipes-fittings",
+            "label": "Chemical Process Pipes & Fittings"
+          },
+          {
+            "slug": "drainage-cable-protection-pipes",
+            "label": "Drainage & Cable Protection Pipes",
+            "children": []
+          },
+          {
+            "slug": "marine-piping-systems",
+            "label": "Marine Piping Systems"
+          },
+          {
+            "slug": "thermoplastic-valves",
+            "label": "Thermoplastic Valves"
+          },
+          {
+            "slug": "water-gas-pressure-pipes",
+            "label": "Water, Gas & Heating Pipes",
+            "children": []
+          }
+        ]
       },
       {
         "slug": "road-traffic-products",
@@ -156,45 +221,6 @@
         ]
       },
       {
-        "slug": "paints-coatings",
-        "label": "Paints & Coatings",
-        "children": [
-          {
-            "slug": "multicolour-stone-effect-coatings",
-            "label": "Multicolour & Stone-Effect Coatings",
-            "children": []
-          },
-          {
-            "slug": "airless-paint-sprayers",
-            "label": "Airless Paint Sprayers & Spraying Machines"
-          },
-          {
-            "slug": "electric-paint-spray-guns",
-            "label": "Electric Paint Spray Guns"
-          },
-          {
-            "slug": "paint-spraying-accessories",
-            "label": "Paint Spraying Accessories"
-          }
-        ]
-      },
-      {
-        "slug": "boards-panels",
-        "label": "Boards & Panels",
-        "children": []
-      },
-      {
-        "slug": "flooring",
-        "label": "Flooring",
-        "children": [
-          {
-            "slug": "carpets-rugs",
-            "label": "Carpets & Rugs",
-            "children": []
-          }
-        ]
-      },
-      {
         "slug": "signage",
         "label": "Signage",
         "children": [
@@ -214,32 +240,6 @@
             "children": []
           }
         ]
-      },
-      {
-        "slug": "architectural-scale-models",
-        "label": "Architectural Scale Models",
-        "children": [
-          {
-            "slug": "real-estate-sales-models",
-            "label": "Real Estate & Sales Gallery Models",
-            "children": []
-          },
-          {
-            "slug": "planning-industrial-models",
-            "label": "Master Plan, Infrastructure & Equipment Models",
-            "children": []
-          }
-        ]
-      },
-      {
-        "slug": "metal-products",
-        "label": "Metal Products",
-        "children": []
-      },
-      {
-        "slug": "barrier-free-accessibility",
-        "label": "Barrier-Free & Accessibility",
-        "children": []
       }
     ]
   },
@@ -254,128 +254,32 @@
     },
     "children": [
       {
-        "slug": "cleanroom-garments",
-        "label": "Cleanroom Garments",
-        "children": [
-          {
-            "slug": "esd-coveralls-suits",
-            "label": "ESD Coveralls & Suits"
-          },
-          {
-            "slug": "esd-cleanroom-footwear",
-            "label": "ESD Cleanroom Footwear"
-          }
-        ]
-      },
-      {
-        "slug": "cleanroom-gloves",
-        "label": "Cleanroom Gloves",
-        "children": [
-          {
-            "slug": "nitrile-gloves",
-            "label": "Nitrile Gloves"
-          },
-          {
-            "slug": "latex-pvc-gloves",
-            "label": "Latex & PVC Gloves"
-          },
-          {
-            "slug": "assembly-esd-gloves",
-            "label": "Assembly & ESD Gloves"
-          },
-          {
-            "slug": "finger-cots",
-            "label": "Finger Cots"
-          }
-        ]
-      },
-      {
-        "slug": "masks-shoe-covers",
-        "label": "Masks & Shoe Covers",
-        "children": [
-          {
-            "slug": "cleanroom-face-masks",
-            "label": "Cleanroom Face Masks"
-          },
-          {
-            "slug": "kn95-respirator-masks",
-            "label": "KN95 Respirator Masks"
-          },
-          {
-            "slug": "headwear-sleeve-covers",
-            "label": "Headwear & Sleeve Covers"
-          },
-          {
-            "slug": "shoe-covers",
-            "label": "Shoe Covers"
-          }
-        ]
-      },
-      {
-        "slug": "cleanroom-wipes",
-        "label": "Cleanroom Wipes",
-        "children": [
-          {
-            "slug": "cleanroom-wipers",
-            "label": "Cleanroom Wipers"
-          },
-          {
-            "slug": "wiper-rolls-wiping-paper",
-            "label": "Wiper Rolls & Wiping Paper"
-          },
-          {
-            "slug": "cleanroom-swabs",
-            "label": "Cleanroom Swabs"
-          }
-        ]
-      },
-      {
         "slug": "cleanroom-bags-packaging",
         "label": "Cleanroom Bags & Packaging",
         "children": [
           {
-            "slug": "esd-packaging-materials",
-            "label": "ESD Packaging Materials"
+            "slug": "anti-static-foam",
+            "label": "Anti-Static Foam"
           },
           {
             "slug": "esd-bags-film",
             "label": "ESD & Cleanroom Bags"
           },
           {
-            "slug": "anti-static-foam",
-            "label": "Anti-Static Foam"
+            "slug": "esd-packaging-materials",
+            "label": "ESD Packaging Materials"
           }
         ]
       },
       {
-        "slug": "esd-products",
-        "label": "ESD Products",
-        "children": [
-          {
-            "slug": "esd-wrist-heel-straps",
-            "label": "Wrist & Heel Straps"
-          },
-          {
-            "slug": "esd-bench-mats-curtains",
-            "label": "Bench Mats & ESD Curtains"
-          },
-          {
-            "slug": "esd-bins-racks-totes",
-            "label": "Bins, Racks & Totes"
-          },
-          {
-            "slug": "esd-tools",
-            "label": "ESD Tools & Dispensers"
-          },
-          {
-            "slug": "ionizers",
-            "label": "Ionizers & Static Eliminators"
-          },
-          {
-            "slug": "esd-test-equipment",
-            "label": "ESD Test Equipment"
-          }
-        ]
+        "slug": "cleanroom-cleaning-chemicals",
+        "label": "Cleanroom Cleaning Chemicals",
+        "children": []
+      },
+      {
+        "slug": "cleanroom-equipment-pass-through",
+        "label": "Cleanroom Equipment & Pass-Through",
+        "children": []
       },
       {
         "slug": "cleanroom-furniture-storage",
@@ -396,16 +300,38 @@
         ]
       },
       {
-        "slug": "contamination-control",
-        "label": "Contamination Control",
+        "slug": "cleanroom-garments",
+        "label": "Cleanroom Garments",
         "children": [
           {
-            "slug": "sticky-mats-rollers",
-            "label": "Sticky Mats & Rollers"
+            "slug": "esd-cleanroom-footwear",
+            "label": "ESD Cleanroom Footwear"
           },
           {
-            "slug": "cleanroom-mops",
-            "label": "Cleanroom Mops"
+            "slug": "esd-coveralls-suits",
+            "label": "ESD Coveralls & Suits"
+          }
+        ]
+      },
+      {
+        "slug": "cleanroom-gloves",
+        "label": "Cleanroom Gloves",
+        "children": [
+          {
+            "slug": "assembly-esd-gloves",
+            "label": "Assembly & ESD Gloves"
+          },
+          {
+            "slug": "finger-cots",
+            "label": "Finger Cots"
+          },
+          {
+            "slug": "latex-pvc-gloves",
+            "label": "Latex & PVC Gloves"
+          },
+          {
+            "slug": "nitrile-gloves",
+            "label": "Nitrile Gloves"
           }
         ]
       },
@@ -415,9 +341,36 @@
         "children": []
       },
       {
-        "slug": "cleanroom-instruments",
-        "label": "Particle Counters & Instruments",
-        "children": []
+        "slug": "cleanroom-wipes",
+        "label": "Cleanroom Wipes",
+        "children": [
+          {
+            "slug": "cleanroom-swabs",
+            "label": "Cleanroom Swabs"
+          },
+          {
+            "slug": "cleanroom-wipers",
+            "label": "Cleanroom Wipers"
+          },
+          {
+            "slug": "wiper-rolls-wiping-paper",
+            "label": "Wiper Rolls & Wiping Paper"
+          }
+        ]
+      },
+      {
+        "slug": "contamination-control",
+        "label": "Contamination Control",
+        "children": [
+          {
+            "slug": "cleanroom-mops",
+            "label": "Cleanroom Mops"
+          },
+          {
+            "slug": "sticky-mats-rollers",
+            "label": "Sticky Mats & Rollers"
+          }
+        ]
       },
       {
         "slug": "dispensing-equipment",
@@ -428,14 +381,49 @@
             "label": "Dispensers"
           },
           {
-            "slug": "syringes-cartridges",
-            "label": "Syringes, Cartridges & Mixers"
-          },
-          {
             "slug": "dispensing-tips",
             "label": "Dispensing Tips"
+          },
+          {
+            "slug": "syringes-cartridges",
+            "label": "Syringes, Cartridges & Mixers"
           }
         ]
+      },
+      {
+        "slug": "esd-products",
+        "label": "ESD Products",
+        "children": [
+          {
+            "slug": "esd-bench-mats-curtains",
+            "label": "Bench Mats & ESD Curtains"
+          },
+          {
+            "slug": "esd-bins-racks-totes",
+            "label": "Bins, Racks & Totes"
+          },
+          {
+            "slug": "esd-test-equipment",
+            "label": "ESD Test Equipment"
+          },
+          {
+            "slug": "esd-tools",
+            "label": "ESD Tools & Dispensers"
+          },
+          {
+            "slug": "ionizers",
+            "label": "Ionizers & Static Eliminators"
+          },
+          {
+            "slug": "esd-wrist-heel-straps",
+            "label": "Wrist & Heel Straps"
+          }
+        ]
+      },
+      {
+        "slug": "esd-testing-monitoring",
+        "label": "ESD Testing & Monitoring",
+        "children": []
       },
       {
         "slug": "hepa-ulpa-filtration",
@@ -443,23 +431,35 @@
         "children": []
       },
       {
-        "slug": "cleanroom-equipment-pass-through",
-        "label": "Cleanroom Equipment & Pass-Through",
-        "children": []
+        "slug": "masks-shoe-covers",
+        "label": "Masks & Shoe Covers",
+        "children": [
+          {
+            "slug": "cleanroom-face-masks",
+            "label": "Cleanroom Face Masks"
+          },
+          {
+            "slug": "headwear-sleeve-covers",
+            "label": "Headwear & Sleeve Covers"
+          },
+          {
+            "slug": "kn95-respirator-masks",
+            "label": "KN95 Respirator Masks"
+          },
+          {
+            "slug": "shoe-covers",
+            "label": "Shoe Covers"
+          }
+        ]
       },
       {
-        "slug": "cleanroom-cleaning-chemicals",
-        "label": "Cleanroom Cleaning Chemicals",
+        "slug": "cleanroom-instruments",
+        "label": "Particle Counters & Instruments",
         "children": []
       },
       {
         "slug": "semiconductor-process-consumables",
         "label": "Semiconductor Process Consumables",
-        "children": []
-      },
-      {
-        "slug": "esd-testing-monitoring",
-        "label": "ESD Testing & Monitoring",
         "children": []
       }
     ]
@@ -475,16 +475,29 @@
     },
     "children": [
       {
+        "slug": "art-paintings",
+        "label": "Art & Paintings",
+        "children": []
+      },
+      {
         "slug": "florist",
         "label": "Florist",
         "children": [
           {
-            "slug": "hand-bouquets",
-            "label": "Hand Bouquets"
+            "slug": "99-roses",
+            "label": "99 Roses"
           },
           {
             "slug": "bloom-boxes",
             "label": "Bloom Boxes"
+          },
+          {
+            "slug": "bridal-bouquets",
+            "label": "Bridal Bouquets"
+          },
+          {
+            "slug": "condolence-flower-stands",
+            "label": "Condolence Flower Stands"
           },
           {
             "slug": "flower-bags",
@@ -495,18 +508,6 @@
             "label": "Flower Baskets"
           },
           {
-            "slug": "99-roses",
-            "label": "99 Roses"
-          },
-          {
-            "slug": "preserved-flowers",
-            "label": "Preserved Flowers"
-          },
-          {
-            "slug": "bridal-bouquets",
-            "label": "Bridal Bouquets"
-          },
-          {
             "slug": "fruit-hampers",
             "label": "Fruit Hampers"
           },
@@ -515,8 +516,12 @@
             "label": "Grand Opening Flower Stands"
           },
           {
-            "slug": "condolence-flower-stands",
-            "label": "Condolence Flower Stands"
+            "slug": "hand-bouquets",
+            "label": "Hand Bouquets"
+          },
+          {
+            "slug": "preserved-flowers",
+            "label": "Preserved Flowers"
           }
         ]
       },
@@ -525,12 +530,12 @@
         "label": "Travel Gifts",
         "children": [
           {
-            "slug": "custom-luggage",
-            "label": "Luggage"
-          },
-          {
             "slug": "sleep-eye-masks",
             "label": "Eye Masks"
+          },
+          {
+            "slug": "custom-luggage",
+            "label": "Luggage"
           },
           {
             "slug": "travel-neck-pillows",
@@ -541,11 +546,6 @@
             "label": "Vacuum Flasks & Tumblers"
           }
         ]
-      },
-      {
-        "slug": "art-paintings",
-        "label": "Art & Paintings",
-        "children": []
       }
     ]
   },
@@ -560,24 +560,29 @@
     },
     "children": [
       {
-        "slug": "system-furniture",
-        "label": "System Furniture",
+        "slug": "acoustic-pods",
+        "label": "Acoustic Pods",
+        "children": []
+      },
+      {
+        "slug": "custom-carpentry",
+        "label": "Custom Carpentry",
         "children": [
           {
-            "slug": "office-workstations",
-            "label": "Office Workstations & Desks"
+            "slug": "cabinet-wardrobe-doors",
+            "label": "Cabinet & Wardrobe Doors"
           },
           {
-            "slug": "executive-desks",
-            "label": "Executive & Manager Desks"
+            "slug": "display-storage-cabinets",
+            "label": "Display & Storage Cabinets"
           },
           {
-            "slug": "meeting-conference-tables",
-            "label": "Meeting & Conference Tables"
+            "slug": "interior-doors",
+            "label": "Interior Doors"
           },
           {
-            "slug": "office-storage-cabinets",
-            "label": "Office Storage & Filing Cabinets"
+            "slug": "wall-panels-arc-profiles",
+            "label": "Wall Panels & Arc Profiles"
           }
         ]
       },
@@ -586,20 +591,183 @@
         "label": "Desk Frames & Height-Adjustable Desks",
         "children": [
           {
-            "slug": "electric-height-adjustable-desks",
-            "label": "Electric Height-Adjustable Desks"
+            "slug": "die-cast-desk-frames",
+            "label": "Die-Cast Desk Frame Systems"
           },
           {
-            "slug": "lifting-columns-controls",
-            "label": "Lifting Columns & Controls"
+            "slug": "electric-height-adjustable-desks",
+            "label": "Electric Height-Adjustable Desks"
           },
           {
             "slug": "folding-training-tables",
             "label": "Folding Training Tables"
           },
           {
-            "slug": "die-cast-desk-frames",
-            "label": "Die-Cast Desk Frame Systems"
+            "slug": "lifting-columns-controls",
+            "label": "Lifting Columns & Controls"
+          }
+        ]
+      },
+      {
+        "slug": "dining-furniture",
+        "label": "Dining Furniture",
+        "children": [
+          {
+            "slug": "banquette-booth-seat",
+            "label": "Banquette & Booth Seat"
+          },
+          {
+            "slug": "bar-stool",
+            "label": "Bar Stool"
+          },
+          {
+            "slug": "dining-chair",
+            "label": "Dining Chair"
+          },
+          {
+            "slug": "dining-table",
+            "label": "Dining Table"
+          },
+          {
+            "slug": "plastic-chair",
+            "label": "Plastic Chair"
+          }
+        ]
+      },
+      {
+        "slug": "dormitory-furniture",
+        "label": "Dormitory Furniture",
+        "children": [
+          {
+            "slug": "barracks-furniture",
+            "label": "Barracks Furniture"
+          },
+          {
+            "slug": "bunk-single-beds",
+            "label": "Bunk & Single Beds"
+          },
+          {
+            "slug": "loft-beds",
+            "label": "Loft Beds"
+          }
+        ]
+      },
+      {
+        "slug": "facility-appliances",
+        "label": "Electrical Appliances",
+        "path": "industrial-products/facility-appliances",
+        "children": [
+          {
+            "slug": "air-purifier",
+            "label": "Air Purifiers"
+          },
+          {
+            "slug": "others",
+            "label": "Dishwashers & Others"
+          },
+          {
+            "slug": "fans-air-coolers",
+            "label": "Fans & Air Coolers"
+          },
+          {
+            "slug": "fridge",
+            "label": "Fridges & Freezers"
+          },
+          {
+            "slug": "hobs-hoods",
+            "label": "Hobs & Cooker Hoods"
+          },
+          {
+            "slug": "kitchen-appliances",
+            "label": "Kitchen Appliances"
+          },
+          {
+            "slug": "microwave-oven",
+            "label": "Microwaves & Ovens"
+          },
+          {
+            "slug": "vacuum-cleaner",
+            "label": "Vacuum Cleaners"
+          },
+          {
+            "slug": "washers-dryers",
+            "label": "Washers & Dryers"
+          },
+          {
+            "slug": "water-heaters",
+            "label": "Water Heaters"
+          },
+          {
+            "slug": "water-dispenser",
+            "label": "Water Purifiers & Dispensers"
+          }
+        ]
+      },
+      {
+        "slug": "hotel-accommodation",
+        "label": "Hotel Accommodation",
+        "children": [
+          {
+            "slug": "hotel-bathroom-amenities",
+            "label": "Hotel Bathroom Amenities"
+          },
+          {
+            "slug": "hotel-bedding-towels",
+            "label": "Hotel Bedding, Towels & Bathrobes"
+          },
+          {
+            "slug": "hotel-mattresses",
+            "label": "Hotel Mattresses"
+          },
+          {
+            "slug": "hotel-room-furniture",
+            "label": "Hotel Room Furniture"
+          },
+          {
+            "slug": "hotel-slippers",
+            "label": "Hotel Slippers & Sandals"
+          },
+          {
+            "slug": "rugs-carpets",
+            "label": "Rugs & Carpets"
+          }
+        ]
+      },
+      {
+        "slug": "lighting",
+        "label": "Lighting",
+        "children": [
+          {
+            "slug": "art-glass-installations",
+            "label": "Art Glass Installations"
+          },
+          {
+            "slug": "crystal-ceiling-lights",
+            "label": "Crystal Ceiling Lights"
+          },
+          {
+            "slug": "crystal-chandeliers",
+            "label": "Crystal Chandeliers"
+          },
+          {
+            "slug": "garden-landscape-lighting",
+            "label": "Garden & Landscape Lighting"
+          },
+          {
+            "slug": "led-downlights-spotlights",
+            "label": "LED Downlights & Spotlights"
+          },
+          {
+            "slug": "crystal-pendant-lights",
+            "label": "Pendant Lights"
+          },
+          {
+            "slug": "table-floor-lamps",
+            "label": "Table & Floor Lamps"
+          },
+          {
+            "slug": "wall-lamps-sconces",
+            "label": "Wall Lamps & Sconces"
           }
         ]
       },
@@ -617,6 +785,10 @@
             "label": "BIFMA Certified"
           },
           {
+            "slug": "ergonomic-chair",
+            "label": "Ergonomic Chair"
+          },
+          {
             "slug": "mesh-chair",
             "label": "Mesh Chair"
           },
@@ -627,119 +799,6 @@
           {
             "slug": "training-chair",
             "label": "Training Chair"
-          },
-          {
-            "slug": "ergonomic-chair",
-            "label": "Ergonomic Chair"
-          }
-        ]
-      },
-      {
-        "slug": "acoustic-pods",
-        "label": "Acoustic Pods",
-        "children": []
-      },
-      {
-        "slug": "reception-lounge",
-        "label": "Reception & Breakout",
-        "children": [
-          {
-            "slug": "sofa",
-            "label": "Sofa"
-          },
-          {
-            "slug": "modular-sofa",
-            "label": "Modular Sofa"
-          },
-          {
-            "slug": "high-back-sofa",
-            "label": "High Back Sofa"
-          },
-          {
-            "slug": "lounge-chair",
-            "label": "Lounge Chair"
-          },
-          {
-            "slug": "coffee-table",
-            "label": "Coffee Table"
-          },
-          {
-            "slug": "compressed-sofa",
-            "label": "Compressed Sofa"
-          }
-        ]
-      },
-      {
-        "slug": "luxury-collection",
-        "label": "Sofas & Lounge Chairs",
-        "children": [
-          {
-            "slug": "sofas",
-            "label": "Sofas"
-          },
-          {
-            "slug": "lounge-chairs",
-            "label": "Lounge Chairs"
-          },
-          {
-            "slug": "coffee-side-tables",
-            "label": "Coffee & Side Tables"
-          },
-          {
-            "slug": "accent-furniture",
-            "label": "Accent Furniture"
-          },
-          {
-            "slug": "tea-room-furniture",
-            "label": "Tea Tables & Tea Room Furniture"
-          }
-        ]
-      },
-      {
-        "slug": "dining-furniture",
-        "label": "Dining Furniture",
-        "children": [
-          {
-            "slug": "dining-table",
-            "label": "Dining Table"
-          },
-          {
-            "slug": "dining-chair",
-            "label": "Dining Chair"
-          },
-          {
-            "slug": "bar-stool",
-            "label": "Bar Stool"
-          },
-          {
-            "slug": "banquette-booth-seat",
-            "label": "Banquette & Booth Seat"
-          },
-          {
-            "slug": "plastic-chair",
-            "label": "Plastic Chair"
-          }
-        ]
-      },
-      {
-        "slug": "school-furniture",
-        "label": "School Furniture",
-        "children": [
-          {
-            "slug": "classroom-desks-chairs",
-            "label": "Classroom Desks & Chairs"
-          },
-          {
-            "slug": "lecture-hall-seating",
-            "label": "Lecture Hall & Auditorium Seating"
-          },
-          {
-            "slug": "canteen-tables-chairs",
-            "label": "Canteen Tables & Chairs"
-          },
-          {
-            "slug": "library-storage",
-            "label": "Library & School Storage"
           }
         ]
       },
@@ -752,74 +811,122 @@
             "label": "ABS Furniture"
           },
           {
-            "slug": "table",
-            "label": "Table"
+            "slug": "bench",
+            "label": "Bench"
           },
           {
             "slug": "chair-stool",
             "label": "Chair / Stool"
           },
           {
-            "slug": "bench",
-            "label": "Bench"
-          },
-          {
-            "slug": "umbrella",
-            "label": "Umbrella"
-          },
-          {
-            "slug": "sofa",
-            "label": "Sofa"
-          },
-          {
-            "slug": "dining-bar-sets",
-            "label": "Outdoor Dining & Bar Sets"
-          },
-          {
-            "slug": "sun-loungers-daybeds",
-            "label": "Sun Loungers & Daybeds"
+            "slug": "gazebos-pergolas",
+            "label": "Gazebos & Pergolas"
           },
           {
             "slug": "hanging-chairs-swings",
             "label": "Hanging Chairs & Swings"
           },
           {
-            "slug": "gazebos-pergolas",
-            "label": "Gazebos & Pergolas"
+            "slug": "dining-bar-sets",
+            "label": "Outdoor Dining & Bar Sets"
           },
           {
             "slug": "planters-landscape",
             "label": "Planters & Landscape Features"
+          },
+          {
+            "slug": "sofa",
+            "label": "Sofa"
+          },
+          {
+            "slug": "sun-loungers-daybeds",
+            "label": "Sun Loungers & Daybeds"
+          },
+          {
+            "slug": "table",
+            "label": "Table"
+          },
+          {
+            "slug": "umbrella",
+            "label": "Umbrella"
           }
         ]
       },
       {
-        "slug": "hotel-accommodation",
-        "label": "Hotel Accommodation",
+        "slug": "reception-lounge",
+        "label": "Reception & Breakout",
         "children": [
           {
-            "slug": "hotel-room-furniture",
-            "label": "Hotel Room Furniture"
+            "slug": "coffee-table",
+            "label": "Coffee Table"
           },
           {
-            "slug": "hotel-mattresses",
-            "label": "Hotel Mattresses"
+            "slug": "compressed-sofa",
+            "label": "Compressed Sofa"
           },
           {
-            "slug": "hotel-bedding-towels",
-            "label": "Hotel Bedding, Towels & Bathrobes"
+            "slug": "high-back-sofa",
+            "label": "High Back Sofa"
           },
           {
-            "slug": "hotel-bathroom-amenities",
-            "label": "Hotel Bathroom Amenities"
+            "slug": "lounge-chair",
+            "label": "Lounge Chair"
           },
           {
-            "slug": "hotel-slippers",
-            "label": "Hotel Slippers & Sandals"
+            "slug": "modular-sofa",
+            "label": "Modular Sofa"
           },
           {
-            "slug": "rugs-carpets",
-            "label": "Rugs & Carpets"
+            "slug": "sofa",
+            "label": "Sofa"
+          }
+        ]
+      },
+      {
+        "slug": "school-furniture",
+        "label": "School Furniture",
+        "children": [
+          {
+            "slug": "canteen-tables-chairs",
+            "label": "Canteen Tables & Chairs"
+          },
+          {
+            "slug": "classroom-desks-chairs",
+            "label": "Classroom Desks & Chairs"
+          },
+          {
+            "slug": "lecture-hall-seating",
+            "label": "Lecture Hall & Auditorium Seating"
+          },
+          {
+            "slug": "library-storage",
+            "label": "Library & School Storage"
+          }
+        ]
+      },
+      {
+        "slug": "luxury-collection",
+        "label": "Sofas & Lounge Chairs",
+        "children": [
+          {
+            "slug": "accent-furniture",
+            "label": "Accent Furniture"
+          },
+          {
+            "slug": "coffee-side-tables",
+            "label": "Coffee & Side Tables"
+          },
+          {
+            "slug": "lounge-chairs",
+            "label": "Lounge Chairs"
+          },
+          {
+            "slug": "sofas",
+            "label": "Sofas"
+          },
+          {
+            "slug": "tea-room-furniture",
+            "label": "Tea Tables & Tea Room Furniture"
           }
         ]
       },
@@ -827,10 +934,6 @@
         "slug": "steel-cabinets-lockers",
         "label": "Steel Cabinets & Lockers",
         "children": [
-          {
-            "slug": "lockers-wardrobes",
-            "label": "Lockers & Wardrobes"
-          },
           {
             "slug": "electronic-lockers",
             "label": "Electronic Lockers"
@@ -840,12 +943,12 @@
             "label": "Filing & Instrument Cabinets"
           },
           {
-            "slug": "security-cabinets",
-            "label": "Security Cabinets"
+            "slug": "lockers-wardrobes",
+            "label": "Lockers & Wardrobes"
           },
           {
-            "slug": "tool-fire-cabinets",
-            "label": "Tool & Fire Cabinets"
+            "slug": "security-cabinets",
+            "label": "Security Cabinets"
           },
           {
             "slug": "shelving-bookshelves",
@@ -854,135 +957,32 @@
           {
             "slug": "steel-desks-partitions",
             "label": "Steel Desks & Partitions"
+          },
+          {
+            "slug": "tool-fire-cabinets",
+            "label": "Tool & Fire Cabinets"
           }
         ]
       },
       {
-        "slug": "dormitory-furniture",
-        "label": "Dormitory Furniture",
+        "slug": "system-furniture",
+        "label": "System Furniture",
         "children": [
           {
-            "slug": "loft-beds",
-            "label": "Loft Beds"
+            "slug": "executive-desks",
+            "label": "Executive & Manager Desks"
           },
           {
-            "slug": "bunk-single-beds",
-            "label": "Bunk & Single Beds"
+            "slug": "meeting-conference-tables",
+            "label": "Meeting & Conference Tables"
           },
           {
-            "slug": "barracks-furniture",
-            "label": "Barracks Furniture"
-          }
-        ]
-      },
-      {
-        "slug": "lighting",
-        "label": "Lighting",
-        "children": [
-          {
-            "slug": "crystal-chandeliers",
-            "label": "Crystal Chandeliers"
+            "slug": "office-storage-cabinets",
+            "label": "Office Storage & Filing Cabinets"
           },
           {
-            "slug": "crystal-ceiling-lights",
-            "label": "Crystal Ceiling Lights"
-          },
-          {
-            "slug": "crystal-pendant-lights",
-            "label": "Pendant Lights"
-          },
-          {
-            "slug": "art-glass-installations",
-            "label": "Art Glass Installations"
-          },
-          {
-            "slug": "wall-lamps-sconces",
-            "label": "Wall Lamps & Sconces"
-          },
-          {
-            "slug": "table-floor-lamps",
-            "label": "Table & Floor Lamps"
-          },
-          {
-            "slug": "led-downlights-spotlights",
-            "label": "LED Downlights & Spotlights"
-          },
-          {
-            "slug": "garden-landscape-lighting",
-            "label": "Garden & Landscape Lighting"
-          }
-        ]
-      },
-      {
-        "slug": "custom-carpentry",
-        "label": "Custom Carpentry",
-        "children": [
-          {
-            "slug": "cabinet-wardrobe-doors",
-            "label": "Cabinet & Wardrobe Doors"
-          },
-          {
-            "slug": "interior-doors",
-            "label": "Interior Doors"
-          },
-          {
-            "slug": "wall-panels-arc-profiles",
-            "label": "Wall Panels & Arc Profiles"
-          },
-          {
-            "slug": "display-storage-cabinets",
-            "label": "Display & Storage Cabinets"
-          }
-        ]
-      },
-      {
-        "slug": "facility-appliances",
-        "label": "Electrical Appliances",
-        "path": "industrial-products/facility-appliances",
-        "children": [
-          {
-            "slug": "air-purifier",
-            "label": "Air Purifiers"
-          },
-          {
-            "slug": "fridge",
-            "label": "Fridges & Freezers"
-          },
-          {
-            "slug": "microwave-oven",
-            "label": "Microwaves & Ovens"
-          },
-          {
-            "slug": "vacuum-cleaner",
-            "label": "Vacuum Cleaners"
-          },
-          {
-            "slug": "water-dispenser",
-            "label": "Water Purifiers & Dispensers"
-          },
-          {
-            "slug": "washers-dryers",
-            "label": "Washers & Dryers"
-          },
-          {
-            "slug": "kitchen-appliances",
-            "label": "Kitchen Appliances"
-          },
-          {
-            "slug": "hobs-hoods",
-            "label": "Hobs & Cooker Hoods"
-          },
-          {
-            "slug": "fans-air-coolers",
-            "label": "Fans & Air Coolers"
-          },
-          {
-            "slug": "water-heaters",
-            "label": "Water Heaters"
-          },
-          {
-            "slug": "others",
-            "label": "Dishwashers & Others"
+            "slug": "office-workstations",
+            "label": "Office Workstations & Desks"
           }
         ]
       }
@@ -999,33 +999,8 @@
     },
     "children": [
       {
-        "slug": "mro-consumables",
-        "label": "MRO Consumables",
-        "children": []
-      },
-      {
-        "slug": "tools-hardware",
-        "label": "Tools & Hardware",
-        "children": []
-      },
-      {
-        "slug": "fasteners",
-        "label": "Fasteners",
-        "children": []
-      },
-      {
-        "slug": "workshop-equipment",
-        "label": "Workshop Equipment",
-        "children": []
-      },
-      {
-        "slug": "safety-storage-cabinets",
-        "label": "Safety Storage Cabinets",
-        "children": []
-      },
-      {
-        "slug": "electrical-accessories",
-        "label": "Electrical Accessories",
+        "slug": "bearings-power-transmission",
+        "label": "Bearings & Power Transmission",
         "children": []
       },
       {
@@ -1039,54 +1014,6 @@
         ]
       },
       {
-        "slug": "special-alloys",
-        "label": "Special Alloys",
-        "children": [
-          {
-            "slug": "nickel-corrosion-resistant-alloys",
-            "label": "Nickel & Corrosion-Resistant Alloys"
-          },
-          {
-            "slug": "superalloys",
-            "label": "Superalloys"
-          },
-          {
-            "slug": "electric-heating-alloys",
-            "label": "Electric Heating Alloys"
-          },
-          {
-            "slug": "precision-alloys",
-            "label": "Precision Alloys"
-          },
-          {
-            "slug": "heat-resistant-stainless-steels",
-            "label": "Heat-Resistant Stainless Steels"
-          },
-          {
-            "slug": "nickel-alloy-welding-wire",
-            "label": "Nickel Alloy Welding Wire"
-          }
-        ]
-      },
-      {
-        "slug": "instruments-meters",
-        "label": "Instruments & Meters",
-        "children": [
-          {
-            "slug": "pressure-gauges",
-            "label": "Pressure Gauges"
-          },
-          {
-            "slug": "flow-meters",
-            "label": "Flow Meters"
-          },
-          {
-            "slug": "test-measurement",
-            "label": "Test & Measurement"
-          }
-        ]
-      },
-      {
         "slug": "electric-motors",
         "label": "Electric Motors",
         "children": [
@@ -1095,14 +1022,57 @@
             "label": "AC Motors"
           },
           {
-            "slug": "servo-stepper-motors",
-            "label": "Servo & Stepper Motors"
-          },
-          {
             "slug": "gear-motors",
             "label": "Gear Motors"
+          },
+          {
+            "slug": "servo-stepper-motors",
+            "label": "Servo & Stepper Motors"
           }
         ]
+      },
+      {
+        "slug": "electrical-accessories",
+        "label": "Electrical Accessories",
+        "children": []
+      },
+      {
+        "slug": "fasteners",
+        "label": "Fasteners",
+        "children": []
+      },
+      {
+        "slug": "filters-filtration",
+        "label": "Filters & Filtration",
+        "children": []
+      },
+      {
+        "slug": "instruments-meters",
+        "label": "Instruments & Meters",
+        "children": [
+          {
+            "slug": "flow-meters",
+            "label": "Flow Meters"
+          },
+          {
+            "slug": "pressure-gauges",
+            "label": "Pressure Gauges"
+          },
+          {
+            "slug": "test-measurement",
+            "label": "Test & Measurement"
+          }
+        ]
+      },
+      {
+        "slug": "lifting-material-handling",
+        "label": "Lifting & Material Handling",
+        "children": []
+      },
+      {
+        "slug": "lubricants-grease",
+        "label": "Lubricants & Grease",
+        "children": []
       },
       {
         "slug": "moulds-dies",
@@ -1119,18 +1089,8 @@
         ]
       },
       {
-        "slug": "bearings-power-transmission",
-        "label": "Bearings & Power Transmission",
-        "children": []
-      },
-      {
-        "slug": "lubricants-grease",
-        "label": "Lubricants & Grease",
-        "children": []
-      },
-      {
-        "slug": "filters-filtration",
-        "label": "Filters & Filtration",
+        "slug": "mro-consumables",
+        "label": "MRO Consumables",
         "children": []
       },
       {
@@ -1139,13 +1099,53 @@
         "children": []
       },
       {
-        "slug": "lifting-material-handling",
-        "label": "Lifting & Material Handling",
+        "slug": "safety-storage-cabinets",
+        "label": "Safety Storage Cabinets",
+        "children": []
+      },
+      {
+        "slug": "special-alloys",
+        "label": "Special Alloys",
+        "children": [
+          {
+            "slug": "electric-heating-alloys",
+            "label": "Electric Heating Alloys"
+          },
+          {
+            "slug": "heat-resistant-stainless-steels",
+            "label": "Heat-Resistant Stainless Steels"
+          },
+          {
+            "slug": "nickel-alloy-welding-wire",
+            "label": "Nickel Alloy Welding Wire"
+          },
+          {
+            "slug": "nickel-corrosion-resistant-alloys",
+            "label": "Nickel & Corrosion-Resistant Alloys"
+          },
+          {
+            "slug": "precision-alloys",
+            "label": "Precision Alloys"
+          },
+          {
+            "slug": "superalloys",
+            "label": "Superalloys"
+          }
+        ]
+      },
+      {
+        "slug": "tools-hardware",
+        "label": "Tools & Hardware",
         "children": []
       },
       {
         "slug": "welding-cutting-abrasives",
         "label": "Welding, Cutting & Abrasives",
+        "children": []
+      },
+      {
+        "slug": "workshop-equipment",
+        "label": "Workshop Equipment",
         "children": []
       }
     ]
@@ -1161,30 +1161,9 @@
     },
     "children": [
       {
-        "slug": "power-equipment",
-        "label": "Power Equipment",
-        "children": [
-          {
-            "slug": "generators",
-            "label": "Generators"
-          },
-          {
-            "slug": "pressure-washers",
-            "label": "Pressure Washers"
-          },
-          {
-            "slug": "water-pumps",
-            "label": "Water Pumps"
-          },
-          {
-            "slug": "air-compressors",
-            "label": "Air Compressors"
-          },
-          {
-            "slug": "engines",
-            "label": "Gasoline & Diesel Engines"
-          }
-        ]
+        "slug": "automation-robotics",
+        "label": "Automation & Robotics",
+        "children": []
       },
       {
         "slug": "construction-agricultural-machinery",
@@ -1199,6 +1178,11 @@
             "label": "Power Tillers & Cultivators"
           }
         ]
+      },
+      {
+        "slug": "custom-machinery",
+        "label": "Custom Machinery",
+        "children": []
       },
       {
         "slug": "cutting-sawing-machines",
@@ -1216,23 +1200,39 @@
         "children": []
       },
       {
-        "slug": "welding-machines",
-        "label": "Welding Machines",
-        "children": []
-      },
-      {
         "slug": "industrial-air-circulation",
         "label": "Industrial Air Circulation",
         "children": []
       },
       {
-        "slug": "automation-robotics",
-        "label": "Automation & Robotics",
-        "children": []
+        "slug": "power-equipment",
+        "label": "Power Equipment",
+        "children": [
+          {
+            "slug": "air-compressors",
+            "label": "Air Compressors"
+          },
+          {
+            "slug": "engines",
+            "label": "Gasoline & Diesel Engines"
+          },
+          {
+            "slug": "generators",
+            "label": "Generators"
+          },
+          {
+            "slug": "pressure-washers",
+            "label": "Pressure Washers"
+          },
+          {
+            "slug": "water-pumps",
+            "label": "Water Pumps"
+          }
+        ]
       },
       {
-        "slug": "custom-machinery",
-        "label": "Custom Machinery",
+        "slug": "welding-machines",
+        "label": "Welding Machines",
         "children": []
       }
     ]
@@ -1248,22 +1248,9 @@
     },
     "children": [
       {
-        "slug": "hospital-beds",
-        "label": "Hospital Beds",
-        "children": []
-      },
-      {
         "slug": "aged-care-nursing",
         "label": "Aged Care & Nursing",
         "children": [
-          {
-            "slug": "lift-chairs-transfer-aids",
-            "label": "Lift Chairs & Transfer Aids"
-          },
-          {
-            "slug": "nursing-beds",
-            "label": "Nursing Beds"
-          },
           {
             "slug": "aged-care-furniture",
             "label": "Aged-Care Furniture"
@@ -1277,28 +1264,26 @@
             "label": "Daily Living & Smart Safety"
           },
           {
+            "slug": "lift-chairs-transfer-aids",
+            "label": "Lift Chairs & Transfer Aids"
+          },
+          {
             "slug": "mobility-walking-aids",
             "label": "Mobility & Walking Aids"
           },
           {
-            "slug": "rehabilitation-care-aids",
-            "label": "Rehabilitation & Care Aids"
+            "slug": "nursing-beds",
+            "label": "Nursing Beds"
           },
           {
             "slug": "recreation-games",
             "label": "Recreation & Cognitive Games"
+          },
+          {
+            "slug": "rehabilitation-care-aids",
+            "label": "Rehabilitation & Care Aids"
           }
         ]
-      },
-      {
-        "slug": "medical-trolleys-carts",
-        "label": "Medical Trolleys & Carts",
-        "children": []
-      },
-      {
-        "slug": "stretchers",
-        "label": "Stretchers",
-        "children": []
       },
       {
         "slug": "examination-treatment-tables",
@@ -1306,23 +1291,8 @@
         "children": []
       },
       {
-        "slug": "wheelchairs-stools",
-        "label": "Wheelchairs & Stools",
-        "children": []
-      },
-      {
-        "slug": "waiting-chairs",
-        "label": "Waiting Chairs",
-        "children": []
-      },
-      {
-        "slug": "medical-cabinets",
-        "label": "Medical Cabinets",
-        "children": []
-      },
-      {
-        "slug": "stainless-steel-furniture",
-        "label": "Stainless Steel Furniture",
+        "slug": "hospital-beds",
+        "label": "Hospital Beds",
         "children": []
       },
       {
@@ -1331,12 +1301,25 @@
         "children": []
       },
       {
+        "slug": "medical-cabinets",
+        "label": "Medical Cabinets",
+        "children": []
+      },
+      {
         "slug": "medical-consumables",
         "label": "Medical Consumables",
         "children": [
           {
+            "slug": "dental-wound-care",
+            "label": "Dental & Wound Care"
+          },
+          {
             "slug": "face-masks-respirators",
             "label": "Face Masks & Respirators"
+          },
+          {
+            "slug": "hygiene-disinfection",
+            "label": "Hygiene & Disinfection"
           },
           {
             "slug": "protective-apparel",
@@ -1345,20 +1328,37 @@
           {
             "slug": "surgical-packs-drapes",
             "label": "Surgical Packs & Drapes"
-          },
-          {
-            "slug": "dental-wound-care",
-            "label": "Dental & Wound Care"
-          },
-          {
-            "slug": "hygiene-disinfection",
-            "label": "Hygiene & Disinfection"
           }
         ]
       },
       {
         "slug": "medical-refrigerators-freezers",
         "label": "Medical Refrigerators & Freezers",
+        "children": []
+      },
+      {
+        "slug": "medical-trolleys-carts",
+        "label": "Medical Trolleys & Carts",
+        "children": []
+      },
+      {
+        "slug": "stainless-steel-furniture",
+        "label": "Stainless Steel Furniture",
+        "children": []
+      },
+      {
+        "slug": "stretchers",
+        "label": "Stretchers",
+        "children": []
+      },
+      {
+        "slug": "waiting-chairs",
+        "label": "Waiting Chairs",
+        "children": []
+      },
+      {
+        "slug": "wheelchairs-stools",
+        "label": "Wheelchairs & Stools",
         "children": []
       }
     ]
@@ -1374,28 +1374,18 @@
     },
     "children": [
       {
-        "slug": "respiratory-protection",
-        "label": "Respiratory Protection",
+        "slug": "eye-face-protection",
+        "label": "Eye & Face Protection",
+        "children": []
+      },
+      {
+        "slug": "fall-protection",
+        "label": "Fall Protection",
         "children": []
       },
       {
         "slug": "gloves",
         "label": "Gloves",
-        "children": []
-      },
-      {
-        "slug": "protective-clothing-coveralls",
-        "label": "Protective Clothing & Coveralls",
-        "children": []
-      },
-      {
-        "slug": "safety-shoes",
-        "label": "Safety Shoes",
-        "children": []
-      },
-      {
-        "slug": "eye-face-protection",
-        "label": "Eye & Face Protection",
         "children": []
       },
       {
@@ -1409,8 +1399,18 @@
         "children": []
       },
       {
-        "slug": "fall-protection",
-        "label": "Fall Protection",
+        "slug": "protective-clothing-coveralls",
+        "label": "Protective Clothing & Coveralls",
+        "children": []
+      },
+      {
+        "slug": "respiratory-protection",
+        "label": "Respiratory Protection",
+        "children": []
+      },
+      {
+        "slug": "safety-shoes",
+        "label": "Safety Shoes",
         "children": []
       }
     ]
@@ -1426,90 +1426,35 @@
     },
     "children": [
       {
-        "slug": "storage-racks",
-        "label": "Storage Racks",
-        "children": []
-      },
-      {
-        "slug": "shelving",
-        "label": "Shelving",
-        "children": []
-      },
-      {
-        "slug": "stainless-steel-shelving",
-        "label": "Stainless Steel Shelving",
-        "children": []
-      },
-      {
-        "slug": "compact-shelving",
-        "label": "Compact Shelving",
-        "children": []
-      },
-      {
-        "slug": "turnover-boxes-bins",
-        "label": "Turnover Boxes & Bins",
-        "children": []
-      },
-      {
-        "slug": "wire-containers",
-        "label": "Wire Containers",
-        "children": []
-      },
-      {
         "slug": "carts-trolleys",
         "label": "Carts & Trolleys",
         "children": [
           {
-            "slug": "shopping-trolleys",
-            "label": "Shopping Trolleys"
-          },
-          {
             "slug": "platform-trolleys",
             "label": "Platform Trolleys"
-          },
-          {
-            "slug": "wire-shelf-trolleys",
-            "label": "Wire Shelf Trolleys"
           },
           {
             "slug": "roll-cages",
             "label": "Roll Cages"
           },
           {
+            "slug": "shopping-trolleys",
+            "label": "Shopping Trolleys"
+          },
+          {
             "slug": "tool-carts",
             "label": "Tool Carts"
+          },
+          {
+            "slug": "wire-shelf-trolleys",
+            "label": "Wire Shelf Trolleys"
           }
         ]
       },
       {
-        "slug": "retail-supermarket-fixtures",
-        "label": "Retail & Supermarket Fixtures",
-        "children": [
-          {
-            "slug": "store-shelving-displays",
-            "label": "Store Shelving & Display Cabinets"
-          },
-          {
-            "slug": "fresh-produce-bulk-food",
-            "label": "Fresh Produce & Bulk Food Displays"
-          },
-          {
-            "slug": "checkout-counters",
-            "label": "Checkout Counters"
-          },
-          {
-            "slug": "shopping-baskets",
-            "label": "Shopping Baskets"
-          },
-          {
-            "slug": "shelf-accessories-signage",
-            "label": "Shelf Accessories & POP Signage"
-          },
-          {
-            "slug": "supermarket-refrigeration",
-            "label": "Supermarket Display Refrigeration"
-          }
-        ]
+        "slug": "compact-shelving",
+        "label": "Compact Shelving",
+        "children": []
       },
       {
         "slug": "pallets-packaging",
@@ -1536,6 +1481,61 @@
             "label": "Strapping Tools & Strap"
           }
         ]
+      },
+      {
+        "slug": "retail-supermarket-fixtures",
+        "label": "Retail & Supermarket Fixtures",
+        "children": [
+          {
+            "slug": "checkout-counters",
+            "label": "Checkout Counters"
+          },
+          {
+            "slug": "fresh-produce-bulk-food",
+            "label": "Fresh Produce & Bulk Food Displays"
+          },
+          {
+            "slug": "shelf-accessories-signage",
+            "label": "Shelf Accessories & POP Signage"
+          },
+          {
+            "slug": "shopping-baskets",
+            "label": "Shopping Baskets"
+          },
+          {
+            "slug": "store-shelving-displays",
+            "label": "Store Shelving & Display Cabinets"
+          },
+          {
+            "slug": "supermarket-refrigeration",
+            "label": "Supermarket Display Refrigeration"
+          }
+        ]
+      },
+      {
+        "slug": "shelving",
+        "label": "Shelving",
+        "children": []
+      },
+      {
+        "slug": "stainless-steel-shelving",
+        "label": "Stainless Steel Shelving",
+        "children": []
+      },
+      {
+        "slug": "storage-racks",
+        "label": "Storage Racks",
+        "children": []
+      },
+      {
+        "slug": "turnover-boxes-bins",
+        "label": "Turnover Boxes & Bins",
+        "children": []
+      },
+      {
+        "slug": "wire-containers",
+        "label": "Wire Containers",
+        "children": []
       }
     ]
   },
@@ -1550,68 +1550,80 @@
     },
     "children": [
       {
-        "slug": "plastic-raw-materials-synthetic-resins",
-        "label": "Plastic Raw Materials & Synthetic Resins",
+        "slug": "aroma-chemicals",
+        "label": "Aroma Chemicals",
+        "children": []
+      },
+      {
+        "slug": "battery-materials",
+        "label": "Battery Materials",
+        "children": []
+      },
+      {
+        "slug": "coatings-resins-adhesive-raw-materials",
+        "label": "Coatings, Resins & Adhesive Raw Materials",
         "children": [
           {
-            "slug": "commodity-plastics",
-            "label": "Commodity Plastics"
+            "slug": "adhesive-sealant-raw-materials",
+            "label": "Adhesive & Sealant Raw Materials"
           },
           {
-            "slug": "engineering-plastics",
-            "label": "Engineering Plastics"
+            "slug": "curing-agents-hardeners",
+            "label": "Curing Agents & Hardeners"
           },
           {
-            "slug": "compounds-specialty-grades",
-            "label": "Compounds & Specialty Grades"
+            "slug": "pigments-fillers-additives",
+            "label": "Pigments, Fillers & Additives"
+          },
+          {
+            "slug": "resins-binders",
+            "label": "Resins & Binders"
           }
         ]
       },
       {
-        "slug": "industrial-solvents-basic-chemicals",
-        "label": "Industrial Solvents & Basic Chemicals",
+        "slug": "cosmetic-personal-care-ingredients",
+        "label": "Cosmetic & Personal Care Raw Materials",
         "children": [
           {
-            "slug": "alcohols-oxygenated-solvents",
-            "label": "Alcohols & Oxygenated Solvents"
+            "slug": "botanical-extracts",
+            "label": "Botanical Extracts"
           },
           {
-            "slug": "ketones-esters",
-            "label": "Ketones & Esters"
+            "slug": "conditioning-film-formers",
+            "label": "Conditioning Polymers & Film Formers"
           },
           {
-            "slug": "aromatic-hydrocarbon-solvents",
-            "label": "Aromatic & Hydrocarbon Solvents"
+            "slug": "active-ingredients",
+            "label": "Cosmetic Active Ingredients"
           },
           {
-            "slug": "basic-inorganic-chemicals",
-            "label": "Basic Inorganic Chemicals"
-          }
-        ]
-      },
-      {
-        "slug": "petrochemical-raw-materials",
-        "label": "Petrochemical Raw Materials",
-        "children": [
-          {
-            "slug": "olefin-feedstocks",
-            "label": "Olefin Feedstocks"
+            "slug": "cosmetic-preservatives",
+            "label": "Cosmetic Preservatives"
           },
           {
-            "slug": "aromatics",
-            "label": "Aromatics (BTX)"
+            "slug": "emollients-silicones-waxes",
+            "label": "Emollients, Silicones & Waxes"
           },
           {
-            "slug": "gas-based-inorganic-feedstocks",
-            "label": "Ammonia, Ethane & Gas Feedstocks"
+            "slug": "thickeners-emulsifiers",
+            "label": "Emulsifiers, Thickeners & Rheology Modifiers"
           },
           {
-            "slug": "petrochemical-intermediates",
-            "label": "Petrochemical Intermediates"
+            "slug": "household-additives",
+            "label": "Household & Laundry Care Additives"
           },
           {
-            "slug": "acrylic-methacrylic-monomers",
-            "label": "Acrylic & Methacrylic Monomers"
+            "slug": "humectants-moisturizers",
+            "label": "Humectants & Moisturizers"
+          },
+          {
+            "slug": "plant-oils-butters",
+            "label": "Plant Oils, Butters & Squalane"
+          },
+          {
+            "slug": "surfactants-cleansing-agents",
+            "label": "Surfactants & Cleansing Agents"
           }
         ]
       },
@@ -1624,134 +1636,16 @@
             "label": "Nitrogen Fertilizers"
           },
           {
+            "slug": "agrochemical-raw-materials",
+            "label": "Pesticide & Herbicide Raw Materials"
+          },
+          {
             "slug": "phosphate-fertilizers",
             "label": "Phosphate Fertilizers"
           },
           {
             "slug": "potash-compound-fertilizers",
             "label": "Potash & NPK Compound Fertilizers"
-          },
-          {
-            "slug": "agrochemical-raw-materials",
-            "label": "Pesticide & Herbicide Raw Materials"
-          }
-        ]
-      },
-      {
-        "slug": "coatings-resins-adhesive-raw-materials",
-        "label": "Coatings, Resins & Adhesive Raw Materials",
-        "children": [
-          {
-            "slug": "resins-binders",
-            "label": "Resins & Binders"
-          },
-          {
-            "slug": "curing-agents-hardeners",
-            "label": "Curing Agents & Hardeners"
-          },
-          {
-            "slug": "pigments-fillers-additives",
-            "label": "Pigments, Fillers & Additives"
-          },
-          {
-            "slug": "adhesive-sealant-raw-materials",
-            "label": "Adhesive & Sealant Raw Materials"
-          }
-        ]
-      },
-      {
-        "slug": "specialty-industrial-maintenance-chemicals",
-        "label": "Specialty Chemicals & Industrial Consumables",
-        "children": [
-          {
-            "slug": "water-treatment-chemicals",
-            "label": "Water Treatment Chemicals"
-          },
-          {
-            "slug": "industrial-cleaning-chemicals",
-            "label": "Industrial Cleaning Chemicals"
-          },
-          {
-            "slug": "surfactants-additives",
-            "label": "Surfactants & Additives"
-          },
-          {
-            "slug": "metalworking-process-chemicals",
-            "label": "Metalworking Fluids & Process Chemicals"
-          },
-          {
-            "slug": "lubricant-maintenance-additives",
-            "label": "Lubricant Additives"
-          },
-          {
-            "slug": "electronic-semiconductor-chemicals",
-            "label": "Electronic & Semiconductor Chemicals"
-          }
-        ]
-      },
-      {
-        "slug": "aroma-chemicals",
-        "label": "Aroma Chemicals",
-        "children": []
-      },
-      {
-        "slug": "battery-materials",
-        "label": "Battery Materials",
-        "children": []
-      },
-      {
-        "slug": "polyurethane-raw-materials-systems",
-        "label": "Polyurethane Raw Materials & Systems",
-        "children": []
-      },
-      {
-        "slug": "superabsorbent-polymers",
-        "label": "Superabsorbent Polymers",
-        "children": []
-      },
-      {
-        "slug": "cosmetic-personal-care-ingredients",
-        "label": "Cosmetic & Personal Care Raw Materials",
-        "children": [
-          {
-            "slug": "surfactants-cleansing-agents",
-            "label": "Surfactants & Cleansing Agents"
-          },
-          {
-            "slug": "humectants-moisturizers",
-            "label": "Humectants & Moisturizers"
-          },
-          {
-            "slug": "thickeners-emulsifiers",
-            "label": "Emulsifiers, Thickeners & Rheology Modifiers"
-          },
-          {
-            "slug": "cosmetic-preservatives",
-            "label": "Cosmetic Preservatives"
-          },
-          {
-            "slug": "active-ingredients",
-            "label": "Cosmetic Active Ingredients"
-          },
-          {
-            "slug": "botanical-extracts",
-            "label": "Botanical Extracts"
-          },
-          {
-            "slug": "plant-oils-butters",
-            "label": "Plant Oils, Butters & Squalane"
-          },
-          {
-            "slug": "emollients-silicones-waxes",
-            "label": "Emollients, Silicones & Waxes"
-          },
-          {
-            "slug": "conditioning-film-formers",
-            "label": "Conditioning Polymers & Film Formers"
-          },
-          {
-            "slug": "household-additives",
-            "label": "Household & Laundry Care Additives"
           }
         ]
       },
@@ -1772,6 +1666,112 @@
             "label": "Refrigerant Gases"
           }
         ]
+      },
+      {
+        "slug": "industrial-solvents-basic-chemicals",
+        "label": "Industrial Solvents & Basic Chemicals",
+        "children": [
+          {
+            "slug": "alcohols-oxygenated-solvents",
+            "label": "Alcohols & Oxygenated Solvents"
+          },
+          {
+            "slug": "aromatic-hydrocarbon-solvents",
+            "label": "Aromatic & Hydrocarbon Solvents"
+          },
+          {
+            "slug": "basic-inorganic-chemicals",
+            "label": "Basic Inorganic Chemicals"
+          },
+          {
+            "slug": "ketones-esters",
+            "label": "Ketones & Esters"
+          }
+        ]
+      },
+      {
+        "slug": "petrochemical-raw-materials",
+        "label": "Petrochemical Raw Materials",
+        "children": [
+          {
+            "slug": "acrylic-methacrylic-monomers",
+            "label": "Acrylic & Methacrylic Monomers"
+          },
+          {
+            "slug": "gas-based-inorganic-feedstocks",
+            "label": "Ammonia, Ethane & Gas Feedstocks"
+          },
+          {
+            "slug": "aromatics",
+            "label": "Aromatics (BTX)"
+          },
+          {
+            "slug": "olefin-feedstocks",
+            "label": "Olefin Feedstocks"
+          },
+          {
+            "slug": "petrochemical-intermediates",
+            "label": "Petrochemical Intermediates"
+          }
+        ]
+      },
+      {
+        "slug": "plastic-raw-materials-synthetic-resins",
+        "label": "Plastic Raw Materials & Synthetic Resins",
+        "children": [
+          {
+            "slug": "commodity-plastics",
+            "label": "Commodity Plastics"
+          },
+          {
+            "slug": "compounds-specialty-grades",
+            "label": "Compounds & Specialty Grades"
+          },
+          {
+            "slug": "engineering-plastics",
+            "label": "Engineering Plastics"
+          }
+        ]
+      },
+      {
+        "slug": "polyurethane-raw-materials-systems",
+        "label": "Polyurethane Raw Materials & Systems",
+        "children": []
+      },
+      {
+        "slug": "specialty-industrial-maintenance-chemicals",
+        "label": "Specialty Chemicals & Industrial Consumables",
+        "children": [
+          {
+            "slug": "electronic-semiconductor-chemicals",
+            "label": "Electronic & Semiconductor Chemicals"
+          },
+          {
+            "slug": "industrial-cleaning-chemicals",
+            "label": "Industrial Cleaning Chemicals"
+          },
+          {
+            "slug": "lubricant-maintenance-additives",
+            "label": "Lubricant Additives"
+          },
+          {
+            "slug": "metalworking-process-chemicals",
+            "label": "Metalworking Fluids & Process Chemicals"
+          },
+          {
+            "slug": "surfactants-additives",
+            "label": "Surfactants & Additives"
+          },
+          {
+            "slug": "water-treatment-chemicals",
+            "label": "Water Treatment Chemicals"
+          }
+        ]
+      },
+      {
+        "slug": "superabsorbent-polymers",
+        "label": "Superabsorbent Polymers",
+        "children": []
       }
     ]
   },
@@ -1798,14 +1798,6 @@
         "path": "machinery-automation/commercial-refrigeration",
         "children": [
           {
-            "slug": "reach-in-fridges-freezers",
-            "label": "Reach-in Fridges & Freezers"
-          },
-          {
-            "slug": "undercounter-prep-fridges",
-            "label": "Undercounter & Prep Table Fridges"
-          },
-          {
             "slug": "blast-freezers",
             "label": "Blast Freezers"
           },
@@ -1814,8 +1806,16 @@
             "label": "Display, Bar & Wine Coolers"
           },
           {
+            "slug": "reach-in-fridges-freezers",
+            "label": "Reach-in Fridges & Freezers"
+          },
+          {
             "slug": "slush-ice-cream-machines",
             "label": "Slush & Ice Cream Machines"
+          },
+          {
+            "slug": "undercounter-prep-fridges",
+            "label": "Undercounter & Prep Table Fridges"
           }
         ]
       },
@@ -1825,8 +1825,24 @@
         "path": "food-service-packaging",
         "children": [
           {
+            "slug": "bakery-dessert-boxes",
+            "label": "Bakery & Dessert Boxes"
+          },
+          {
             "slug": "cups-lids-carriers",
             "label": "Cups, Lids & Cup Carriers"
+          },
+          {
+            "slug": "straws-cutlery",
+            "label": "Drinking Straws & Cutlery"
+          },
+          {
+            "slug": "food-wraps-bags",
+            "label": "Food Wraps & Paper Bags"
+          },
+          {
+            "slug": "labels-stickers-sealing",
+            "label": "Labels, Stickers & Sealing"
           },
           {
             "slug": "paper-bowls-buckets",
@@ -1835,22 +1851,6 @@
           {
             "slug": "takeaway-food-boxes",
             "label": "Takeaway Food Boxes"
-          },
-          {
-            "slug": "bakery-dessert-boxes",
-            "label": "Bakery & Dessert Boxes"
-          },
-          {
-            "slug": "food-wraps-bags",
-            "label": "Food Wraps & Paper Bags"
-          },
-          {
-            "slug": "straws-cutlery",
-            "label": "Drinking Straws & Cutlery"
-          },
-          {
-            "slug": "labels-stickers-sealing",
-            "label": "Labels, Stickers & Sealing"
           }
         ]
       }
@@ -1867,28 +1867,8 @@
     },
     "children": [
       {
-        "slug": "piping-pipeline-materials",
-        "label": "Piping & Pipeline Materials",
-        "children": []
-      },
-      {
-        "slug": "industrial-valves-flow-control",
-        "label": "Industrial Valves & Flow Control",
-        "children": []
-      },
-      {
-        "slug": "pumps-compressors-mechanical",
-        "label": "Pumps, Compressors & Mechanical Equipment",
-        "children": []
-      },
-      {
-        "slug": "static-equipment-pressure-systems",
-        "label": "Static Equipment & Pressure Systems",
-        "children": []
-      },
-      {
-        "slug": "instrumentation-process-control",
-        "label": "Instrumentation & Process Control",
+        "slug": "corrosion-protection-coatings",
+        "label": "Corrosion Protection & Coatings",
         "children": []
       },
       {
@@ -1897,23 +1877,18 @@
         "children": []
       },
       {
-        "slug": "welding-fabrication-ndt",
-        "label": "Welding, Fabrication & NDT",
+        "slug": "fire-gas-emergency-response",
+        "label": "Fire & Gas / Emergency Response",
         "children": []
       },
       {
-        "slug": "sealing-gaskets-fasteners",
-        "label": "Sealing, Gaskets & Fasteners",
+        "slug": "industrial-valves-flow-control",
+        "label": "Industrial Valves & Flow Control",
         "children": []
       },
       {
-        "slug": "corrosion-protection-coatings",
-        "label": "Corrosion Protection & Coatings",
-        "children": []
-      },
-      {
-        "slug": "plant-maintenance-turnaround-mro",
-        "label": "Plant Maintenance & Turnaround MRO",
+        "slug": "instrumentation-process-control",
+        "label": "Instrumentation & Process Control",
         "children": []
       },
       {
@@ -1922,13 +1897,38 @@
         "children": []
       },
       {
+        "slug": "piping-pipeline-materials",
+        "label": "Piping & Pipeline Materials",
+        "children": []
+      },
+      {
+        "slug": "plant-maintenance-turnaround-mro",
+        "label": "Plant Maintenance & Turnaround MRO",
+        "children": []
+      },
+      {
+        "slug": "pumps-compressors-mechanical",
+        "label": "Pumps, Compressors & Mechanical Equipment",
+        "children": []
+      },
+      {
+        "slug": "sealing-gaskets-fasteners",
+        "label": "Sealing, Gaskets & Fasteners",
+        "children": []
+      },
+      {
+        "slug": "static-equipment-pressure-systems",
+        "label": "Static Equipment & Pressure Systems",
+        "children": []
+      },
+      {
         "slug": "storage-loading-terminal-systems",
         "label": "Storage, Loading & Terminal Systems",
         "children": []
       },
       {
-        "slug": "fire-gas-emergency-response",
-        "label": "Fire & Gas / Emergency Response",
+        "slug": "welding-fabrication-ndt",
+        "label": "Welding, Fabrication & NDT",
         "children": []
       }
     ]
@@ -1944,18 +1944,23 @@
     },
     "children": [
       {
-        "slug": "mooring-berthing-equipment",
-        "label": "Mooring & Berthing Equipment",
-        "children": []
-      },
-      {
-        "slug": "port-terminal-handling-equipment",
-        "label": "Port & Terminal Handling Equipment",
-        "children": []
-      },
-      {
         "slug": "cargo-securing-lashing",
         "label": "Cargo Securing & Lashing",
+        "children": []
+      },
+      {
+        "slug": "dock-quay-facility-maintenance",
+        "label": "Dock, Quay & Facility Maintenance",
+        "children": []
+      },
+      {
+        "slug": "fenders-buoys-navigation-aids",
+        "label": "Fenders, Buoys & Navigation Aids",
+        "children": []
+      },
+      {
+        "slug": "lifting-rigging-inspection",
+        "label": "Lifting, Rigging & Inspection",
         "children": []
       },
       {
@@ -1969,23 +1974,18 @@
         "children": []
       },
       {
+        "slug": "mooring-berthing-equipment",
+        "label": "Mooring & Berthing Equipment",
+        "children": []
+      },
+      {
         "slug": "port-electrical-lighting",
         "label": "Port Electrical & Lighting",
         "children": []
       },
       {
-        "slug": "fenders-buoys-navigation-aids",
-        "label": "Fenders, Buoys & Navigation Aids",
-        "children": []
-      },
-      {
-        "slug": "dock-quay-facility-maintenance",
-        "label": "Dock, Quay & Facility Maintenance",
-        "children": []
-      },
-      {
-        "slug": "lifting-rigging-inspection",
-        "label": "Lifting, Rigging & Inspection",
+        "slug": "port-terminal-handling-equipment",
+        "label": "Port & Terminal Handling Equipment",
         "children": []
       },
       {
@@ -2011,6 +2011,11 @@
     },
     "children": [
       {
+        "slug": "cabin-galley-accommodation-stores",
+        "label": "Cabin, Galley & Accommodation Stores",
+        "children": []
+      },
+      {
         "slug": "deck-stores-mooring",
         "label": "Deck Stores & Mooring",
         "children": []
@@ -2021,13 +2026,8 @@
         "children": []
       },
       {
-        "slug": "pumps-valves-engine-spares",
-        "label": "Pumps, Valves & Engine Spares",
-        "children": []
-      },
-      {
-        "slug": "safety-life-saving-equipment",
-        "label": "Safety & Life-Saving Equipment",
+        "slug": "marine-cleaning-chemicals",
+        "label": "Marine Cleaning & Chemicals",
         "children": []
       },
       {
@@ -2036,23 +2036,23 @@
         "children": []
       },
       {
-        "slug": "cabin-galley-accommodation-stores",
-        "label": "Cabin, Galley & Accommodation Stores",
-        "children": []
-      },
-      {
-        "slug": "marine-cleaning-chemicals",
-        "label": "Marine Cleaning & Chemicals",
-        "children": []
-      },
-      {
         "slug": "marine-paints-coatings",
         "label": "Paints, Coatings & Surface Preparation",
         "children": []
       },
       {
+        "slug": "pumps-valves-engine-spares",
+        "label": "Pumps, Valves & Engine Spares",
+        "children": []
+      },
+      {
         "slug": "rope-rigging-hardware",
         "label": "Rope, Rigging & General Hardware",
+        "children": []
+      },
+      {
+        "slug": "safety-life-saving-equipment",
+        "label": "Safety & Life-Saving Equipment",
         "children": []
       },
       {
@@ -2078,13 +2078,8 @@
     },
     "children": [
       {
-        "slug": "gmp-garments-sterile-apparel",
-        "label": "GMP Garments & Sterile Apparel",
-        "children": []
-      },
-      {
-        "slug": "sterile-non-sterile-gloves",
-        "label": "Sterile & Non-Sterile Gloves",
+        "slug": "cleanroom-furniture-pass-through",
+        "label": "Cleanroom Furniture & Pass-Through",
         "children": []
       },
       {
@@ -2093,18 +2088,18 @@
         "children": []
       },
       {
-        "slug": "wipes-mops-cleaning-systems",
-        "label": "Wipes, Mops & Cleaning Systems",
-        "children": []
-      },
-      {
-        "slug": "sterile-packaging-single-use",
-        "label": "Sterile Packaging & Single-Use",
-        "children": []
-      },
-      {
         "slug": "filtration-process-consumables",
         "label": "Filtration & Process Consumables",
+        "children": []
+      },
+      {
+        "slug": "gmp-garments-sterile-apparel",
+        "label": "GMP Garments & Sterile Apparel",
+        "children": []
+      },
+      {
+        "slug": "hygienic-stainless-steel-equipment",
+        "label": "Hygienic Stainless Steel Equipment",
         "children": []
       },
       {
@@ -2118,13 +2113,13 @@
         "children": []
       },
       {
-        "slug": "hygienic-stainless-steel-equipment",
-        "label": "Hygienic Stainless Steel Equipment",
+        "slug": "sterile-non-sterile-gloves",
+        "label": "Sterile & Non-Sterile Gloves",
         "children": []
       },
       {
-        "slug": "cleanroom-furniture-pass-through",
-        "label": "Cleanroom Furniture & Pass-Through",
+        "slug": "sterile-packaging-single-use",
+        "label": "Sterile Packaging & Single-Use",
         "children": []
       },
       {
@@ -2135,6 +2130,11 @@
       {
         "slug": "waste-biohazard-handling",
         "label": "Waste & Biohazard Handling",
+        "children": []
+      },
+      {
+        "slug": "wipes-mops-cleaning-systems",
+        "label": "Wipes, Mops & Cleaning Systems",
         "children": []
       }
     ]
