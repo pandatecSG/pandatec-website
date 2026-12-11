@@ -1730,6 +1730,14 @@
           {
             "slug": "emollients-silicones-waxes",
             "label": "Emollients, Silicones & Waxes"
+          },
+          {
+            "slug": "conditioning-film-formers",
+            "label": "Conditioning Polymers & Film Formers"
+          },
+          {
+            "slug": "household-additives",
+            "label": "Household & Laundry Care Additives"
           }
         ]
       },
