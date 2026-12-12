@@ -141452,10 +141452,10 @@
   {
     "sku": "PT-XG-PUF",
     "name": "PU Expanding Foam & Foaming Glue",
-    "category": "Building & Infrastructure",
-    "category_slug": "building-infrastructure",
-    "sub_category": "Construction Hardware",
-    "subcategory": "Construction Hardware",
+    "category": "Chemicals & Industrial Chemicals",
+    "category_slug": "chemicals",
+    "sub_category": "Coatings, Resins & Adhesive Raw Materials > Adhesive & Sealant Raw Materials",
+    "subcategory": "Coatings, Resins & Adhesive Raw Materials",
     "model": "See specifications",
     "slug": "pu-expanding-foam-and-foaming-glue",
     "status": "Active",
@@ -141469,7 +141469,11 @@
     "brand": "PANDA COLLECTIONS",
     "image": "/wp-content/uploads/products/PT-XG-PUF.jpg",
     "keywords": "pu foam wholesale, expanding foam, fire retardant pu foam singapore",
-    "meta_description": "PU Expanding Foam & Foaming Glue: one-component polyurethane expanding foam for filling, sealing and insulating gaps around doors, windows and pipes, including fire-retardant grade. Project and wholesale supply from PANDA COLLECTIONS, Singapore."
+    "meta_description": "PU Expanding Foam & Foaming Glue: one-component polyurethane expanding foam for filling, sealing and insulating gaps around doors, windows and pipes, including fire-retardant grade. Project and wholesale supply from PANDA COLLECTIONS, Singapore.",
+    "level3": "Adhesive & Sealant Raw Materials",
+    "also_in": [
+      "building-infrastructure/paints-coatings"
+    ]
   },
   {
     "sku": "PT-XG-SNW",
