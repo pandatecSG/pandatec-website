@@ -1743,6 +1743,10 @@
         "label": "Specialty Chemicals & Industrial Consumables",
         "children": [
           {
+            "slug": "desiccants-moisture-absorbers",
+            "label": "Desiccants & Moisture Absorbers"
+          },
+          {
             "slug": "electronic-semiconductor-chemicals",
             "label": "Electronic & Semiconductor Chemicals"
           },
