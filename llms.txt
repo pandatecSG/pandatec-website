@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8292 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8303 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -26,7 +26,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Skirting & Floor Trims](https://pandatec.sg/products/building-infrastructure/aluminium-profiles-trims/skirting-floor-trims/): 4 products
     - [Decorative Inlay Profiles](https://pandatec.sg/products/building-infrastructure/aluminium-profiles-trims/decorative-inlay-profiles/): 3 products
     - [LED Aluminium Profiles](https://pandatec.sg/products/building-infrastructure/aluminium-profiles-trims/led-aluminium-profiles/): 3 products
-  - [Boards Panels](https://pandatec.sg/products/building-infrastructure/boards-panels/)
+  - [Boards Panels](https://pandatec.sg/products/building-infrastructure/boards-panels/): 8 products – PET acoustic boards, wall, slat, 3D and ceiling panels
   - [Cables Electrical](https://pandatec.sg/products/building-infrastructure/cables-electrical/)
   - [HVAC & Air Distribution](https://pandatec.sg/products/building-infrastructure/hvac-air-distribution/): 23 products
     - [Air Handling Units & Fan Coil Units](https://pandatec.sg/products/building-infrastructure/hvac-air-distribution/air-handling-units-fan-coils/): 7 products
@@ -236,7 +236,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Coffee & Side Tables](https://pandatec.sg/products/furniture-workplace/luxury-collection/coffee-side-tables/): 191 products
     - [Accent Furniture](https://pandatec.sg/products/furniture-workplace/luxury-collection/accent-furniture/): 30 products
     - [Tea Tables & Tea Room Furniture](https://pandatec.sg/products/furniture-workplace/luxury-collection/tea-room-furniture/): 240 products
-  - [Office Accessories](https://pandatec.sg/products/furniture-workplace/office-accessories/): 36 products
+  - [Office Accessories](https://pandatec.sg/products/furniture-workplace/office-accessories/): 39 products
   - [Office Chairs](https://pandatec.sg/products/furniture-workplace/office-chairs/): 336 products
     - [BIFMA Certified](https://pandatec.sg/products/furniture-workplace/office-chairs/bifma-certified/): 55 products
     - [Ergonomic Chair](https://pandatec.sg/products/furniture-workplace/office-chairs/ergonomic-chair/): 61 products
