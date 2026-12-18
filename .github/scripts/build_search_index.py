@@ -86,6 +86,9 @@ def page_rows() -> list[list[str]]:
         src = page.read_text(encoding="utf-8", errors="ignore")
         if 'name="robots" content="noindex' in src and rel.parts[0] != "products":
             continue
+        canon = re.search(r'<link rel="canonical" href="https://pandatec\.sg(/[^"]*)">', src)
+        if canon and canon.group(1) != "/" + "/".join(rel.parts[:-1]) + "/":
+            continue  # legacy copy of another page (legacy_pages.py), e.g. /services/product-development/
         h1 = H1_RE.search(src)
         title = TITLE_RE.search(src)
         name = clean(h1.group(1)) if h1 else ""
