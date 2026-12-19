@@ -2030,7 +2030,12 @@
       {
         "slug": "port-electrical-lighting",
         "label": "Port Electrical & Lighting",
-        "children": []
+        "children": [
+          {
+            "slug": "marine-offshore-ex-electrical",
+            "label": "Marine & Offshore Ex Electrical Equipment"
+          }
+        ]
       },
       {
         "slug": "port-terminal-handling-equipment",

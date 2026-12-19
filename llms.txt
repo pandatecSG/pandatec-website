@@ -417,6 +417,7 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Sealing, Gaskets & Fasteners](https://pandatec.sg/products/oil-gas-petrochemical/sealing-gaskets-fasteners/): 12 products
   - [Storage, Loading & Terminal Systems](https://pandatec.sg/products/oil-gas-petrochemical/storage-loading-terminal-systems/): 5 products
 - [Marine & Port Supplies in Singapore](https://pandatec.sg/products/marine-port/): mooring and berthing equipment, fenders, cargo lashing, lifting gear, marine hoses and terminal maintenance supplies; catalogue in preparation, quoted on request
+  - [Marine & Offshore Ex Electrical Equipment](https://pandatec.sg/products/marine-port/port-electrical-lighting/marine-offshore-ex-electrical/): 180 products – marine and offshore explosion-proof lighting, helideck lighting, junction boxes, cable glands, panels, HVAC, CCTV and gas detection
 - [Ship Chandlery & Vessel Maintenance Supplies in Singapore](https://pandatec.sg/products/ship-chandlery/): deck stores, engine-room consumables, pumps and spares, safety equipment, marine chemicals, coatings and cabin stores for vessels; catalogue in preparation, quoted on request
 - [Pharmaceutical & GMP Supplies in Singapore](https://pandatec.sg/products/pharmaceutical-gmp/): gMP garments, gloves, disinfectants, wipes, filtration, single-use components, lab and packaging supplies for pharma and biotech; catalogue in preparation, quoted on request
 
