@@ -1878,7 +1878,52 @@
       {
         "slug": "electrical-hazardous-area",
         "label": "Electrical & Hazardous Area Equipment",
-        "children": []
+        "children": [
+          {
+            "slug": "signal-obstruction-lights",
+            "label": "Ex Beacons & Obstruction Lights"
+          },
+          {
+            "slug": "cable-glands-conduit-accessories",
+            "label": "Ex Cable Glands & Conduit Fittings"
+          },
+          {
+            "slug": "communication-cctv-computers",
+            "label": "Ex Communication, CCTV & Computers"
+          },
+          {
+            "slug": "control-stations-switches-plugs",
+            "label": "Ex Control Stations, Switches & Plugs"
+          },
+          {
+            "slug": "distribution-switchgear-pressurised-panels",
+            "label": "Ex Distribution & Pressurised Panels"
+          },
+          {
+            "slug": "fans-air-conditioners",
+            "label": "Ex Fans & Air Conditioners"
+          },
+          {
+            "slug": "junction-boxes-enclosures",
+            "label": "Ex Junction Boxes & Enclosures"
+          },
+          {
+            "slug": "portable-emergency-lighting",
+            "label": "Ex Portable & Emergency Lighting"
+          },
+          {
+            "slug": "explosion-proof-lighting",
+            "label": "Explosion-Proof Lighting"
+          },
+          {
+            "slug": "helideck-lighting",
+            "label": "Helideck Lighting"
+          },
+          {
+            "slug": "static-grounding-gas-detection",
+            "label": "Static Grounding & Gas Detection"
+          }
+        ]
       },
       {
         "slug": "fire-gas-emergency-response",

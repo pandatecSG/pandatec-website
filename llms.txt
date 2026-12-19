@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8373 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8553 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -402,7 +402,18 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Industrial Valves & Flow Control](https://pandatec.sg/products/oil-gas-petrochemical/industrial-valves-flow-control/): 39 products
   - [Pumps, Compressors & Mechanical Equipment](https://pandatec.sg/products/oil-gas-petrochemical/pumps-compressors-mechanical/): 17 products
   - [Static Equipment & Pressure Systems](https://pandatec.sg/products/oil-gas-petrochemical/static-equipment-pressure-systems/): 7 products
-  - [Electrical & Hazardous Area Equipment](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/): 42 products
+  - [Electrical & Hazardous Area Equipment](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/): 222 products
+    - [Ex Beacons & Obstruction Lights](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/signal-obstruction-lights/): 9 products – LED caution spotlights and beacons, Audible and visual alarms, Low-intensity aircraft warning lights
+    - [Ex Cable Glands & Conduit Fittings](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/cable-glands-conduit-accessories/): 25 products – Ex d / Ex e cable glands, Barrier and EMC glands, Conduit bushings, connectors and sealing fittings
+    - [Ex Communication, CCTV & Computers](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/communication-cctv-computers/): 18 products – Explosion-proof telephones and loudspeakers, Fixed, PTZ and thermal cameras, AI behaviour and leak detection cameras
+    - [Ex Control Stations, Switches & Plugs](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/control-stations-switches-plugs/): 24 products – Local control stations, Push buttons, indicators and switches, Limit switches, meters and buzzers
+    - [Ex Distribution & Pressurised Panels](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/distribution-switchgear-pressurised-panels/): 20 products – Explosion-proof distribution panels, Lighting and power distribution boxes, Motor switches, breaker and fuse modules
+    - [Ex Fans & Air Conditioners](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/fans-air-conditioners/): 9 products – Portable ventilators, Wall exhaust fans, Axial fans
+    - [Ex Junction Boxes & Enclosures](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/junction-boxes-enclosures/): 22 products – Ex d and Ex e junction boxes, Terminal boxes with Ex e / Ex ia terminals, High-voltage junction boxes
+    - [Ex Portable & Emergency Lighting](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/portable-emergency-lighting/): 13 products – Portable LED searchlights, Mobile maintenance work lights, Hand lamps
+    - [Explosion-Proof Lighting](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/explosion-proof-lighting/): 54 products – LED linear and pendant light fittings, LED high bay, well-glass and floodlights, HID floodlights and street lights
+    - [Helideck Lighting](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/helideck-lighting/): 10 products – Helideck H and circle lights, Perimeter lights and floodlights, Status lights and wind direction lamps
+    - [Static Grounding & Gas Detection](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/static-grounding-gas-detection/): 13 products – Static grounding controllers, Overflow controllers and combined systems, Grounding clamps and accessories
   - [Sealing, Gaskets & Fasteners](https://pandatec.sg/products/oil-gas-petrochemical/sealing-gaskets-fasteners/): 12 products
   - [Storage, Loading & Terminal Systems](https://pandatec.sg/products/oil-gas-petrochemical/storage-loading-terminal-systems/): 5 products
 - [Marine & Port Supplies in Singapore](https://pandatec.sg/products/marine-port/): mooring and berthing equipment, fenders, cargo lashing, lifting gear, marine hoses and terminal maintenance supplies; catalogue in preparation, quoted on request
