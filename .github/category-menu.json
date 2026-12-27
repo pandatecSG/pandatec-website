@@ -1543,7 +1543,7 @@
     "label": "Chemicals & Industrial Chemicals",
     "card": {
       "order": 9,
-      "image": "/wp-content/themes/pandatec/assets/industrial.webp",
+      "image": "/wp-content/themes/pandatec/assets/chemicals.webp",
       "icon": "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3\"/><path d=\"M7.5 15h9\"/></svg>",
       "tagline": "Resins, solvents, fertilizers, cosmetic & specialty chemicals",
       "summary": "Plastic resins, solvents, petrochemicals, fertilizers and specialty chemicals."
