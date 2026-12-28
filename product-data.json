@@ -19415,7 +19415,7 @@
   },
   {
     "sku": "PT-CUT-C7SS",
-    "name": "Cutting & Sawing Machines C7SS",
+    "name": "Circular Saw 190mm 1050W C7SS",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Cutting & Sawing Machines",
@@ -19428,7 +19428,7 @@
   },
   {
     "sku": "PT-CUT-CC14SG",
-    "name": "Cutting & Sawing Machines CC14SG",
+    "name": "Metal Cut-Off Saw 355mm 2200W CC14SG",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Cutting & Sawing Machines",
@@ -19441,7 +19441,7 @@
   },
   {
     "sku": "PT-CUT-CM4MA",
-    "name": "Cutting & Sawing Machines CM4MA",
+    "name": "Marble Tile Cutter 110mm 1320W CM4MA",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Cutting & Sawing Machines",
@@ -19454,7 +19454,7 @@
   },
   {
     "sku": "PT-CUT-P20SG",
-    "name": "Cutting & Sawing Machines P20SG",
+    "name": "Electric Wood Planer 80mm 560W P20SG",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Cutting & Sawing Machines",
@@ -19597,7 +19597,7 @@
   },
   {
     "sku": "PT-AIR-EB20",
-    "name": "Industrial Air Circulation Equipment EB20",
+    "name": "Industrial Axial Exhaust Fan EB20",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Industrial Air Circulation",
@@ -19610,7 +19610,7 @@
   },
   {
     "sku": "PT-AIR-FE-30",
-    "name": "Industrial Air Circulation Equipment FE-30",
+    "name": "Industrial High-Velocity Floor Fan FE-30",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Industrial Air Circulation",
@@ -19623,7 +19623,7 @@
   },
   {
     "sku": "PT-AIR-FS-50",
-    "name": "Industrial Air Circulation Equipment FS-50",
+    "name": "Industrial Pedestal Stand Fan FS-50",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Industrial Air Circulation",
@@ -19636,7 +19636,7 @@
   },
   {
     "sku": "PT-AIR-SHT-20",
-    "name": "Industrial Air Circulation Equipment SHT-20",
+    "name": "Portable Duct Ventilation Fan SHT-20",
     "category": "Machinery & Automation",
     "category_slug": "machinery-automation",
     "subcategory": "Industrial Air Circulation",
