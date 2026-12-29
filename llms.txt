@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8584 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8638 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -42,11 +42,11 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Airless Paint Sprayers & Spraying Machines](https://pandatec.sg/products/building-infrastructure/paints-coatings/airless-paint-sprayers/): 44 products
     - [Electric Paint Spray Guns](https://pandatec.sg/products/building-infrastructure/paints-coatings/electric-paint-spray-guns/): 16 products
     - [Paint Spraying Accessories](https://pandatec.sg/products/building-infrastructure/paints-coatings/paint-spraying-accessories/): 8 products
-  - [Pipes](https://pandatec.sg/products/building-infrastructure/pipes/): 76 products
+  - [Pipes](https://pandatec.sg/products/building-infrastructure/pipes/): 80 products
     - [Water, Gas & Heating Pipes](https://pandatec.sg/products/building-infrastructure/pipes/water-gas-pressure-pipes/): 6 products
     - [Drainage & Cable Protection Pipes](https://pandatec.sg/products/building-infrastructure/pipes/drainage-cable-protection-pipes/): 2 products
-    - [Chemical Process Pipes & Fittings](https://pandatec.sg/products/building-infrastructure/pipes/chemical-process-pipes-fittings/): 11 products
-    - [Thermoplastic Valves](https://pandatec.sg/products/building-infrastructure/pipes/thermoplastic-valves/): 8 products
+    - [Chemical Process Pipes & Fittings](https://pandatec.sg/products/building-infrastructure/pipes/chemical-process-pipes-fittings/): 14 products
+    - [Thermoplastic Valves](https://pandatec.sg/products/building-infrastructure/pipes/thermoplastic-valves/): 9 products
     - [Marine Piping Systems](https://pandatec.sg/products/building-infrastructure/pipes/marine-piping-systems/): 49 products
   - [Road Traffic Products](https://pandatec.sg/products/building-infrastructure/road-traffic-products/)
     - [Thermoplastic Road Marking Equipment](https://pandatec.sg/products/building-infrastructure/road-traffic-products/thermoplastic-road-marking-equipment/): 20 products
@@ -295,12 +295,12 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Electrical Accessories](https://pandatec.sg/products/industrial-products/electrical-accessories/)
   - [Bearings & Power Transmission](https://pandatec.sg/products/industrial-products/bearings-power-transmission/): 70 products – deep groove, miniature, flange and tapered roller bearings, self-lubricating graphite bronze bushings, bimetal and PTFE wrapped bushings, wear plates
   - [Fasteners](https://pandatec.sg/products/industrial-products/fasteners/)
-  - [Lifting & Material Handling](https://pandatec.sg/products/industrial-products/lifting-material-handling/): 68 products
+  - [Lifting & Material Handling](https://pandatec.sg/products/industrial-products/lifting-material-handling/): 85 products
   - [Pneumatic & Hydraulic](https://pandatec.sg/products/industrial-products/pneumatic-hydraulic/): 9 products
   - [Mro Consumables](https://pandatec.sg/products/industrial-products/mro-consumables/)
   - [Safety Storage Cabinets](https://pandatec.sg/products/industrial-products/safety-storage-cabinets/): 22 products
   - [Tools Hardware](https://pandatec.sg/products/industrial-products/tools-hardware/)
-  - [Workshop Equipment](https://pandatec.sg/products/industrial-products/workshop-equipment/): 89 products
+  - [Workshop Equipment](https://pandatec.sg/products/industrial-products/workshop-equipment/): 93 products
   - [Special Alloys](https://pandatec.sg/products/industrial-products/special-alloys/): 55 products – nickel alloys, superalloys, resistance heating alloys, precision alloys, heat-resistant steels, nickel welding wire
     - [Nickel & Corrosion-Resistant Alloys](https://pandatec.sg/products/industrial-products/special-alloys/nickel-corrosion-resistant-alloys/): 12 products
     - [Electric Heating Alloys](https://pandatec.sg/products/industrial-products/special-alloys/electric-heating-alloys/): 8 products
@@ -333,7 +333,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Water Pumps](https://pandatec.sg/products/machinery-automation/power-equipment/water-pumps/): 12 products
     - [Gasoline & Diesel Engines](https://pandatec.sg/products/machinery-automation/power-equipment/engines/): 3 products
     - [Air Compressors](https://pandatec.sg/products/machinery-automation/power-equipment/air-compressors/): 10 products
-  - [Construction & Agricultural Machinery](https://pandatec.sg/products/machinery-automation/construction-agricultural-machinery/): 14 products
+  - [Construction & Agricultural Machinery](https://pandatec.sg/products/machinery-automation/construction-agricultural-machinery/): 21 products
     - [Construction Equipment](https://pandatec.sg/products/machinery-automation/construction-agricultural-machinery/construction-equipment/): 6 products
     - [Power Tillers & Cultivators](https://pandatec.sg/products/machinery-automation/construction-agricultural-machinery/power-tillers/): 2 products
 - [Medical Furniture & Healthcare Equipment Supplier in Singapore](https://pandatec.sg/products/medical-healthcare/)
@@ -415,7 +415,7 @@ Every product page lists the product code (PT-…), category path, material, dim
     - [Helideck Lighting](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/helideck-lighting/): 10 products – Helideck H and circle lights, Perimeter lights and floodlights, Status lights and wind direction lamps
     - [Static Grounding & Gas Detection](https://pandatec.sg/products/oil-gas-petrochemical/electrical-hazardous-area/static-grounding-gas-detection/): 25 products – Static grounding controllers, Overflow controllers and combined systems, Grounding clamps and accessories
   - [Sealing, Gaskets & Fasteners](https://pandatec.sg/products/oil-gas-petrochemical/sealing-gaskets-fasteners/): 12 products
-  - [Storage, Loading & Terminal Systems](https://pandatec.sg/products/oil-gas-petrochemical/storage-loading-terminal-systems/): 5 products
+  - [Storage, Loading & Terminal Systems](https://pandatec.sg/products/oil-gas-petrochemical/storage-loading-terminal-systems/): 8 products
 - [Marine & Port Supplies in Singapore](https://pandatec.sg/products/marine-port/): mooring and berthing equipment, fenders, cargo lashing, lifting gear, marine hoses and terminal maintenance supplies; catalogue in preparation, quoted on request
   - [Marine & Offshore Ex Electrical Equipment](https://pandatec.sg/products/marine-port/port-electrical-lighting/marine-offshore-ex-electrical/): 180 products – marine and offshore explosion-proof lighting, helideck lighting, junction boxes, cable glands, panels, HVAC, CCTV and gas detection
 - [Ship Chandlery & Vessel Maintenance Supplies in Singapore](https://pandatec.sg/products/ship-chandlery/): deck stores, engine-room consumables, pumps and spares, safety equipment, marine chemicals, coatings and cabin stores for vessels; catalogue in preparation, quoted on request
