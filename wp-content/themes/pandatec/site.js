@@ -13,3 +13,24 @@ if(form){form.action='https://formsubmit.co/'+MAIL_TO;form.method='post';form.en
 if(form)form.addEventListener('submit',e=>{if(form.dataset.ready==='1')return;e.preventDefault();if(!form.reportValidity())return;const files=[...form.elements.attachment.files];const error=$('#form-error');error.textContent='';if(files.length>3||files.some(f=>f.size>5*1024*1024||!f.size||! /\.(pdf|png|jpe?g)$/i.test(f.name))){error.textContent='Choose up to three PDF, PNG or JPG files, each between 1 byte and 5 MB.';return}const data=new FormData(form);const preview=$('#enquiry-preview');preview.innerHTML='<h2>Review your enquiry</h2><div class="notice">Nothing has been submitted yet. The next action will send your enquiry to PANDA COLLECTIONS for review.</div><dl class="enquiry-summary">'+[['name','Name'],['company','Company'],['email','Email'],['phone','Telephone'],['application','Application'],['quantity','Quantity'],['requirements','Requirements']].map(([k,l])=>`<dt>${l}</dt><dd>${esc(data.get(k)||'Not provided')}</dd>`).join('')+'</dl>'+selection()+'<p>Attachments: '+esc(files.map(f=>f.name).join(', ')||'None')+'</p><p id="save-error" class="error" role="alert"></p><div class="dialog-actions"><button class="btn" id="save-enquiry">Submit enquiry</button><button class="btn secondary" id="edit-enquiry">Edit details</button></div>';preview.hidden=false;preview.tabIndex=-1;form.hidden=true;preview.focus();preview.scrollIntoView({block:'start',behavior:'smooth'});$('#edit-enquiry').onclick=()=>{preview.hidden=true;form.hidden=false;form.elements.name.focus()};$('#save-enquiry').onclick=submit;});
 function submit(){if(busy)return;busy=true;const button=$('#save-enquiry');button.disabled=true;button.textContent='Sending…';const fields={_subject:'New enquiry from '+(form.elements.name.value||'website')+' – PANDA COLLECTIONS',_template:'table',_captcha:'false',_next:location.origin+location.pathname+'?sent=1',enquiry_page:location.href,selected_products:list.length?list.map(x=>x.name+' × '+x.quantity).join('\n'):'None'};$$('input[data-fs]',form).forEach(n=>n.remove());Object.entries(fields).forEach(([k,v])=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;i.dataset.fs='1';form.appendChild(i)});form.dataset.ready='1';HTMLFormElement.prototype.submit.call(form)}
 update();})();
+
+/* Product grid pagination (2027-01): long grids show 36 cards per page.
+   All cards and product links stay in the HTML (crawlers and AI engines still see every product);
+   only the display is paged. No new URLs: the page number lives in the #hash only. */
+(()=>{'use strict';const PER=36;
+const grids=[...document.querySelectorAll('.product-grid')].filter(g=>g.querySelectorAll(':scope>.product-card').length>PER);
+grids.forEach((grid,gi)=>{const cards=[...grid.querySelectorAll(':scope>.product-card')];const total=cards.length,pages=Math.ceil(total/PER);
+const sec=grid.closest('section[id]');const key=(sec?sec.id:'products'+gi)+'-page-';
+const nav=document.createElement('nav');nav.className='pagination product-pagination';nav.setAttribute('aria-label','Product pages');
+const info=document.createElement('p');info.className='pagination-info';info.setAttribute('aria-live','polite');
+grid.after(info,nav);
+function btn(label,page,opts={}){const b=document.createElement('button');b.type='button';b.className='page-numbers'+(opts.current?' current':'');b.textContent=label;if(opts.aria)b.setAttribute('aria-label',opts.aria);if(opts.current)b.setAttribute('aria-current','page');if(opts.disabled){b.disabled=true}else{b.addEventListener('click',()=>show(page,true))}return b}
+function gap(){const s=document.createElement('span');s.className='page-numbers dots';s.textContent='…';return s}
+function show(p,user){p=Math.min(Math.max(1,p),pages);const a=(p-1)*PER,b=a+PER;cards.forEach((c,i)=>{c.style.display=(i>=a&&i<b)?'':'none'});
+info.textContent=`Showing ${a+1}–${Math.min(b,total)} of ${total} products · Page ${p} of ${pages}`;
+nav.replaceChildren();nav.append(btn('← Prev',p-1,{disabled:p===1,aria:'Previous page'}));
+const set=new Set([1,pages,p-1,p,p+1,p-2,p+2].filter(n=>n>=1&&n<=pages));let last=0;[...set].sort((x,y)=>x-y).forEach(n=>{if(n-last>1)nav.append(gap());nav.append(btn(String(n),n,{current:n===p,aria:'Page '+n}));last=n});
+nav.append(btn('Next →',p+1,{disabled:p===pages,aria:'Next page'}));
+if(user){try{history.replaceState(null,'',p>1?'#'+key+p:location.pathname+location.search)}catch{}(sec||grid).scrollIntoView({block:'start',behavior:'smooth'})}}
+const m=location.hash.match(new RegExp('^#'+key+'(\\d+)$'));show(m?Number(m[1]):1,false);if(m)(sec||grid).scrollIntoView({block:'start'});});
+})();
