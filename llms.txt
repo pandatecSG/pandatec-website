@@ -1,6 +1,6 @@
 # PANDA COLLECTIONS (PANDATEC PTE. LTD.)
 
-> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8663 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
+> PANDA COLLECTIONS is the curated procurement service brand of PANDATEC PTE. LTD. (UEN 201541665H), a Singapore company established in 2015. It selects products and suppliers for business clients, checks product quality before shipment and arranges logistics and delivery, supplying 8692 catalogued products for offices, hotels, schools, hospitals, cleanrooms, warehouses, factories, chemical buyers, F&B businesses and corporate gifting in Singapore and worldwide. Prices are quoted on request.
 
 - Address: 35 Tannery Road #05-06, Ruby Industrial Complex, Singapore 347740
 - Phone / WhatsApp: +65 8472 6456
@@ -296,7 +296,7 @@ Every product page lists the product code (PT-…), category path, material, dim
   - [Bearings & Power Transmission](https://pandatec.sg/products/industrial-products/bearings-power-transmission/): 70 products – deep groove, miniature, flange and tapered roller bearings, self-lubricating graphite bronze bushings, bimetal and PTFE wrapped bushings, wear plates
   - [Fasteners](https://pandatec.sg/products/industrial-products/fasteners/)
   - [Lifting & Material Handling](https://pandatec.sg/products/industrial-products/lifting-material-handling/): 85 products
-  - [Pneumatic & Hydraulic](https://pandatec.sg/products/industrial-products/pneumatic-hydraulic/): 9 products
+  - [Pneumatic & Hydraulic](https://pandatec.sg/products/industrial-products/pneumatic-hydraulic/): 11 products
   - [Mro Consumables](https://pandatec.sg/products/industrial-products/mro-consumables/)
   - [Safety Storage Cabinets](https://pandatec.sg/products/industrial-products/safety-storage-cabinets/): 22 products
   - [Tools Hardware](https://pandatec.sg/products/industrial-products/tools-hardware/)
